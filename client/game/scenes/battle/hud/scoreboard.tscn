@@ -1,0 +1,52 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://scenes/battle/hud/scoreboard.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/battle/hud/scoreboard_table.tscn" id="2"]
+[sub_resource type="StyleBoxEmpty" id="Empty"]
+[node name="Scoreboard" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+[node name="Panel" type="PanelContainer" parent="Center"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(414, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Empty")
+[node name="Box" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 5
+[node name="RedTable" parent="Center/Panel/Box" instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+[node name="BlueTable" parent="Center/Panel/Box" instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="NamePlate" type="Panel" parent="."]
+unique_name_in_owner = true
+mouse_filter = 2
+[node name="TitleLabel" type="Label" parent="NamePlate"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 12
+text_overrun_behavior = 3
+horizontal_alignment = 1
+vertical_alignment = 1

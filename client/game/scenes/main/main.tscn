@@ -1,0 +1,94 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scenes/main/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scenes/main/ui_fx.gd" id="2_uifx"]
+[ext_resource type="PackedScene" path="res://scenes/main/rank_up_popup.tscn" id="3_rankup"]
+[ext_resource type="Script" path="res://scenes/main/premium_alerts.gd" id="4_premium"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toast"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.02, 0.035, 0.035, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.322, 0.839, 0.353, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 12
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_main")
+
+[node name="UiFx" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2_uifx")
+
+[node name="ScreenContainer" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RankUpLayer" type="CanvasLayer" parent="."]
+layer = 90
+
+[node name="RankUpPopup" parent="RankUpLayer" instance=ExtResource("3_rankup")]
+unique_name_in_owner = true
+
+[node name="PremiumLayer" type="CanvasLayer" parent="."]
+layer = 95
+
+[node name="PremiumAlerts" type="Control" parent="PremiumLayer"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_premium")
+
+[node name="ToastLayer" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="ToastLabel" type="Label" parent="ToastLayer"]
+unique_name_in_owner = true
+auto_translate_mode = 2
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -96.0
+offset_right = 320.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.933, 0.949, 0.945, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_toast")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dgkkd52s1te15"
+path="res://.godot/imported/candy_cane.obj-4c9e7b4e9748447540c33ceebd51ef2f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/candy_cane.obj-4c9e7b4e9748447540c33ceebd51ef2f.mesh"]
+
+source_file="res://assets/christmas_blast/candy_cane.obj"
+dest_files=["res://.godot/imported/candy_cane.obj-4c9e7b4e9748447540c33ceebd51ef2f.mesh", "res://.godot/imported/candy_cane.obj-4c9e7b4e9748447540c33ceebd51ef2f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=false
+generate_shadow_mesh=false
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

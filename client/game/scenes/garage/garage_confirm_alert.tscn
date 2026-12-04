@@ -1,0 +1,99 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/garage/garage_confirm_alert.gd" id="1_alert"]
+
+[node name="GarageConfirmAlert" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_alert")
+
+[node name="Blocker" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="Window" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 237.0
+offset_bottom = 227.0
+mouse_filter = 1
+
+[node name="Inner" type="Panel" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 226.0
+offset_bottom = 139.0
+mouse_filter = 2
+
+[node name="Preview" type="TextureRect" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 36.0
+offset_top = 22.0
+offset_right = 200.0
+offset_bottom = 128.0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="ModIndicator" type="TextureRect" parent="Window"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 185.0
+offset_top = 17.0
+offset_right = 221.0
+offset_bottom = 24.0
+mouse_filter = 2
+
+[node name="Question" type="Label" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="NameLabel" type="Label" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Diamond" type="TextureRect" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="CostLabel" type="Label" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="YesButton" type="Button" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 11.0
+offset_top = 183.0
+offset_right = 107.0
+offset_bottom = 213.0
+text = "COMMON_YES"
+
+[node name="NoButton" type="Button" parent="Window"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 130.0
+offset_top = 183.0
+offset_right = 226.0
+offset_bottom = 213.0
+text = "COMMON_NO"

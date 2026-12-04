@@ -1,0 +1,5726 @@
+{
+  "controls.TankWindowHeader": {
+    "id": 138,
+    "symbols": [
+      "controls.TankWindowHeader",
+      "controls.TankWindowHeader"
+    ],
+    "bounds": [
+      -113.0,
+      116.0,
+      -73.0,
+      73.0
+    ],
+    "origin": [
+      113.0,
+      73.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.TankWindowHeader.1.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "2": {
+        "file": "sprites/controls.TankWindowHeader.2.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "3": {
+        "file": "sprites/controls.TankWindowHeader.3.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "4": {
+        "file": "sprites/controls.TankWindowHeader.4.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "5": {
+        "file": "sprites/controls.TankWindowHeader.5.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "6": {
+        "file": "sprites/controls.TankWindowHeader.6.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "7": {
+        "file": "sprites/controls.TankWindowHeader.7.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "8": {
+        "file": "sprites/controls.TankWindowHeader.8.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "9": {
+        "file": "sprites/controls.TankWindowHeader.9.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "10": {
+        "file": "sprites/controls.TankWindowHeader.10.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "11": {
+        "file": "sprites/controls.TankWindowHeader.11.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "12": {
+        "file": "sprites/controls.TankWindowHeader.12.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "13": {
+        "file": "sprites/controls.TankWindowHeader.13.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "14": {
+        "file": "sprites/controls.TankWindowHeader.14.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "15": {
+        "file": "sprites/controls.TankWindowHeader.15.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "16": {
+        "file": "sprites/controls.TankWindowHeader.16.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "17": {
+        "file": "sprites/controls.TankWindowHeader.17.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "18": {
+        "file": "sprites/controls.TankWindowHeader.18.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "19": {
+        "file": "sprites/controls.TankWindowHeader.19.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "20": {
+        "file": "sprites/controls.TankWindowHeader.20.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "21": {
+        "file": "sprites/controls.TankWindowHeader.21.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "22": {
+        "file": "sprites/controls.TankWindowHeader.22.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "23": {
+        "file": "sprites/controls.TankWindowHeader.23.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      },
+      "24": {
+        "file": "sprites/controls.TankWindowHeader.24.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      },
+      "25": {
+        "file": "sprites/controls.TankWindowHeader.25.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "26": {
+        "file": "sprites/controls.TankWindowHeader.26.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "27": {
+        "file": "sprites/controls.TankWindowHeader.27.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "28": {
+        "file": "sprites/controls.TankWindowHeader.28.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "29": {
+        "file": "sprites/controls.TankWindowHeader.29.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "30": {
+        "file": "sprites/controls.TankWindowHeader.30.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "31": {
+        "file": "sprites/controls.TankWindowHeader.31.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "32": {
+        "file": "sprites/controls.TankWindowHeader.32.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "33": {
+        "file": "sprites/controls.TankWindowHeader.33.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "34": {
+        "file": "sprites/controls.TankWindowHeader.34.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "35": {
+        "file": "sprites/controls.TankWindowHeader.35.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "36": {
+        "file": "sprites/controls.TankWindowHeader.36.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "37": {
+        "file": "sprites/controls.TankWindowHeader.37.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "38": {
+        "file": "sprites/controls.TankWindowHeader.38.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "39": {
+        "file": "sprites/controls.TankWindowHeader.39.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "40": {
+        "file": "sprites/controls.TankWindowHeader.40.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "41": {
+        "file": "sprites/controls.TankWindowHeader.41.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "42": {
+        "file": "sprites/controls.TankWindowHeader.42.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "43": {
+        "file": "sprites/controls.TankWindowHeader.43.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "44": {
+        "file": "sprites/controls.TankWindowHeader.44.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "45": {
+        "file": "sprites/controls.TankWindowHeader.45.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "46": {
+        "file": "sprites/controls.TankWindowHeader.46.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "47": {
+        "file": "sprites/controls.TankWindowHeader.47.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      },
+      "48": {
+        "file": "sprites/controls.TankWindowHeader.48.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      },
+      "49": {
+        "file": "sprites/controls.TankWindowHeader.49.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "50": {
+        "file": "sprites/controls.TankWindowHeader.50.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "51": {
+        "file": "sprites/controls.TankWindowHeader.51.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "52": {
+        "file": "sprites/controls.TankWindowHeader.52.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "53": {
+        "file": "sprites/controls.TankWindowHeader.53.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "54": {
+        "file": "sprites/controls.TankWindowHeader.54.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "55": {
+        "file": "sprites/controls.TankWindowHeader.55.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "56": {
+        "file": "sprites/controls.TankWindowHeader.56.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "57": {
+        "file": "sprites/controls.TankWindowHeader.57.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "58": {
+        "file": "sprites/controls.TankWindowHeader.58.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "59": {
+        "file": "sprites/controls.TankWindowHeader.59.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "60": {
+        "file": "sprites/controls.TankWindowHeader.60.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "61": {
+        "file": "sprites/controls.TankWindowHeader.61.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "62": {
+        "file": "sprites/controls.TankWindowHeader.62.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "63": {
+        "file": "sprites/controls.TankWindowHeader.63.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "64": {
+        "file": "sprites/controls.TankWindowHeader.64.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -113.0,
+          116.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "65": {
+        "file": "sprites/controls.TankWindowHeader.65.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "66": {
+        "file": "sprites/controls.TankWindowHeader.66.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "67": {
+        "file": "sprites/controls.TankWindowHeader.67.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "68": {
+        "file": "sprites/controls.TankWindowHeader.68.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "69": {
+        "file": "sprites/controls.TankWindowHeader.69.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "70": {
+        "file": "sprites/controls.TankWindowHeader.70.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -94.0,
+          94.0,
+          -12.0,
+          31.0
+        ]
+      },
+      "71": {
+        "file": "sprites/controls.TankWindowHeader.71.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      },
+      "72": {
+        "file": "sprites/controls.TankWindowHeader.72.png",
+        "width": 229,
+        "height": 146,
+        "content_bounds": [
+          -13.0,
+          30.0,
+          -73.0,
+          73.0
+        ]
+      }
+    }
+  },
+  "assets.window.elemets.WindowTopLeftCorner": {
+    "id": 141,
+    "symbols": [
+      "assets.window.elemets.WindowTopLeftCorner",
+      "assets.window.elemets.WindowTopLeftCorner"
+    ],
+    "bounds": [
+      0.0,
+      11.0,
+      0.0,
+      11.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.window.elemets.WindowTopLeftCorner.1.png",
+        "width": 11,
+        "height": 11,
+        "content_bounds": [
+          0.0,
+          11.0,
+          0.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "assets.window.elemets.WindowTopRightCorner": {
+    "id": 147,
+    "symbols": [
+      "assets.window.elemets.WindowTopRightCorner",
+      "assets.window.elemets.WindowTopRightCorner"
+    ],
+    "bounds": [
+      0.0,
+      11.0,
+      0.0,
+      11.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.window.elemets.WindowTopRightCorner.1.png",
+        "width": 11,
+        "height": 11,
+        "content_bounds": [
+          0.0,
+          11.0,
+          0.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "assets.window.elemets.WindowBottomLeftCorner": {
+    "id": 151,
+    "symbols": [
+      "assets.window.elemets.WindowBottomLeftCorner",
+      "assets.window.elemets.WindowBottomLeftCorner"
+    ],
+    "bounds": [
+      0.0,
+      11.0,
+      0.0,
+      11.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.window.elemets.WindowBottomLeftCorner.1.png",
+        "width": 11,
+        "height": 11,
+        "content_bounds": [
+          0.0,
+          11.0,
+          0.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "assets.window.elemets.WindowBottomRightCorner": {
+    "id": 154,
+    "symbols": [
+      "assets.window.elemets.WindowBottomRightCorner",
+      "assets.window.elemets.WindowBottomRightCorner"
+    ],
+    "bounds": [
+      0.0,
+      11.0,
+      0.0,
+      11.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.window.elemets.WindowBottomRightCorner.1.png",
+        "width": 11,
+        "height": 11,
+        "content_bounds": [
+          0.0,
+          11.0,
+          0.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "character_160": {
+    "id": 160,
+    "symbols": [
+      "character_160"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      23.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_160.1.png",
+        "width": 23,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          23.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_160.2.png",
+        "width": 23,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          23.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_160.3.png",
+        "width": 23,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          23.0
+        ]
+      },
+      "4": {
+        "file": "sprites/character_160.4.png",
+        "width": 23,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          23.0
+        ]
+      }
+    }
+  },
+  "MainPanelCloseButton": {
+    "id": 161,
+    "symbols": [
+      "MainPanelCloseButton",
+      "MainPanelCloseButton"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      23.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelCloseButton.1.png",
+        "width": 23,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          23.0
+        ]
+      }
+    }
+  },
+  "controls.TankInput": {
+    "id": 163,
+    "symbols": [
+      "controls.TankInput",
+      "controls.TankInput"
+    ],
+    "bounds": [
+      -1.0,
+      219.0,
+      -1.5,
+      24.0
+    ],
+    "origin": [
+      1.0,
+      1.5
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.TankInput.1.png",
+        "width": 220,
+        "height": 26,
+        "content_bounds": [
+          -1.0,
+          219.0,
+          -1.5,
+          24.0
+        ]
+      }
+    }
+  },
+  "controls.TankWindowInner": {
+    "id": 164,
+    "symbols": [
+      "controls.TankWindowInner",
+      "controls.TankWindowInner"
+    ],
+    "bounds": [
+      0.0,
+      100.0,
+      0.0,
+      100.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.TankWindowInner.1.png",
+        "width": 100,
+        "height": 100,
+        "content_bounds": [
+          0.0,
+          100.0,
+          0.0,
+          100.0
+        ]
+      }
+    }
+  },
+  "character_167": {
+    "id": 167,
+    "symbols": [
+      "character_167"
+    ],
+    "bounds": [
+      0.0,
+      7.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_167.1.png",
+        "width": 7,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          7.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_170": {
+    "id": 170,
+    "symbols": [
+      "character_170"
+    ],
+    "bounds": [
+      0.0,
+      29.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_170.1.png",
+        "width": 29,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          29.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_173": {
+    "id": 173,
+    "symbols": [
+      "character_173"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_173.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "assets.Diamond": {
+    "id": 178,
+    "symbols": [
+      "assets.Diamond",
+      "assets.Diamond"
+    ],
+    "bounds": [
+      0.0,
+      9.0,
+      0.0,
+      11.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.Diamond.1.png",
+        "width": 9,
+        "height": 11,
+        "content_bounds": [
+          0.0,
+          9.0,
+          0.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "character_179": {
+    "id": 179,
+    "symbols": [
+      "character_179"
+    ],
+    "bounds": [
+      -9.0,
+      39.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      9.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_179.1.png",
+        "width": 48,
+        "height": 29,
+        "content_bounds": [
+          -9.0,
+          39.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_186": {
+    "id": 186,
+    "symbols": [
+      "character_186"
+    ],
+    "bounds": [
+      -1.0,
+      8.0,
+      0.0,
+      8.0
+    ],
+    "origin": [
+      1.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_186.1.png",
+        "width": 9,
+        "height": 8,
+        "content_bounds": [
+          1.0,
+          8.0,
+          0.0,
+          8.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_186.2.png",
+        "width": 9,
+        "height": 8,
+        "content_bounds": [
+          -1.0,
+          8.0,
+          0.0,
+          8.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_186.3.png",
+        "width": 9,
+        "height": 8,
+        "content_bounds": [
+          1.0,
+          8.0,
+          0.0,
+          8.0
+        ]
+      }
+    }
+  },
+  "character_191": {
+    "id": 191,
+    "symbols": [
+      "character_191"
+    ],
+    "bounds": [
+      0.0,
+      20.0,
+      0.0,
+      17.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_191.1.png",
+        "width": 20,
+        "height": 17,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          17.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_191.2.png",
+        "width": 20,
+        "height": 17,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          17.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_191.3.png",
+        "width": 20,
+        "height": 17,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          17.0
+        ]
+      },
+      "4": {
+        "file": "sprites/character_191.4.png",
+        "width": 20,
+        "height": 17,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          17.0
+        ]
+      }
+    }
+  },
+  "MainPanelChangeButton": {
+    "id": 192,
+    "symbols": [
+      "MainPanelChangeButton",
+      "MainPanelChangeButton"
+    ],
+    "bounds": [
+      0.0,
+      20.0,
+      0.0,
+      17.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelChangeButton.1.png",
+        "width": 20,
+        "height": 17,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          17.0
+        ]
+      }
+    }
+  },
+  "controls.panel.Indicators": {
+    "id": 193,
+    "symbols": [
+      "controls.panel.Indicators",
+      "controls.panel.Indicators"
+    ],
+    "bounds": [
+      0.0,
+      272.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.panel.Indicators.1.png",
+        "width": 272,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          272.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "controls.InventoryIcon": {
+    "id": 220,
+    "symbols": [
+      "controls.InventoryIcon",
+      "controls.InventoryIcon"
+    ],
+    "bounds": [
+      0.0,
+      40.0,
+      0.0,
+      40.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.InventoryIcon.1.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "2": {
+        "file": "sprites/controls.InventoryIcon.2.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "3": {
+        "file": "sprites/controls.InventoryIcon.3.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "4": {
+        "file": "sprites/controls.InventoryIcon.4.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "5": {
+        "file": "sprites/controls.InventoryIcon.5.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "6": {
+        "file": "sprites/controls.InventoryIcon.6.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "7": {
+        "file": "sprites/controls.InventoryIcon.7.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "8": {
+        "file": "sprites/controls.InventoryIcon.8.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "9": {
+        "file": "sprites/controls.InventoryIcon.9.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "10": {
+        "file": "sprites/controls.InventoryIcon.10.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "11": {
+        "file": "sprites/controls.InventoryIcon.11.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "12": {
+        "file": "sprites/controls.InventoryIcon.12.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "13": {
+        "file": "sprites/controls.InventoryIcon.13.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": [
+          0.0,
+          40.0,
+          0.0,
+          40.0
+        ]
+      },
+      "14": {
+        "file": "sprites/controls.InventoryIcon.14.png",
+        "width": 40,
+        "height": 40,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.icons.CheckIcons": {
+    "id": 235,
+    "symbols": [
+      "assets.icons.CheckIcons",
+      "assets.icons.CheckIcons"
+    ],
+    "bounds": [
+      0.0,
+      27.0,
+      0.0,
+      27.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.CheckIcons.1.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          27.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.CheckIcons.2.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          27.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.CheckIcons.3.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          27.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.icons.CheckIcons.4.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          27.0
+        ]
+      },
+      "5": {
+        "file": "sprites/assets.icons.CheckIcons.5.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          6.0,
+          21.0,
+          7.0,
+          22.0
+        ]
+      },
+      "6": {
+        "file": "sprites/assets.icons.CheckIcons.6.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          4.0,
+          22.0,
+          6.0,
+          22.0
+        ]
+      },
+      "7": {
+        "file": "sprites/assets.icons.CheckIcons.7.png",
+        "width": 27,
+        "height": 27,
+        "content_bounds": [
+          6.0,
+          22.0,
+          6.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "assets.icons.GarageItemBackground": {
+    "id": 260,
+    "symbols": [
+      "assets.icons.GarageItemBackground",
+      "assets.icons.GarageItemBackground"
+    ],
+    "bounds": [
+      0.0,
+      200.0,
+      0.0,
+      130.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.GarageItemBackground.1.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.GarageItemBackground.2.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.GarageItemBackground.3.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.icons.GarageItemBackground.4.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "5": {
+        "file": "sprites/assets.icons.GarageItemBackground.5.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "6": {
+        "file": "sprites/assets.icons.GarageItemBackground.6.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "7": {
+        "file": "sprites/assets.icons.GarageItemBackground.7.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "8": {
+        "file": "sprites/assets.icons.GarageItemBackground.8.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "9": {
+        "file": "sprites/assets.icons.GarageItemBackground.9.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "10": {
+        "file": "sprites/assets.icons.GarageItemBackground.10.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "11": {
+        "file": "sprites/assets.icons.GarageItemBackground.11.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "12": {
+        "file": "sprites/assets.icons.GarageItemBackground.12.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "13": {
+        "file": "sprites/assets.icons.GarageItemBackground.13.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "14": {
+        "file": "sprites/assets.icons.GarageItemBackground.14.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "15": {
+        "file": "sprites/assets.icons.GarageItemBackground.15.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "16": {
+        "file": "sprites/assets.icons.GarageItemBackground.16.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "17": {
+        "file": "sprites/assets.icons.GarageItemBackground.17.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "18": {
+        "file": "sprites/assets.icons.GarageItemBackground.18.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "19": {
+        "file": "sprites/assets.icons.GarageItemBackground.19.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "20": {
+        "file": "sprites/assets.icons.GarageItemBackground.20.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "21": {
+        "file": "sprites/assets.icons.GarageItemBackground.21.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      },
+      "22": {
+        "file": "sprites/assets.icons.GarageItemBackground.22.png",
+        "width": 200,
+        "height": 130,
+        "content_bounds": [
+          0.0,
+          200.0,
+          0.0,
+          130.0
+        ]
+      }
+    }
+  },
+  "assets.scroller.color.ScrollThumbSkinGreen": {
+    "id": 261,
+    "symbols": [
+      "assets.scroller.color.ScrollThumbSkinGreen",
+      "assets.scroller.color.ScrollThumbSkinGreen"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollThumbSkinGreen.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowDownGreen": {
+    "id": 264,
+    "symbols": [
+      "ScrollArrowDownGreen",
+      "ScrollArrowDownGreen"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDownGreen.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "character_266": {
+    "id": 266,
+    "symbols": [
+      "character_266"
+    ],
+    "bounds": [
+      0.0,
+      80.0,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_266.1.png",
+        "width": 80,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          80.0,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "fl.core.ComponentShim": {
+    "id": 267,
+    "symbols": [
+      "fl.core.ComponentShim",
+      "fl.core.ComponentShim"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.core.ComponentShim.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "character_269": {
+    "id": 269,
+    "symbols": [
+      "character_269"
+    ],
+    "bounds": [
+      3.0,
+      275.0,
+      1.0,
+      192.0
+    ],
+    "origin": [
+      -3.0,
+      -1.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_269.1.png",
+        "width": 272,
+        "height": 191,
+        "content_bounds": [
+          3.0,
+          275.0,
+          1.0,
+          192.0
+        ]
+      }
+    }
+  },
+  "character_270": {
+    "id": 270,
+    "symbols": [
+      "character_270"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_270.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollPane_disabledSkin": {
+    "id": 271,
+    "symbols": [
+      "ScrollPane_disabledSkin",
+      "ScrollPane_disabledSkin"
+    ],
+    "bounds": [
+      0.0,
+      272.0,
+      0.0,
+      191.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollPane_disabledSkin.1.png",
+        "width": 280,
+        "height": 201,
+        "content_bounds": [
+          0.0,
+          272.0,
+          0.0,
+          191.0
+        ]
+      }
+    }
+  },
+  "ScrollPane_upSkin": {
+    "id": 272,
+    "symbols": [
+      "ScrollPane_upSkin",
+      "ScrollPane_upSkin"
+    ],
+    "bounds": [
+      0.0,
+      272.0,
+      0.0,
+      191.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollPane_upSkin.1.png",
+        "width": 272,
+        "height": 191,
+        "content_bounds": [
+          0.0,
+          272.0,
+          0.0,
+          191.0
+        ]
+      }
+    }
+  },
+  "ScrollTrack_skin": {
+    "id": 273,
+    "symbols": [
+      "ScrollTrack_skin",
+      "ScrollTrack_skin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollTrack_skin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "fl.controls.ScrollBar": {
+    "id": 274,
+    "symbols": [
+      "fl.controls.ScrollBar",
+      "fl.controls.ScrollBar"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.ScrollBar.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      },
+      "2": {
+        "file": "sprites/fl.controls.ScrollBar.2.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "fl.containers.ScrollPane": {
+    "id": 275,
+    "symbols": [
+      "fl.containers.ScrollPane",
+      "fl.containers.ScrollPane"
+    ],
+    "bounds": [
+      0.0,
+      129.62451171875,
+      0.0,
+      218.93118286132812
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.containers.ScrollPane.1.png",
+        "width": 138,
+        "height": 264,
+        "content_bounds": [
+          0.0,
+          100.0,
+          0.0,
+          99.99969482421875
+        ]
+      },
+      "2": {
+        "file": "sprites/fl.containers.ScrollPane.2.png",
+        "width": 138,
+        "height": 264,
+        "content_bounds": [
+          19.0,
+          129.62451171875,
+          22.25,
+          218.93118286132812
+        ]
+      }
+    }
+  },
+  "assets.scroller.color.ScrollTrackGreen": {
+    "id": 276,
+    "symbols": [
+      "assets.scroller.color.ScrollTrackGreen",
+      "assets.scroller.color.ScrollTrackGreen"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollTrackGreen.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowUpGreen": {
+    "id": 278,
+    "symbols": [
+      "ScrollArrowUpGreen",
+      "ScrollArrowUpGreen"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUpGreen.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "controls.TankCheckBox": {
+    "id": 287,
+    "symbols": [
+      "controls.TankCheckBox",
+      "controls.TankCheckBox"
+    ],
+    "bounds": [
+      0.0,
+      27.0,
+      -1.0,
+      27.0
+    ],
+    "origin": [
+      -0.0,
+      1.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.TankCheckBox.1.png",
+        "width": 27,
+        "height": 28,
+        "content_bounds": [
+          0.0,
+          27.0,
+          -1.0,
+          27.0
+        ]
+      },
+      "2": {
+        "file": "sprites/controls.TankCheckBox.2.png",
+        "width": 27,
+        "height": 28,
+        "content_bounds": [
+          0.0,
+          27.0,
+          -1.0,
+          27.0
+        ]
+      },
+      "3": {
+        "file": "sprites/controls.TankCheckBox.3.png",
+        "width": 27,
+        "height": 28,
+        "content_bounds": [
+          0.0,
+          27.0,
+          -1.0,
+          27.0
+        ]
+      },
+      "4": {
+        "file": "sprites/controls.TankCheckBox.4.png",
+        "width": 27,
+        "height": 28,
+        "content_bounds": [
+          0.0,
+          27.0,
+          -1.0,
+          27.0
+        ]
+      }
+    }
+  },
+  "character_296": {
+    "id": 296,
+    "symbols": [
+      "character_296"
+    ],
+    "bounds": [
+      0.0,
+      20.0,
+      0.0,
+      20.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_296.1.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_296.2.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_296.3.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "4": {
+        "file": "sprites/character_296.4.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "5": {
+        "file": "sprites/character_296.5.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "6": {
+        "file": "sprites/character_296.6.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "7": {
+        "file": "sprites/character_296.7.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "8": {
+        "file": "sprites/character_296.8.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "9": {
+        "file": "sprites/character_296.9.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "10": {
+        "file": "sprites/character_296.10.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "11": {
+        "file": "sprites/character_296.11.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "12": {
+        "file": "sprites/character_296.12.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "13": {
+        "file": "sprites/character_296.13.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "14": {
+        "file": "sprites/character_296.14.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "15": {
+        "file": "sprites/character_296.15.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "16": {
+        "file": "sprites/character_296.16.png",
+        "width": 20,
+        "height": 20,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      }
+    }
+  },
+  "controls.TankWindow": {
+    "id": 2,
+    "symbols": [
+      "controls.TankWindow",
+      "controls.TankWindow"
+    ],
+    "bounds": [
+      0.0,
+      100.0,
+      0.0,
+      100.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.TankWindow.1.png",
+        "width": 100,
+        "height": 100,
+        "content_bounds": [
+          0.0,
+          100.0,
+          0.0,
+          100.0
+        ]
+      }
+    }
+  },
+  "assets.icons.InputCheckIcon": {
+    "id": 301,
+    "symbols": [
+      "assets.icons.InputCheckIcon",
+      "assets.icons.InputCheckIcon"
+    ],
+    "bounds": [
+      0.0,
+      21.0,
+      -1.0,
+      20.0
+    ],
+    "origin": [
+      -0.0,
+      1.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.InputCheckIcon.1.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          0.0,
+          20.0,
+          0.0,
+          20.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.InputCheckIcon.2.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          1.0,
+          21.0,
+          -1.0,
+          19.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.InputCheckIcon.3.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          1.0,
+          21.0,
+          -1.0,
+          19.0
+        ]
+      }
+    }
+  },
+  "assets.icons.HelpWindow": {
+    "id": 311,
+    "symbols": [
+      "assets.icons.HelpWindow",
+      "assets.icons.HelpWindow"
+    ],
+    "bounds": [
+      0.0,
+      469.0,
+      0.0,
+      380.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.HelpWindow.1.png",
+        "width": 469,
+        "height": 380,
+        "content_bounds": [
+          0.0,
+          469.0,
+          0.0,
+          380.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.HelpWindow.2.png",
+        "width": 469,
+        "height": 380,
+        "content_bounds": [
+          0.0,
+          469.0,
+          0.0,
+          380.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.HelpWindow.3.png",
+        "width": 469,
+        "height": 380,
+        "content_bounds": [
+          0.0,
+          469.0,
+          0.0,
+          380.0
+        ]
+      }
+    }
+  },
+  "assets.IconAlarm": {
+    "id": 314,
+    "symbols": [
+      "assets.IconAlarm",
+      "assets.IconAlarm"
+    ],
+    "bounds": [
+      0.0,
+      60.0,
+      0.0,
+      68.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.IconAlarm.1.png",
+        "width": 60,
+        "height": 68,
+        "content_bounds": [
+          0.0,
+          60.0,
+          0.0,
+          68.0
+        ]
+      }
+    }
+  },
+  "assets.icons.BattleInfoIcons": {
+    "id": 329,
+    "symbols": [
+      "assets.icons.BattleInfoIcons",
+      "assets.icons.BattleInfoIcons"
+    ],
+    "bounds": [
+      -2.0,
+      20.0,
+      -3.0,
+      20.0
+    ],
+    "origin": [
+      2.0,
+      3.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.BattleInfoIcons.1.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          15.0,
+          1.0,
+          16.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.BattleInfoIcons.2.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          2.0,
+          16.0,
+          0.0,
+          17.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.BattleInfoIcons.3.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          17.0,
+          0.0,
+          17.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.icons.BattleInfoIcons.4.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          15.0,
+          1.0,
+          16.0
+        ]
+      },
+      "5": {
+        "file": "sprites/assets.icons.BattleInfoIcons.5.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          -1.0,
+          17.0,
+          1.0,
+          16.0
+        ]
+      },
+      "6": {
+        "file": "sprites/assets.icons.BattleInfoIcons.6.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          -2.0,
+          15.0,
+          0.0,
+          18.0
+        ]
+      },
+      "7": {
+        "file": "sprites/assets.icons.BattleInfoIcons.7.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          -2.0,
+          20.0,
+          -3.0,
+          20.0
+        ]
+      },
+      "8": {
+        "file": "sprites/assets.icons.BattleInfoIcons.8.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          0.0,
+          18.0,
+          1.0,
+          17.0
+        ]
+      },
+      "9": {
+        "file": "sprites/assets.icons.BattleInfoIcons.9.png",
+        "width": 22,
+        "height": 23,
+        "content_bounds": [
+          1.0,
+          17.0,
+          1.0,
+          17.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowUpBlue": {
+    "id": 372,
+    "symbols": [
+      "ScrollArrowUpBlue",
+      "ScrollArrowUpBlue"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUpBlue.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "assets.scroller.color.ScrollTrackBlue": {
+    "id": 373,
+    "symbols": [
+      "assets.scroller.color.ScrollTrackBlue",
+      "assets.scroller.color.ScrollTrackBlue"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollTrackBlue.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.scroller.color.ScrollThumbSkinBlue": {
+    "id": 374,
+    "symbols": [
+      "assets.scroller.color.ScrollThumbSkinBlue",
+      "assets.scroller.color.ScrollThumbSkinBlue"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollThumbSkinBlue.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "character_376": {
+    "id": 376,
+    "symbols": [
+      "character_376"
+    ],
+    "bounds": [
+      0.05,
+      82.05,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.05,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_376.1.png",
+        "width": 82,
+        "height": 22,
+        "content_bounds": [
+          0.05,
+          82.05,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowUp_downSkin": {
+    "id": 379,
+    "symbols": [
+      "ScrollArrowUp_downSkin",
+      "ScrollArrowUp_downSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUp_downSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowDown_downSkin": {
+    "id": 381,
+    "symbols": [
+      "ScrollArrowDown_downSkin",
+      "ScrollArrowDown_downSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDown_downSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollThumb_downSkin": {
+    "id": 382,
+    "symbols": [
+      "ScrollThumb_downSkin",
+      "ScrollThumb_downSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollThumb_downSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowDown_overSkin": {
+    "id": 383,
+    "symbols": [
+      "ScrollArrowDown_overSkin",
+      "ScrollArrowDown_overSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDown_overSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollThumb_overSkin": {
+    "id": 384,
+    "symbols": [
+      "ScrollThumb_overSkin",
+      "ScrollThumb_overSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollThumb_overSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowUp_overSkin": {
+    "id": 385,
+    "symbols": [
+      "ScrollArrowUp_overSkin",
+      "ScrollArrowUp_overSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUp_overSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowUp_upSkin": {
+    "id": 386,
+    "symbols": [
+      "ScrollArrowUp_upSkin",
+      "ScrollArrowUp_upSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUp_upSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollThumb_upSkin": {
+    "id": 387,
+    "symbols": [
+      "ScrollThumb_upSkin",
+      "ScrollThumb_upSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollThumb_upSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowDown_upSkin": {
+    "id": 388,
+    "symbols": [
+      "ScrollArrowDown_upSkin",
+      "ScrollArrowDown_upSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDown_upSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowDown_disabledSkin": {
+    "id": 389,
+    "symbols": [
+      "ScrollArrowDown_disabledSkin",
+      "ScrollArrowDown_disabledSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDown_disabledSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowUp_disabledSkin": {
+    "id": 390,
+    "symbols": [
+      "ScrollArrowUp_disabledSkin",
+      "ScrollArrowUp_disabledSkin"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUp_disabledSkin.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollBar_thumbIcon": {
+    "id": 392,
+    "symbols": [
+      "ScrollBar_thumbIcon",
+      "ScrollBar_thumbIcon"
+    ],
+    "bounds": [
+      0.0,
+      5.0,
+      0.0,
+      7.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollBar_thumbIcon.1.png",
+        "width": 5,
+        "height": 7,
+        "content_bounds": [
+          0.0,
+          5.0,
+          0.0,
+          7.0
+        ]
+      }
+    }
+  },
+  "fl.controls.UIScrollBar": {
+    "id": 393,
+    "symbols": [
+      "fl.controls.UIScrollBar",
+      "fl.controls.UIScrollBar"
+    ],
+    "bounds": [
+      0.0,
+      300.0,
+      0.0,
+      245.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.UIScrollBar.1.png",
+        "width": 300,
+        "height": 245,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          100.00003051757812
+        ]
+      },
+      "2": {
+        "file": "sprites/fl.controls.UIScrollBar.2.png",
+        "width": 300,
+        "height": 245,
+        "content_bounds": [
+          34.0,
+          300.0,
+          18.0,
+          245.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowDownBlue": {
+    "id": 395,
+    "symbols": [
+      "ScrollArrowDownBlue",
+      "ScrollArrowDownBlue"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDownBlue.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "List_skin": {
+    "id": 397,
+    "symbols": [
+      "List_skin",
+      "List_skin"
+    ],
+    "bounds": [
+      1.0,
+      272.0,
+      1.0,
+      191.0
+    ],
+    "origin": [
+      -1.0,
+      -1.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/List_skin.1.png",
+        "width": 271,
+        "height": 190,
+        "content_bounds": [
+          1.0,
+          272.0,
+          1.0,
+          191.0
+        ]
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_upSkin": {
+    "id": 398,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_upSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_upSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_upSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledUpSkin": {
+    "id": 399,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledUpSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledUpSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledUpSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_downSkin": {
+    "id": 400,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_downSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_downSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_downSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_overSkin": {
+    "id": 401,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_overSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_overSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_overSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_selectedDisabledSkin": {
+    "id": 402,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_selectedDisabledSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_selectedDisabledSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_selectedDisabledSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_selectedDownSkin": {
+    "id": 403,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_selectedDownSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_selectedDownSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_selectedDownSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_selectedOverSkin": {
+    "id": 404,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_selectedOverSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_selectedOverSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_selectedOverSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_selectedUpSkin": {
+    "id": 405,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_selectedUpSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_selectedUpSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_selectedUpSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.PadlockIcon": {
+    "id": 408,
+    "symbols": [
+      "assets.cellrenderer.battlelist.PadlockIcon",
+      "assets.cellrenderer.battlelist.PadlockIcon"
+    ],
+    "bounds": [
+      0.0,
+      8.0,
+      0.0,
+      10.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.PadlockIcon.1.png",
+        "width": 8,
+        "height": 10,
+        "content_bounds": [
+          0.0,
+          8.0,
+          0.0,
+          10.0
+        ]
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledOverSkin": {
+    "id": 409,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledOverSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledOverSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledOverSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledDownSkin": {
+    "id": 410,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledDownSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledDownSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledDownSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedUpSkin": {
+    "id": 411,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedUpSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedUpSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledSelectedUpSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedOverSkin": {
+    "id": 412,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedOverSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedOverSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledSelectedOverSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedDownSkin": {
+    "id": 413,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedDownSkin",
+      "assets.cellrenderer.battlelist.CellRenderer_disabledSelectedDownSkin"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRenderer_disabledSelectedDownSkin.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "fl.controls.listClasses.CellRenderer": {
+    "id": 414,
+    "symbols": [
+      "fl.controls.listClasses.CellRenderer",
+      "fl.controls.listClasses.CellRenderer"
+    ],
+    "bounds": [
+      149.0,
+      157.0,
+      15.6,
+      25.6
+    ],
+    "origin": [
+      -149.0,
+      -15.6
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.listClasses.CellRenderer.1.png",
+        "width": 311,
+        "height": 226,
+        "content_bounds": null
+      },
+      "2": {
+        "file": "sprites/fl.controls.listClasses.CellRenderer.2.png",
+        "width": 311,
+        "height": 226,
+        "content_bounds": [
+          149.0,
+          157.0,
+          15.6,
+          25.6
+        ]
+      }
+    }
+  },
+  "fl.controls.List": {
+    "id": 415,
+    "symbols": [
+      "fl.controls.List",
+      "fl.controls.List"
+    ],
+    "bounds": [
+      0.1,
+      182.0,
+      0.0,
+      333.2469787597656
+    ],
+    "origin": [
+      -0.1,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.List.1.png",
+        "width": 336,
+        "height": 492,
+        "content_bounds": [
+          0.1,
+          100.1,
+          0.0,
+          100.00003051757812
+        ]
+      },
+      "2": {
+        "file": "sprites/fl.controls.List.2.png",
+        "width": 336,
+        "height": 492,
+        "content_bounds": [
+          68.38970947265625,
+          182.0,
+          30.7896484375,
+          333.2469787597656
+        ]
+      }
+    }
+  },
+  "assets.windowinner.elemets.WindowInnerBottomLeftCorner": {
+    "id": 424,
+    "symbols": [
+      "assets.windowinner.elemets.WindowInnerBottomLeftCorner",
+      "assets.windowinner.elemets.WindowInnerBottomLeftCorner"
+    ],
+    "bounds": [
+      0.0,
+      6.0,
+      0.0,
+      6.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerBottomLeftCorner.1.png",
+        "width": 6,
+        "height": 6,
+        "content_bounds": [
+          0.0,
+          6.0,
+          0.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "assets.windowinner.elemets.WindowInnerTopRightCorner": {
+    "id": 428,
+    "symbols": [
+      "assets.windowinner.elemets.WindowInnerTopRightCorner",
+      "assets.windowinner.elemets.WindowInnerTopRightCorner"
+    ],
+    "bounds": [
+      0.0,
+      6.0,
+      0.0,
+      6.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerTopRightCorner.1.png",
+        "width": 6,
+        "height": 6,
+        "content_bounds": [
+          0.0,
+          6.0,
+          0.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "assets.windowinner.elemets.WindowInnerBlink": {
+    "id": 435,
+    "symbols": [
+      "assets.windowinner.elemets.WindowInnerBlink",
+      "assets.windowinner.elemets.WindowInnerBlink"
+    ],
+    "bounds": [
+      0.5,
+      310.5,
+      0.0,
+      174.0
+    ],
+    "origin": [
+      -0.5,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerBlink.1.png",
+        "width": 310,
+        "height": 174,
+        "content_bounds": [
+          0.5,
+          310.5,
+          0.0,
+          174.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerBlink.2.png",
+        "width": 310,
+        "height": 174,
+        "content_bounds": [
+          0.5,
+          310.5,
+          0.0,
+          174.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerBlink.3.png",
+        "width": 310,
+        "height": 174,
+        "content_bounds": [
+          0.5,
+          310.5,
+          0.0,
+          174.0
+        ]
+      }
+    }
+  },
+  "assets.windowinner.elemets.WindowInnerBottomRightCorner": {
+    "id": 439,
+    "symbols": [
+      "assets.windowinner.elemets.WindowInnerBottomRightCorner",
+      "assets.windowinner.elemets.WindowInnerBottomRightCorner"
+    ],
+    "bounds": [
+      0.0,
+      6.0,
+      0.0,
+      6.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerBottomRightCorner.1.png",
+        "width": 6,
+        "height": 6,
+        "content_bounds": [
+          0.0,
+          6.0,
+          0.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "assets.windowinner.elemets.WindowInnerTopLeftCorner": {
+    "id": 443,
+    "symbols": [
+      "assets.windowinner.elemets.WindowInnerTopLeftCorner",
+      "assets.windowinner.elemets.WindowInnerTopLeftCorner"
+    ],
+    "bounds": [
+      0.0,
+      6.0,
+      0.0,
+      6.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.windowinner.elemets.WindowInnerTopLeftCorner.1.png",
+        "width": 6,
+        "height": 6,
+        "content_bounds": [
+          0.0,
+          6.0,
+          0.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "assets.icons.IconGarageMod": {
+    "id": 453,
+    "symbols": [
+      "assets.icons.IconGarageMod",
+      "assets.icons.IconGarageMod"
+    ],
+    "bounds": [
+      0.0,
+      36.0,
+      0.0,
+      7.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.IconGarageMod.1.png",
+        "width": 36,
+        "height": 7,
+        "content_bounds": [
+          0.0,
+          36.0,
+          0.0,
+          7.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icons.IconGarageMod.2.png",
+        "width": 36,
+        "height": 7,
+        "content_bounds": [
+          0.0,
+          36.0,
+          0.0,
+          7.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icons.IconGarageMod.3.png",
+        "width": 36,
+        "height": 7,
+        "content_bounds": [
+          0.0,
+          36.0,
+          0.0,
+          7.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.icons.IconGarageMod.4.png",
+        "width": 36,
+        "height": 7,
+        "content_bounds": [
+          0.0,
+          36.0,
+          0.0,
+          7.0
+        ]
+      }
+    }
+  },
+  "assets.icon.PaymentsIcon": {
+    "id": 509,
+    "symbols": [
+      "assets.icon.PaymentsIcon",
+      "assets.icon.PaymentsIcon"
+    ],
+    "bounds": [
+      0.0,
+      141.0,
+      0.0,
+      36.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icon.PaymentsIcon.1.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.icon.PaymentsIcon.2.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.icon.PaymentsIcon.3.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.icon.PaymentsIcon.4.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "5": {
+        "file": "sprites/assets.icon.PaymentsIcon.5.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "6": {
+        "file": "sprites/assets.icon.PaymentsIcon.6.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "7": {
+        "file": "sprites/assets.icon.PaymentsIcon.7.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "8": {
+        "file": "sprites/assets.icon.PaymentsIcon.8.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "9": {
+        "file": "sprites/assets.icon.PaymentsIcon.9.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "10": {
+        "file": "sprites/assets.icon.PaymentsIcon.10.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "11": {
+        "file": "sprites/assets.icon.PaymentsIcon.11.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "12": {
+        "file": "sprites/assets.icon.PaymentsIcon.12.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "13": {
+        "file": "sprites/assets.icon.PaymentsIcon.13.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "14": {
+        "file": "sprites/assets.icon.PaymentsIcon.14.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "15": {
+        "file": "sprites/assets.icon.PaymentsIcon.15.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "16": {
+        "file": "sprites/assets.icon.PaymentsIcon.16.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "17": {
+        "file": "sprites/assets.icon.PaymentsIcon.17.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "18": {
+        "file": "sprites/assets.icon.PaymentsIcon.18.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      },
+      "19": {
+        "file": "sprites/assets.icon.PaymentsIcon.19.png",
+        "width": 141,
+        "height": 36,
+        "content_bounds": [
+          0.0,
+          141.0,
+          0.0,
+          36.0
+        ]
+      }
+    }
+  },
+  "character_523": {
+    "id": 523,
+    "symbols": [
+      "character_523"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_523.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_523.2.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_523.3.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/character_523.4.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_528": {
+    "id": 528,
+    "symbols": [
+      "character_528"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_528.1.png",
+        "width": 23,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          22.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_528.2.png",
+        "width": 23,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "MainPanelSoundButton": {
+    "id": 529,
+    "symbols": [
+      "MainPanelSoundButton",
+      "MainPanelSoundButton"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelSoundButton.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelSoundButton.2.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelSoundButton.3.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelSoundButton.4.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_532": {
+    "id": 532,
+    "symbols": [
+      "character_532"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_532.1.png",
+        "width": 23,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "MainPanelBugButton": {
+    "id": 533,
+    "symbols": [
+      "MainPanelBugButton",
+      "MainPanelBugButton"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelBugButton.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelBugButton.2.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelBugButton.3.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelBugButton.4.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_536": {
+    "id": 536,
+    "symbols": [
+      "character_536"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_536.1.png",
+        "width": 23,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "MainPanelConfigButton": {
+    "id": 537,
+    "symbols": [
+      "MainPanelConfigButton",
+      "MainPanelConfigButton"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelConfigButton.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelConfigButton.2.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelConfigButton.3.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelConfigButton.4.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_541": {
+    "id": 541,
+    "symbols": [
+      "character_541"
+    ],
+    "bounds": [
+      0.0,
+      93.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_541.1.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/character_541.2.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/character_541.3.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/character_541.4.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "5": {
+        "file": "sprites/character_541.5.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "6": {
+        "file": "sprites/character_541.6.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "7": {
+        "file": "sprites/character_541.7.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "8": {
+        "file": "sprites/character_541.8.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_544": {
+    "id": 544,
+    "symbols": [
+      "character_544"
+    ],
+    "bounds": [
+      0.0,
+      21.0,
+      0.0,
+      21.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_544.1.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          0.0,
+          21.0,
+          0.0,
+          21.0
+        ]
+      }
+    }
+  },
+  "MainPanelBattlesButton": {
+    "id": 545,
+    "symbols": [
+      "MainPanelBattlesButton",
+      "MainPanelBattlesButton"
+    ],
+    "bounds": [
+      0.0,
+      93.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelBattlesButton.1.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelBattlesButton.2.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelBattlesButton.3.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelBattlesButton.4.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_548": {
+    "id": 548,
+    "symbols": [
+      "character_548"
+    ],
+    "bounds": [
+      0.0,
+      21.0,
+      0.0,
+      21.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_548.1.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          0.0,
+          21.0,
+          0.0,
+          21.0
+        ]
+      }
+    }
+  },
+  "MainPaneHallButton": {
+    "id": 549,
+    "symbols": [
+      "MainPaneHallButton",
+      "MainPaneHallButton"
+    ],
+    "bounds": [
+      0.0,
+      93.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPaneHallButton.1.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPaneHallButton.2.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPaneHallButton.3.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPaneHallButton.4.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_552": {
+    "id": 552,
+    "symbols": [
+      "character_552"
+    ],
+    "bounds": [
+      0.0,
+      21.0,
+      0.0,
+      21.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_552.1.png",
+        "width": 21,
+        "height": 21,
+        "content_bounds": [
+          0.0,
+          21.0,
+          0.0,
+          21.0
+        ]
+      }
+    }
+  },
+  "MainPanelGarageButton": {
+    "id": 553,
+    "symbols": [
+      "MainPanelGarageButton",
+      "MainPanelGarageButton"
+    ],
+    "bounds": [
+      0.0,
+      93.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelGarageButton.1.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelGarageButton.2.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelGarageButton.3.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelGarageButton.4.png",
+        "width": 93,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          93.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "character_556": {
+    "id": 556,
+    "symbols": [
+      "character_556"
+    ],
+    "bounds": [
+      0.0,
+      23.0,
+      0.0,
+      22.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/character_556.1.png",
+        "width": 23,
+        "height": 22,
+        "content_bounds": [
+          0.0,
+          23.0,
+          0.0,
+          22.0
+        ]
+      }
+    }
+  },
+  "MainPanelHelpButton": {
+    "id": 557,
+    "symbols": [
+      "MainPanelHelpButton",
+      "MainPanelHelpButton"
+    ],
+    "bounds": [
+      0.0,
+      28.0,
+      0.0,
+      29.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/MainPanelHelpButton.1.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "2": {
+        "file": "sprites/MainPanelHelpButton.2.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "3": {
+        "file": "sprites/MainPanelHelpButton.3.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      },
+      "4": {
+        "file": "sprites/MainPanelHelpButton.4.png",
+        "width": 28,
+        "height": 29,
+        "content_bounds": [
+          0.0,
+          28.0,
+          0.0,
+          29.0
+        ]
+      }
+    }
+  },
+  "TileList_skin": {
+    "id": 559,
+    "symbols": [
+      "TileList_skin",
+      "TileList_skin"
+    ],
+    "bounds": [
+      0.0,
+      272.0,
+      0.0,
+      191.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/TileList_skin.1.png",
+        "width": 272,
+        "height": 191,
+        "content_bounds": [
+          0.0,
+          272.0,
+          0.0,
+          191.0
+        ]
+      }
+    }
+  },
+  "fl.controls.TileList": {
+    "id": 560,
+    "symbols": [
+      "fl.controls.TileList",
+      "fl.controls.TileList"
+    ],
+    "bounds": [
+      0.0,
+      182.45,
+      0.0,
+      181.80141906738282
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.TileList.1.png",
+        "width": 336,
+        "height": 250,
+        "content_bounds": [
+          0.0,
+          100.0,
+          0.0,
+          100.00003051757812
+        ]
+      },
+      "2": {
+        "file": "sprites/fl.controls.TileList.2.png",
+        "width": 336,
+        "height": 250,
+        "content_bounds": [
+          64.95,
+          182.45,
+          39.59761962890625,
+          181.80141906738282
+        ]
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.PaydIcon": {
+    "id": 568,
+    "symbols": [
+      "assets.cellrenderer.battlelist.PaydIcon",
+      "assets.cellrenderer.battlelist.PaydIcon"
+    ],
+    "bounds": [
+      0.0,
+      10.0,
+      0.0,
+      10.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.PaydIcon.1.png",
+        "width": 10,
+        "height": 10,
+        "content_bounds": [
+          0.0,
+          10.0,
+          0.0,
+          10.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.cellrenderer.battlelist.PaydIcon.2.png",
+        "width": 10,
+        "height": 10,
+        "content_bounds": [
+          0.0,
+          10.0,
+          0.0,
+          10.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.cellrenderer.battlelist.PaydIcon.3.png",
+        "width": 10,
+        "height": 10,
+        "content_bounds": [
+          0.0,
+          10.0,
+          0.0,
+          10.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.cellrenderer.battlelist.PaydIcon.4.png",
+        "width": 10,
+        "height": 10,
+        "content_bounds": [
+          0.0,
+          10.0,
+          0.0,
+          10.0
+        ]
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.Abris": {
+    "id": 581,
+    "symbols": [
+      "assets.cellrenderer.battlelist.Abris",
+      "assets.cellrenderer.battlelist.Abris"
+    ],
+    "bounds": [
+      0.0,
+      53.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.1.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          53.0,
+          0.0,
+          14.0
+        ]
+      },
+      "2": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.2.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          53.0,
+          0.0,
+          14.0
+        ]
+      },
+      "3": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.3.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          14.0
+        ]
+      },
+      "4": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.4.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          26.0,
+          0.0,
+          14.0
+        ]
+      },
+      "5": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.5.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          27.0,
+          0.0,
+          14.0
+        ]
+      },
+      "6": {
+        "file": "sprites/assets.cellrenderer.battlelist.Abris.6.png",
+        "width": 53,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          26.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "assets.scroller.color.ScrollTrackRed": {
+    "id": 582,
+    "symbols": [
+      "assets.scroller.color.ScrollTrackRed",
+      "assets.scroller.color.ScrollTrackRed"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollTrackRed.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.scroller.color.ScrollThumbSkinRed": {
+    "id": 584,
+    "symbols": [
+      "assets.scroller.color.ScrollThumbSkinRed",
+      "assets.scroller.color.ScrollThumbSkinRed"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.scroller.color.ScrollThumbSkinRed.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "ScrollArrowUpRed": {
+    "id": 587,
+    "symbols": [
+      "ScrollArrowUpRed",
+      "ScrollArrowUpRed"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowUpRed.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "ScrollArrowDownRed": {
+    "id": 589,
+    "symbols": [
+      "ScrollArrowDownRed",
+      "ScrollArrowDownRed"
+    ],
+    "bounds": [
+      0.0,
+      15.0,
+      0.0,
+      14.0
+    ],
+    "origin": [
+      -0.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/ScrollArrowDownRed.1.png",
+        "width": 15,
+        "height": 14,
+        "content_bounds": [
+          0.0,
+          15.0,
+          0.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "controls.StepperButton": {
+    "id": 598,
+    "symbols": [
+      "controls.StepperButton",
+      "controls.StepperButton"
+    ],
+    "bounds": [
+      -1.0,
+      19.0,
+      0.0,
+      31.0
+    ],
+    "origin": [
+      1.0,
+      -0.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/controls.StepperButton.1.png",
+        "width": 20,
+        "height": 31,
+        "content_bounds": [
+          0.0,
+          19.0,
+          0.0,
+          31.0
+        ]
+      },
+      "2": {
+        "file": "sprites/controls.StepperButton.2.png",
+        "width": 20,
+        "height": 31,
+        "content_bounds": [
+          0.0,
+          19.0,
+          0.0,
+          31.0
+        ]
+      },
+      "3": {
+        "file": "sprites/controls.StepperButton.3.png",
+        "width": 20,
+        "height": 31,
+        "content_bounds": [
+          -1.0,
+          19.0,
+          0.0,
+          31.0
+        ]
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellNormalUp": {
+    "id": 604,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellNormalUp",
+      "assets.cellrenderer.battlelist.CellNormalUp"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellNormalUp.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellOffSelected": {
+    "id": 605,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellOffSelected",
+      "assets.cellrenderer.battlelist.CellOffSelected"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellOffSelected.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellOffUp": {
+    "id": 606,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellOffUp",
+      "assets.cellrenderer.battlelist.CellOffUp"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellOffUp.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellNormalSelected": {
+    "id": 607,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellNormalSelected",
+      "assets.cellrenderer.battlelist.CellNormalSelected"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellNormalSelected.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "fl.controls.Button": {
+    "id": 614,
+    "symbols": [
+      "fl.controls.Button",
+      "fl.controls.Button"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.controls.Button.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellBlue": {
+    "id": 615,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellBlue",
+      "assets.cellrenderer.battlelist.CellBlue"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellBlue.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.cellrenderer.battlelist.CellRed": {
+    "id": 616,
+    "symbols": [
+      "assets.cellrenderer.battlelist.CellRed",
+      "assets.cellrenderer.battlelist.CellRed"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.cellrenderer.battlelist.CellRed.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  },
+  "assets.icons.ChatArrow": {
+    "id": 636,
+    "symbols": [
+      "assets.icons.ChatArrow",
+      "assets.icons.ChatArrow"
+    ],
+    "bounds": [
+      0.0,
+      10.0,
+      -1.0,
+      4.0
+    ],
+    "origin": [
+      -0.0,
+      1.0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/assets.icons.ChatArrow.1.png",
+        "width": 10,
+        "height": 5,
+        "content_bounds": [
+          0.0,
+          10.0,
+          -1.0,
+          4.0
+        ]
+      }
+    }
+  },
+  "fl.containers.UILoader": {
+    "id": 668,
+    "symbols": [
+      "fl.containers.UILoader",
+      "fl.containers.UILoader"
+    ],
+    "bounds": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "frames": {
+      "1": {
+        "file": "sprites/fl.containers.UILoader.1.png",
+        "width": 1,
+        "height": 1,
+        "content_bounds": null
+      }
+    }
+  }
+}

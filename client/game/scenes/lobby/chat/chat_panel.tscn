@@ -1,0 +1,56 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/chat/chat_panel.gd" id="1"]
+
+[node name="ChatPanel" type="PanelContainer"]
+script = ExtResource("1")
+
+[node name="Box" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Header" type="Label" parent="Box"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "LOBBY_CHAT_HEADER"
+
+[node name="StatusLabel" type="Label" parent="Box"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "CHAT_DISCONNECTED"
+
+[node name="MessagesFrame" type="PanelContainer" parent="Box"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"DeepPanel"
+
+[node name="Scroll" type="ScrollContainer" parent="Box/MessagesFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Messages" type="VBoxContainer" parent="Box/MessagesFrame/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="InputRow" type="HBoxContainer" parent="Box"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="MessageInput" type="LineEdit" parent="Box/InputRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0,30)
+max_length = 300
+
+[node name="SendButton" type="Button" parent="Box/InputRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(80,30)
+text = "CHAT_SEND"

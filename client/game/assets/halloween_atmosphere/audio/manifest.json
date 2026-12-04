@@ -1,0 +1,98 @@
+{
+  "sample_rate": 22050,
+  "channels": 1,
+  "bit_depth": 16,
+  "files": [
+    {
+      "name": "wind_cold.wav",
+      "kind": "loop",
+      "seconds": 28,
+      "peak": 0.2883,
+      "rms_dbfs": -26
+    },
+    {
+      "name": "forest_rustle.wav",
+      "kind": "loop",
+      "seconds": 22,
+      "peak": 0.2167,
+      "rms_dbfs": -30
+    },
+    {
+      "name": "fire_crackle.wav",
+      "kind": "loop",
+      "seconds": 12,
+      "peak": 0.4925,
+      "rms_dbfs": -30
+    },
+    {
+      "name": "fire_roar.wav",
+      "kind": "loop",
+      "seconds": 16,
+      "peak": 0.3723,
+      "rms_dbfs": -23
+    },
+    {
+      "name": "drone_dark.wav",
+      "kind": "loop",
+      "seconds": 36,
+      "peak": 0.1598,
+      "rms_dbfs": -29
+    },
+    {
+      "name": "owl_a.wav",
+      "kind": "oneshot",
+      "seconds": 2.47,
+      "peak": 0.5,
+      "rms_dbfs": -18.15
+    },
+    {
+      "name": "owl_b.wav",
+      "kind": "oneshot",
+      "seconds": 2.15,
+      "peak": 0.5,
+      "rms_dbfs": -18.7
+    },
+    {
+      "name": "owl_c.wav",
+      "kind": "oneshot",
+      "seconds": 2.35,
+      "peak": 0.5,
+      "rms_dbfs": -17.85
+    },
+    {
+      "name": "crow_a.wav",
+      "kind": "oneshot",
+      "seconds": 1.31,
+      "peak": 0.45,
+      "rms_dbfs": -26.02
+    },
+    {
+      "name": "crow_b.wav",
+      "kind": "oneshot",
+      "seconds": 1.32,
+      "peak": 0.45,
+      "rms_dbfs": -25.57
+    },
+    {
+      "name": "crow_c.wav",
+      "kind": "oneshot",
+      "seconds": 1.44,
+      "peak": 0.45,
+      "rms_dbfs": -24.71
+    },
+    {
+      "name": "bell_a.wav",
+      "kind": "oneshot",
+      "seconds": 4.2,
+      "peak": 0.32,
+      "rms_dbfs": -30.97
+    },
+    {
+      "name": "bell_b.wav",
+      "kind": "oneshot",
+      "seconds": 3.4,
+      "peak": 0.32,
+      "rms_dbfs": -29.69
+    }
+  ]
+}

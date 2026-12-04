@@ -1,0 +1,12 @@
+The overdrive's HUD logo and its activation sparkle, taken unchanged from the RSC client (Desktop\RSC\Client\library.swf;
+the embedded bitmaps as exported by FFDec into LT-flash/flash/src/library/scripts/_assets, read only). Owner request of
+2026-11-05: the overdrive on Shift, its logo in the bottom-left corner, with RSC's look and activation effect.
+
+  logo_bg.png     78 x 78  1226_alternativa.tanks.models.battle.gui.inventory.HudInventoryIcon_overdriveBg2xClass.png
+  logo_icon.png   78 x 78   692_alternativa.tanks.models.battle.gui.inventory.HudInventoryIcon_overdriveIconClass.png
+  logo_dark.png   78 x 78   984_alternativa.tanks.models.battle.gui.inventory.HudInventoryIcon_dark2xClass.png
+  sparkle.png    128 x 128  817_alternativa.tanks.models.tank.ultimate.UltimateEffectModel_overClass.png
+
+The code that uses them: scenes/battle/hud/overdrive_logo.gd (alternativa.tanks.models.battle.gui.ultimate.UltimateIndicator)
+and scenes/battle/effects/overdrive_sparkles.gd (alternativa.tanks.models.effects.ultimate.SparkleSphereEffect).
+The sound is assets/sfx/overdrive/overdrive.mp3, which is byte-identical to RSC's resource 1500011.

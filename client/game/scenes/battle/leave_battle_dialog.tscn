@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/leave_battle_dialog.gd" id="1_leave"]
+
+[node name="LeaveBattleDialog" type="Window"]
+visible = false
+size = Vector2i(420, 160)
+unresizable = true
+borderless = true
+transient = true
+exclusive = true
+transparent_bg = true
+script = ExtResource("1_leave")
+
+[node name="Frame" type="Panel" parent="."]
+offset_right = 420.0
+offset_bottom = 160.0
+
+[node name="BodyLabel" type="Label" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 24.0
+offset_right = 400.0
+offset_bottom = 95.0
+text = "BATTLE_LEAVE_CONFIRM"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="YesButton" type="Button" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 84.0
+offset_top = 115.0
+offset_right = 188.0
+offset_bottom = 148.0
+text = "COMMON_YES"
+
+[node name="NoButton" type="Button" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 232.0
+offset_top = 115.0
+offset_right = 336.0
+offset_bottom = 148.0
+text = "COMMON_NO"

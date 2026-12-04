@@ -1,0 +1,578 @@
+keys,en,ru
+GARAGE_SHOT_EFFECTS_HEADER,Shot Effects,Эффекты выстрела
+GARAGE_SHOT_EFFECTS_CONTAINER,From containers,Из контейнеров
+GARAGE_SHOT_EFFECTS_CONTAINER_DESCRIPTION,An Epic cosmetic reward from containers. Available on every modification.,Эпический косметический приз из контейнеров. Подходит для любой модификации.
+ERROR_SHOT_EFFECT_NOT_OWNED,You do not own this shot effect.,У вас нет этого эффекта выстрела.
+ERROR_HEALTH_FULL,Your tank is already fully repaired,Ваш танк уже полностью отремонтирован
+BATTLE_TEAM_ALERT,You are now playing for the %1 team,Вы играете за %1 команду
+BATTLE_TEAM_RED,red,красную
+BATTLE_TEAM_BLUE,blue,синюю
+MENU_TITLE,LineageTanks,LineageTanks
+MENU_VERSION,Version %s,Версия %s
+MENU_PLAY,PLAY,ИГРАТЬ
+MENU_DISCORD_TOOLTIP,Join our Discord,Наш Discord
+MENU_TIKTOK_TOOLTIP,Follow us on TikTok,Мы в TikTok
+COMMON_BACK,BACK,НАЗАД
+COMMON_OK,OK,ОК
+COMMON_CANCEL,Cancel,Отмена
+COMMON_CLOSE,CLOSE,ЗАКРЫТЬ
+COMMON_RETRY,RETRY,ПОВТОРИТЬ
+COMMON_YES,Yes,Да
+COMMON_NO,No,Нет
+LOADING_TITLE,Loading…,Загрузка…
+LOADING_RESOURCES,Loading resources,Загрузка ресурсов
+LOADING_FAILED,Failed to load resources,Не удалось загрузить ресурсы
+LOADING_WELCOME,Welcome back %s,С возвращением %s
+LOADING_ENTERING_LOBBY,Entering the lobby…,Входим в лобби…
+LOADING_LAUNCHER_REQUIRED,Start the game from the launcher.,Запустите игру через лаунчер.
+LOADING_TIP_RANKS,"Experience will give you new ranks, and ranks will open up new guns and hulls in the Garage!","Опыт даст тебе новые звания, а звания откроют новые пушки и корпуса в Гараже!"
+LOADING_TIP_COMBINE,Combine various hulls and guns. Find your own playing style!,Комбинируй разные корпуса и пушки. Найди свой стиль игры!
+LOADING_TIP_UPGRADE,"Improve hulls and guns in your garage. Become stronger, fitter and faster!","Улучшай корпуса и пушки в своём гараже. Стань сильнее, выносливее и быстрее!"
+LOADING_TIP_BATTLE_LIST,"Battles shown in grey in the battle list do not suit your rank. Earn stars on your shoulder straps by destroying enemy tanks in battle. Bad is the recruit who does not dream of becoming a marshal!","Серым цветом в списке битв обозначены те из них, которые не подходят тебе по званию. Копи звёзды на погонах, уничтожая чужие танки в бою. Плох тот новобранец, который не мечтает стать маршалом!"
+LOADING_TIP_CONTROLS,Try using alternative tank controls!,Попробуй использовать другой способ управления!
+LOADING_TIP_WEAPONS,Learn the features of each weapon. Develop your own tactics!,Изучи особенности каждой пушки. Найди свою тактику!
+LOADING_TIP_STATISTICS,Assess the situation in battle. Press [color=#ffe400]Tab[/color] to see detailed statistics!,"Оцени ситуацию в бою. Нажми [color=#ffe400]Tab[/color], чтобы увидеть подробную статистику!"
+AUTH_TAB_LOGIN,LOG IN,ВХОД
+AUTH_TAB_REGISTER,REGISTER,РЕГИСТРАЦИЯ
+AUTH_USERNAME,Username,Имя пользователя
+AUTH_PASSWORD,Password,Пароль
+AUTH_CONFIRM_PASSWORD,Confirm password,Подтвердите пароль
+AUTH_LOGIN_BUTTON,LOG IN,ВОЙТИ
+AUTH_REGISTER_BUTTON,CREATE ACCOUNT,СОЗДАТЬ АККАУНТ
+AUTH_IN_PROGRESS,Please wait…,Подождите…
+AUTH_ERROR_USERNAME_RULES,"Username: 3–20 letters, digits or _","Имя: 3–20 букв, цифр или _"
+AUTH_ERROR_PASSWORD_RULES,Password must be 8–64 characters,Пароль: от 8 до 64 символов
+AUTH_ERROR_PASSWORDS_MISMATCH,Passwords do not match,Пароли не совпадают
+AUTH_ERROR_INVALID_CREDENTIALS,Wrong username or password,Неверное имя или пароль
+AUTH_ERROR_USERNAME_TAKEN,This username is already taken,Это имя уже занято
+AUTH_ERROR_NETWORK,Cannot reach the server,Сервер недоступен
+AUTH_ERROR_SERVER,"Server error, please try again","Ошибка сервера, попробуйте снова"
+LOBBY_CHAT_HEADER,COMMUNICATOR,КОММУНИКАТОР
+CHAT_PLACEHOLDER,Type a message…,Введите сообщение…
+CHAT_SEND,SEND,ОТПРАВИТЬ
+CHAT_DISCONNECTED,Disconnected. Reconnecting…,Нет соединения. Переподключение…
+BATTLE_LIST_HEADER,BATTLE LIST,СПИСОК БОЁВ
+BATTLE_CREATE,Create,Создать
+BATTLE_LIST_EMPTY,No battles yet — create one,Боёв пока нет — создайте свой
+BATTLE_LIST_NO_MATCH,No battles match the selected modes,Нет боёв с выбранными режимами
+MODE_DM,Deathmatch (DM),Все против всех (DM)
+MODE_TDM,Team Deathmatch (TDM),Командный бой (TDM)
+MODE_CTF,Capture the Flag (CTF),Захват флага (CTF)
+MODE_CP,Control Points (CP),Контрольные точки (CP)
+CREATE_TITLE,Create battle,Создать бой
+CREATE_NAME,Name:,Имя:
+CREATE_MAP,Map:,Карта:
+CREATE_THEME,Theme:,Тема:
+CREATE_MAP_THEME,Map theme,Тема карты
+CREATE_NIGHT_MODE,Night mode,Ночной режим
+CREATE_MODE_DM,Deathmatch,Каждый\nза себя
+CREATE_MODE_TDM,Team\nDeathmatch,Команда\nна команду
+CREATE_MODE_CTF,Capture\nThe Flag,Захват\nфлага
+CREATE_MODE_CP,Control\nPoints,Контрольные\nточки
+CREATE_MAX_PLAYERS,Max players,Max игроков
+MAP_PANEL_HEADER,MAP PANEL,ПАНЕЛЬ КАРТЫ
+MAP_NO_SELECTION,Select a battle from the list,Выберите бой из списка
+MAP_PLAYERS_PLAYING,Playing,Играют
+MAP_SLOTS_FREE,Free slots,Свободно мест
+MAP_TEAM_RED,Red team,Красная команда
+MAP_TEAM_BLUE,Blue team,Синяя команда
+MAP_JOIN_RED,Play,Играть
+MAP_JOIN_BLUE,Play,Играть
+MAP_LEAVE,LEAVE,ПОКИНУТЬ
+TOP_LEVEL_FORMAT,LVL {level},УР. {level}
+TOP_XP_FORMAT,{xp} / {next},{xp} / {next}
+TOP_CRYSTALS_TOOLTIP,Crystals,Кристаллы
+TOP_STARS_TOOLTIP,Stars,Звёзды
+TOP_GARAGE,GARAGE,ГАРАЖ
+TOP_SHOP,SHOP,МАГАЗИН
+TOP_MISSIONS,MISSIONS,МИССИИ
+TOP_FRIENDS,FRIENDS,ДРУЗЬЯ
+TOP_CLAN,CLAN,КЛАН
+TOP_SETTINGS,SETTINGS,НАСТРОЙКИ
+TOP_QUIT,QUIT,ВЫХОД
+RANK_RECRUIT,Recruit,Новобранец
+RANK_PRIVATE,Private,Рядовой
+RANK_GEFREITER,Gefreiter,Ефрейтор
+RANK_CORPORAL,Corporal,Капрал
+RANK_MASTER_CORPORAL,Master Corporal,Мастер-капрал
+RANK_SERGEANT,Sergeant,Сержант
+RANK_STAFF_SERGEANT,Staff Sergeant,Штаб-сержант
+RANK_MASTER_SERGEANT,Master Sergeant,Мастер-сержант
+RANK_FIRST_SERGEANT,First Sergeant,Первый сержант
+RANK_SERGEANT_MAJOR,Sergeant-Major,Сержант-майор
+RANK_WARRANT_OFFICER_1,Warrant Officer 1,Уорэнт-офицер 1
+RANK_WARRANT_OFFICER_2,Warrant Officer 2,Уорэнт-офицер 2
+RANK_WARRANT_OFFICER_3,Warrant Officer 3,Уорэнт-офицер 3
+RANK_WARRANT_OFFICER_4,Warrant Officer 4,Уорэнт-офицер 4
+RANK_WARRANT_OFFICER_5,Warrant Officer 5,Уорэнт-офицер 5
+RANK_THIRD_LIEUTENANT,Third Lieutenant,Младший лейтенант
+RANK_SECOND_LIEUTENANT,Second Lieutenant,Лейтенант
+RANK_FIRST_LIEUTENANT,First Lieutenant,Старший лейтенант
+RANK_CAPTAIN,Captain,Капитан
+RANK_MAJOR,Major,Майор
+RANK_LIEUTENANT_COLONEL,Lieutenant Colonel,Подполковник
+RANK_COLONEL,Colonel,Полковник
+RANK_BRIGADIER,Brigadier,Бригадир
+RANK_MAJOR_GENERAL,Major General,Генерал-майор
+RANK_LIEUTENANT_GENERAL,Lieutenant General,Генерал-лейтенант
+RANK_GENERAL,General,Генерал
+RANK_MARSHAL,Marshal,Маршал
+RANK_FIELD_MARSHAL,Field Marshal,Фельдмаршал
+RANK_COMMANDER,Commander,Командор
+RANK_GENERALISSIMO,Generalissimo,Генералиссимус
+RANK_LEGEND,Legend,Легенда
+RANKUP_TITLE,New rank!,Новое звание!
+RANKUP_TEXT,You have been promoted to {rank},Вам присвоено звание «{rank}»
+RANKUP_REWARD,+{crystals} crystals,+{crystals} кристаллов
+RANKUP_OK,OK,OK
+SETTINGS_TITLE,Settings,Настройки
+SETTINGS_LANGUAGE,Language,Язык
+SETTINGS_VOLUME,Master volume,Общая громкость
+SETTINGS_WEATHER_VOLUME,Weather sound,Звук погоды
+SETTINGS_SHOW_DAMAGE,Show damage,Показывать урон
+COMING_SOON,Coming soon,Скоро
+INFO_RECONNECTED,Connection restored,Соединение восстановлено
+ERROR_GENERIC,Something went wrong,Что-то пошло не так
+ERROR_CONNECTION_LOST,Not connected to the server,Нет соединения с сервером
+ERROR_SESSION_EXPIRED,Your session expired. Please log in again,Сессия истекла. Войдите снова
+ERROR_SESSION_REPLACED,You logged in from another place,Вход выполнен с другого устройства
+ERROR_CLIENT_OUTDATED,This version of the game is out of date. Update it in the launcher,Эта версия игры устарела. Обновите её в лаунчере
+ERROR_LINK_MISSING,Link is not configured,Ссылка не настроена
+ERROR_INVALID_PAYLOAD,Invalid request,Некорректный запрос
+ERROR_UNKNOWN_TYPE,Unknown request,Неизвестный запрос
+ERROR_RATE_LIMITED,You are sending messages too fast,Слишком частые сообщения
+ERROR_MESSAGE_TOO_LONG,Message is too long,Сообщение слишком длинное
+ERROR_MESSAGE_EMPTY,Message is empty,Пустое сообщение
+ERROR_MAP_NOT_FOUND,Map not found,Карта не найдена
+ERROR_INVALID_MODE,This mode is not available on the map,Режим недоступен на этой карте
+ERROR_INVALID_MAX_PLAYERS,Invalid number of players,Некорректное число игроков
+ERROR_BATTLE_NOT_FOUND,Battle no longer exists,Бой больше не существует
+ERROR_TEAM_FULL,This team is full,Команда заполнена
+ERROR_ALREADY_IN_TEAM,You are already in this team,Вы уже в этой команде
+ERROR_NOT_IN_BATTLE,You are not in a battle,Вы не в бою
+ERROR_TOO_SOON,Your weapon is still reloading,Оружие ещё перезаряжается
+ERROR_NOT_ALIVE,Your tank is destroyed,Ваш танк уничтожен
+ERROR_WRONG_TURRET,This is not the turret you have equipped,Эта пушка у вас не установлена
+ERROR_UNKNOWN_TARGET,That target is not in this battle,Эта цель не участвует в бою
+ERROR_INTERNAL_ERROR,Server error,Ошибка сервера
+TOP_LOBBY,Battles,Битвы
+GARAGE_CHAT_HEADER,CHAT,ЧАТ
+GARAGE_TANK_HEADER,YOUR TANK,ВАШ ТАНК
+GARAGE_INFO_HEADER,INFORMATION,ИНФОРМАЦИЯ
+GARAGE_TAB_TURRETS,Turrets,Пушки
+GARAGE_TAB_HULLS,Hulls,Корпуса
+GARAGE_TAB_PAINTS,Paints,Краски
+GARAGE_TAB_RESISTANCE,Protection,Защита
+GARAGE_TAB_SUPPLIES,Supplies,Припасы
+GARAGE_TAB_KITS,Kits,Наборы
+GARAGE_TAB_SPECIAL,Special,Особое
+GARAGE_EMPTY_CATEGORY,Nothing here yet,Здесь пока пусто
+GARAGE_PAINT_SEARCH_HINT,Search paints,Поиск красок
+GARAGE_PAINT_SEARCH_NONE,No paint matches the search,Нет красок по запросу
+GARAGE_LOADING,Loading garage…,Загрузка гаража…
+GARAGE_LOAD_FAILED,Could not load the garage,Не удалось загрузить гараж
+GARAGE_BUY_FORMAT,BUY {mod} · {price},КУПИТЬ {mod} · {price}
+GARAGE_BUY_PAINT_FORMAT,BUY · {price},КУПИТЬ · {price}
+GARAGE_BUY_KIT_FORMAT,BUY KIT · {price},КУПИТЬ НАБОР · {price}
+GARAGE_KIT_CONTENTS,In the kit:,В наборе:
+GARAGE_KIT_FULL_PRICE,Price of the items: {price} ◈,Цена предметов: {price} ◈
+GARAGE_KIT_DISCOUNT,Kit discount: -{percent}%,Скидка набора: -{percent}%
+GARAGE_KIT_TIME_LEFT,Offer ends in {time},Предложение закончится через {time}
+GARAGE_REQUIRES_RANK,REQUIRES {rank},НУЖЕН РАНГ: {rank}
+GARAGE_EQUIP,EQUIP,НАДЕТЬ
+GARAGE_EQUIPPED,EQUIPPED,НАДЕТО
+GARAGE_UNEQUIP,UNEQUIP,СНЯТЬ
+GARAGE_PROTECTION_AGAINST,Protection against {weapon}: {percent} %,Защита от {weapon}: {percent} %
+GARAGE_OWNED,OWNED,КУПЛЕНО
+GARAGE_MOD_FORMAT,M{level},M{level}
+GARAGE_TIME_LEFT_FORMAT,{days}d {hours}h,{days}д {hours}ч
+GARAGE_TIME_LEFT_HOURS_FORMAT,{hours}h,{hours}ч
+ERROR_NOT_ENOUGH_CRYSTALS,Not enough crystals,Недостаточно кристаллов
+ERROR_RANK_TOO_LOW,Your rank is too low for this,Ваш ранг слишком низкий
+ERROR_MINE_NEAR_BASE,A mine cannot be placed this close to a base.,Нельзя поставить мину так близко к базе.
+ERROR_MINE_NOT_FOUND,That mine is gone.,Этой мины больше нет.
+ERROR_ITEM_NOT_FOUND,Item not found,Предмет не найден
+ERROR_ALREADY_OWNED,You already own this item,У вас уже есть этот предмет
+ERROR_MAX_MODIFICATION,Already at the maximum modification,Уже максимальная модификация
+ERROR_NOT_OWNED,You do not own this item,У вас нет этого предмета
+ERROR_RESISTANCE_SLOTS_FULL,All protection slots are filled.,Все слоты защиты заняты.
+ERROR_RESISTANCE_ALREADY_EQUIPPED,This module is already in a protection slot.,Этот модуль уже установлен в слот защиты.
+ERROR_INVALID_QUANTITY,Invalid quantity,Некорректное количество
+ERROR_NOT_EQUIPPABLE,This item cannot be equipped,Этот предмет нельзя надеть
+ERROR_NOT_UPGRADABLE,This item cannot be upgraded,Этот предмет нельзя улучшить
+ERROR_NO_SUPPLIES,You have none of this supply left,Этот припас закончился
+GARAGE_OPEN,Open,Открыть
+CONTAINER_OPEN_FORMAT,Open {count},Открыть {count}
+CONTAINER_CLOSE,Close,Закрыть
+SPECTATOR_MODE_FREE,Free camera,Свободная камера
+SPECTATOR_MODE_FOCUS,Focus,Слежение
+SPECTATOR_MODE_CINEMATIC,Cinematic,Кинокамера
+SPECTATOR_MODE_HINT,C: camera mode   Space: next player   click a name: watch,C: режим камеры   Пробел: следующий игрок   клик по имени: смотреть
+ERROR_NOT_ENOUGH_CONTAINERS,You do not have enough containers,У вас недостаточно контейнеров
+ERROR_REQUEST_CONFLICT,This request was already used for a different opening,Этот запрос уже использован для другого открытия
+MAP_THEME_SUMMER,Summer,Лето
+MAP_THEME_AUTUMN,Autumn,Осень
+MAP_THEME_WINTER,Winter,Зима
+MAP_THEME_STORM,Storm,Гроза
+MAP_THEME_NIGHT,Night,Ночь
+MAP_THEME_WINTER_NIGHT,Winter Night,Зимняя ночь
+MAP_NIGHT_MODE,Night mode,Ночной режим
+BATTLE_LOADING,Loading map…,Загрузка карты…
+BATTLE_LOAD_FAILED,The map could not be loaded,Не удалось загрузить карту
+BATTLE_NOT_FOUND,This battle no longer exists,Этот бой больше не существует
+BATTLE_MAP_NOT_FOUND,The map files are not available on this computer,Файлы карты недоступны на этом компьютере
+BATTLE_SELF_DESTRUCT_IN,You will self-destruct in: {time},Вы самоуничтожитесь через: {time}
+BATTLE_LEFT_TOAST,You left the battle,Вы покинули бой
+BATTLE_LEAVE_CONFIRM,Leave the battle? Your score and fund will be lost.,Покинуть бой? Ваши очки и фонд будут потеряны.
+BONUS_HEALTH,REPAIR KIT,РЕМКОМПЛЕКТ
+BONUS_DOUBLE_ARMOR,DOUBLE ARMOR,ДВОЙНАЯ ЗАЩИТА
+BONUS_DOUBLE_DAMAGE,DOUBLE DAMAGE,ДВОЙНОЙ УРОН
+BONUS_NITRO,SPEED BOOST,УСКОРЕНИЕ
+BONUS_GOLD,GOLD BOX,ЗОЛОТОЙ ЯЩИК
+BONUS_CONTAINER,CONTAINER,КОНТЕЙНЕР
+BONUS_CRYSTAL,CRYSTALS,КРИСТАЛЛЫ
+BONUS_PICKUP_AMOUNT,{bonus} +{amount},{bonus} +{amount}
+BATTLE_SCORE_PING,Ping,Пинг
+BATTLE_FPS,FPS,FPS
+BATTLE_PING_MS,{ping} ms,{ping} мс
+BATTLE_SCORE_PLAYER,Nickname,Игрок
+BATTLE_SCORE_KILLS,Destroyed,Уничтожил
+BATTLE_SCORE_DEATHS,Lost,Уничтожен
+BATTLE_SCORE_RATIO,D/L,У/П
+BATTLE_SCORE_PLAYERS,Players,Игроки
+SETTINGS_TAB_GENERAL,GENERAL,ОБЩИЕ
+SETTINGS_TAB_GRAPHICS,GRAPHICS,ГРАФИКА
+SETTINGS_TAB_ACCOUNT,ACCOUNT,АККАУНТ
+SETTINGS_TAB_CONTROLS,CONTROLS,УПРАВЛЕНИЕ
+SETTINGS_GFX_SHADOWS,Dynamic shadows,Динамические тени
+SETTINGS_GFX_FOG,Fog,Туман
+SETTINGS_GFX_ANTI_ALIASING,Anti-aliasing,Сглаживание
+SETTINGS_GFX_PARTICLES,Soft particles,Мягкие частицы
+SETTINGS_GFX_TEXTURE_FILTERING,Anisotropic filtering,Анизотропная фильтрация
+SETTINGS_GFX_MIPMAPPING,Mip-mapping,Мип-маппинг
+SETTINGS_GFX_DYNAMIC_LIGHT,Dynamic lighting,Динамическое освещение
+SETTINGS_GFX_SHOW_FPS,Show FPS and ping,Показывать FPS и пинг
+SETTINGS_GFX_SHOT_MARKS,Shot marks,Следы от выстрелов
+SETTINGS_GFX_REFRESH_RATE,Display: {hz} Hz,Экран: {hz} Гц
+SETTINGS_GFX_REFRESH_UNKNOWN,Display: refresh rate unknown,Экран: частота неизвестна
+SETTINGS_GFX_DECIMAL_SEPARATOR,.,","
+SETTINGS_GFX_NOTE,Every change applies immediately,Все изменения применяются сразу
+SETTINGS_GFX_VALUE_OFF,Off,Выкл
+SETTINGS_GFX_VALUE_ON,ON,ВКЛ
+SETTINGS_GFX_VALUE_ON_PLUS,ON+,ВКЛ+
+SETTINGS_GFX_RENDER_SCALE,3D scaling,Масштаб 3D
+SETTINGS_ACCOUNT_USERNAME,Player,Игрок
+SETTINGS_ACCOUNT_RANK,Rank,Звание
+SETTINGS_ACCOUNT_SIGNED_OUT,Not signed in,Вход не выполнен
+SETTINGS_ACCOUNT_LOG_OUT,LOG OUT,ВЫЙТИ
+SETTINGS_CONTROLS_FORWARD,Move forward,Вперёд
+SETTINGS_CONTROLS_BACK,Move back,Назад
+SETTINGS_CONTROLS_TURN_LEFT,Turn left,Поворот влево
+SETTINGS_CONTROLS_TURN_RIGHT,Turn right,Поворот вправо
+SETTINGS_CONTROLS_TURRET_LEFT,Turret left,Башня влево
+SETTINGS_CONTROLS_TURRET_RIGHT,Turret right,Башня вправо
+SETTINGS_CONTROLS_TURRET_CENTER,Centre the turret,Башню по центру
+SETTINGS_CONTROLS_SELF_DESTRUCT,Self-destruct,Самоуничтожение
+SETTINGS_CONTROLS_OPEN_GARAGE,Open garage,Открыть гараж
+SETTINGS_CONTROLS_NOTE,Click a binding to change it. Esc cancels.,"Нажмите на назначение, чтобы изменить его. Esc — отмена."
+SETTINGS_CONTROLS_GROUP_MOVEMENT,Movement,Движение
+SETTINGS_CONTROLS_GROUP_TURRET,Turret,Башня
+SETTINGS_CONTROLS_GROUP_CAMERA,Camera,Камера
+SETTINGS_CONTROLS_GROUP_BATTLE,Battle,Бой
+SETTINGS_CONTROLS_GROUP_SUPPLIES,Supplies,Припасы
+SETTINGS_CONTROLS_CAMERA_UP,Raise camera,Поднять камеру
+SETTINGS_CONTROLS_CAMERA_DOWN,Lower camera,Опустить камеру
+SETTINGS_CONTROLS_FIRE,Fire,Огонь
+SETTINGS_CONTROLS_SCOREBOARD,Scoreboard (hold),Таблица счёта (удерживать)
+SETTINGS_CONTROLS_SUPPLY_REPAIR_KIT,Repair kit,Ремкомплект
+SETTINGS_CONTROLS_SUPPLY_DOUBLE_ARMOR,Double armor,Двойная защита
+SETTINGS_CONTROLS_SUPPLY_DOUBLE_DAMAGE,Double damage,Двойной урон
+SETTINGS_CONTROLS_SUPPLY_DOUBLE_SPEED,Speed boost,Ускорение
+SETTINGS_CONTROLS_SUPPLY_MINE,Mine,Мина
+SETTINGS_CONTROLS_SUPPLY_GOLD_BOX,Gold box,Золотой ящик
+SETTINGS_CONTROLS_UNBOUND,Not bound,Не назначено
+SETTINGS_CONTROLS_MOUSE_LEFT,Left mouse,Левая кнопка мыши
+SETTINGS_CONTROLS_MOUSE_RIGHT,Right mouse,Правая кнопка мыши
+SETTINGS_CONTROLS_MOUSE_MIDDLE,Middle mouse,Средняя кнопка мыши
+SETTINGS_CONTROLS_MOUSE_BUTTON_FORMAT,Mouse button {index},Кнопка мыши {index}
+SETTINGS_CONTROLS_PRESS_KEY,Press a key… (Esc cancels),Нажмите клавишу… (Esc — отмена)
+SETTINGS_CONTROLS_CONFLICT_FORMAT,{binding} was removed from {action}.,{binding} убрано из действия «{action}».
+MAP_PLAYERS,Players,Игроки
+MAP_JOIN,Play,Играть
+LOBBY_TITLE,Battle lobby,Боевое лобби
+LOBBY_SUBTITLE,Choose your battlefield. Make your mark.,Выберите поле боя. Покажите свой класс.
+BATTLE_HEALTH,Hull integrity,Прочность корпуса
+BATTLE_RELOAD,Weapon,Орудие
+BATTLE_WEAPON_READY,READY,ГОТОВО
+BATTLE_SCOREBOARD_HINT,TAB  ·  SCOREBOARD,TAB  ·  ТАБЛИЦА
+BATTLE_SUPPLIES,SUPPLIES,ПРИПАСЫ
+MAP_COPY_ID,Copy ID,Копировать ID
+MAP_SLOT_EMPTY,None,Нет
+BATTLE_SCORE_SCORE,Score,Очки
+TOP_SOUND,Sound,Звук
+TOP_FULLSCREEN,Fullscreen,Полный экран
+TOP_HELP,Help,Помощь
+GARAGE_YOUR_TANK,Your tank,Ваш танк
+GARAGE_INFORMATION,Information,Информация
+GARAGE_BUY,Buy,Купить
+GARAGE_BUY_BUTTON_RANK_LABEL,Rank,Ранг
+GARAGE_CONFIRM_BUY_QUESTION,Do you confirm the purchase?,Вы подтверждаете покупку?
+GARAGE_CONFIRM_UPGRADE_QUESTION,Do you confirm the upgrade??,Вы подтверждаете улучшение?
+GARAGE_CONFIRM_COST_PREFIX,For,за
+GARAGE_BUY_MOD_FORMAT,Buy M{n},Купить M{n}
+GARAGE_DEVICES,Skins,Скины
+GARAGE_DEVICES_HEADER,SKINS,СКИНЫ
+GARAGE_DEVICES_STANDARD,Standard settings,Стандартные настройки
+GARAGE_DEVICES_STANDARD_DESCRIPTION,Standard factory settings without any special effects,Стандартные заводские настройки без специальных эффектов
+GARAGE_DESCRIPTION,Description,Описание
+GARAGE_DEVICE_EQUIP,Equip,Установить
+GARAGE_DEVICE_EQUIPPED,Equipped,Установлено
+TIME_DAY,d,д
+TIME_HOUR,h,ч
+TIME_MINUTE,m,м
+TIME_SECOND,s,с
+AUTH_REMEMBER_ME,Remember me,Запомнить
+AUTH_CLASSIC_NEW_PLAYER,New player,Новый игрок
+AUTH_CLASSIC_EXISTING,Already registered,Есть аккаунт!
+AUTH_CLASSIC_REPEAT,Repeat:,Повтор:
+AUTH_CLASSIC_PLAY,Play,Играть
+AUTH_CLASSIC_CALLSIGN,Nickname:,Позывной:
+AUTH_CLASSIC_ACCOUNT_NOTE,You already have an account? No need to register.,Если у вас есть аккаунт регистрация не нужна.
+OBJECTIVE_DROP_FLAG,Drop flag,Сбросить флаг
+BATTLE_FUND,Battle fund,Фонд битвы
+BATTLE_RESTART,Battle restarts in,Битва начнётся через
+BATTLE_EXIT,Exit,Выйти
+BATTLE_STAT_CALLSIGN,Nickname,Позывной
+BATTLE_STAT_SCORE,Score,Счёт
+BATTLE_STAT_KILLS,Destroyed,Уничтожено
+BATTLE_STAT_DEATHS,Lost,Подбит
+BATTLE_STAT_KDRATIO,D/L,У/П
+BATTLE_STAT_REWARD,Reward,Приз
+CREATE_MAX_TEAM_SIZE,Max team size,Max команды
+CREATE_TIME_LIMIT,Time limit,Время
+CREATE_KILLS_LIMIT,Destroy limit,Уничтожений
+CREATE_FLAG_LIMIT,Flag limit,Флаги
+CREATE_POINTS_LIMIT,Score,Счёт
+CREATE_AUTOBALANCE,Autobalance,Автобаланс
+CREATE_FRIENDLY_FIRE,Friendly fire,Огонь по своим
+CREATE_PRIVATE,Private battle,Закрытая битва
+CREATE_REARM,Rearm,Перевооружение
+CREATE_BONUS_BOXES,Bonus boxes,Бонусные ящики
+CREATE_SUPPLIES,Supplies,Припасы
+CREATE_GOLDBOXES,Goldboxes,Золотые ящики
+CREATE_GOLD_DROPZONES_OFF,Dropzones Off,Зоны выкл.
+CREATE_GOLD_DROPZONES_ON,Dropzones On,Зоны вкл.
+CREATE_PROTECTION,Protection,Защита
+CREATE_FEATURES,Features,Возможности
+CREATE_FLASHBANG,Flashbang,Светошумовая граната
+CREATE_OVERDRIVE,Overdrive,Овердрайв
+CREATE_BONUS_REPAIR_KIT,Repair kit,Аптечка
+CREATE_BONUS_DOUBLE_ARMOR,Double armor,Двойная защита
+CREATE_BONUS_DOUBLE_DAMAGE,Double damage,Двойной урон
+CREATE_BONUS_DOUBLE_SPEED,Double speed,Двойная скорость
+CREATE_DOMINATION,Domination mode,Доминирование
+CREATE_FORMAT,Format,Формат
+CREATE_SETTING_ON,On,Вкл.
+CREATE_SETTING_OFF,Off,Выкл.
+CREATE_SETTING_INACTIVE_NOTE,* Not functional yet,* Пока не работает
+CREATE_SETTING_INACTIVE_HINT,Not functional yet: the choice is saved with the battle but changes nothing in the game.,"Пока не работает: выбор сохраняется с битвой, но ничего не меняет в игре."
+CREATE_SETTING_INACTIVE_MARK,(not functional yet),(пока не работает)
+CREATE_FORMAT_NONE,Without Format,Без формата
+CREATE_FORMAT_XP_BP,XP/BP,XP/BP
+CREATE_FORMAT_XP,XP,XP
+CREATE_FORMAT_BP,BP,BP
+CREATE_FORMAT_PARKOUR,Parkour,Паркур
+ERROR_CREATE_RANK_TOO_LOW,Your rank must be higher than private.,Ваш ранг должен быть выше рядового.
+ERROR_CREATE_FLOOD,You can create not more than three battles within 5 minutes.,Вы можете создавать не более трех битв в течении 5 минут.
+ERROR_INVALID_RANK_RANGE,This rank range is not allowed,Такой диапазон рангов недопустим
+ERROR_RANK_OUT_OF_RANGE,Your rank does not match this battle. Select one of the green colored battles.,"Эта битва ещё недоступна вам по рангу. Выберите одну из битв, подсвеченных зелёным цветом."
+ERROR_TEAM_UNBALANCED,This team has more players than the other,"В этой команде больше игроков, чем в другой"
+ERROR_EQUIPMENT_MISMATCH,Your equipment does not match the battle requirements,Ваше снаряжение не соответствует требованиям битвы
+ERROR_SUPPLIES_DISABLED,Supplies cannot be used in this battle,В этой битве нельзя использовать припасы
+ERROR_EQUIPMENT_CHANGE_DISABLED,Equipment cannot be changed in this battle,В этой битве нельзя сменить снаряжение
+BATTLE_MSG_CTF_GOT_ENEMY_FLAG,got enemy flag,взял вражеский флаг
+BATTLE_MSG_CTF_GOT_OUR_FLAG,has taken our flag,взял наш флаг
+BATTLE_MSG_CTF_LOST_OUR_FLAG,lost our flag,потерял наш флаг
+BATTLE_MSG_CTF_LOST_ENEMY_FLAG,lost enemy flag,потерял вражеский флаг
+BATTLE_MSG_CTF_RETURNED_OUR_FLAG,returned our flag,возвратил наш флаг
+BATTLE_MSG_CTF_RETURNED_ENEMY_FLAG,returned enemy flag,возвратил вражеский флаг
+BATTLE_MSG_CTF_OUR_FLAG_RETURNED,Our flag returned,Наш флаг возвращён
+BATTLE_MSG_CTF_ENEMY_FLAG_RETURNED,Enemy flag returned,Вражеский флаг возвращён
+BATTLE_MSG_CTF_CAPTURED_ENEMY_FLAG,captured enemy flag,доставил вражеский флаг
+BATTLE_MSG_CTF_CAPTURED_OUR_FLAG,captured our flag,доставил наш флаг
+BATTLE_MSG_CP_CAPTURED_BLUE,Blue captured the point {point},Синие захватили точку {point}
+BATTLE_MSG_CP_CAPTURED_RED,Red captured the point {point},Красные захватили точку {point}
+BATTLE_MSG_CP_LOST_BLUE,Blue lost control of the point {point},Синие потеряли контроль над точкой {point}
+BATTLE_MSG_CP_LOST_RED,Red lost control of the point {point},Красные потеряли контроль над точкой {point}
+BATTLE_MSG_GOLD_SOON,Gold box will be dropped soon,Скоро будет сброшен золотой ящик
+BATTLE_MSG_GOLD_TAKEN,has taken the gold box,взял золотой ящик
+BATTLE_MSG_GOLD_DROPPED,dropped gold box,сбросил золотой ящик
+BATTLE_MSG_CONTAINER_SOON,Container will be dropped soon,Скоро будет сброшен контейнер
+BATTLE_MSG_CONTAINER_TAKEN,has taken the container,взял контейнер
+BATTLE_FEED_JOINED,joined,вступил в бой
+BATTLE_FEED_LEFT,left,покинул бой
+BATTLE_FEED_SELF_DESTRUCTED,self-destructed,самоуничтожился
+BATTLE_FEED_EQUIPMENT_CHANGED,has changed equipment,сменил снаряжение
+SETTINGS_CONTROLS_BATTLE_CHAT,Open chat,Открыть чат
+CHAT_LABEL_TEAM,To team,Команде
+CHAT_LABEL_ALL,To all,Всем
+CHAT_SYS_UNKNOWN_COMMAND,Unknown command,Неизвестная команда
+BATTLE_CHAT_SYS_UNKNOWN_COMMAND,Command unknown,Неизвестная команда
+CHAT_SYS_NOT_ENOUGH_ARGUMENTS,Not enough arguments,Недостаточно аргументов
+CHAT_SYS_INVALID_NUMBER,Invalid number,Неверное число
+CHAT_SYS_NEGATIVE_EXPERIENCE,[SERVER]: Your experience points must not be negative!,[SERVER]: Очки опыта не могут быть отрицательными!
+CHAT_SYS_NOT_IN_BATTLE,You are not in a battle,Вы не в бою
+CHAT_SYS_BONUSES_DISABLED,Bonuses are disabled in this battle,В этой битве бонусы отключены
+CHAT_SYS_NO_GOLD_REGION,There is no free place for a gold box.,Нет свободного места для золотого ящика.
+CHAT_SYS_ROUND_FINISHED,The round is over. Try again after the restart.,Раунд окончен. Повторите после перезапуска.
+CHAT_SYS_PLAYER_NOT_FOUND,Player not found,Игрок не найден
+CHAT_SYS_PAINT_NOT_FOUND,Paint not found,Краска не найдена
+CHAT_SYS_PAINT_ALREADY_OWNED,The player already owns this paint,У игрока уже есть эта краска
+ERROR_NOT_FOR_SALE,This item is not for sale,Этот предмет не продаётся
+ERROR_FORBIDDEN,Not allowed,Недостаточно прав
+SETTINGS_MOUSE_CONTROL,Mouse controls,Управление мышью
+SETTINGS_MOUSE_SENSITIVITY,Mouse look sensitivity,Чувствительность мыши
+SETTINGS_MOUSE_Y_INVERSE,Mouse turn vertical inversion,Инверсия мыши по вертикали
+SETTINGS_MOUSE_Y_INVERSE_SHAFT_AIM,Mouse view vertical for shaft aim,Инверсия мыши по вертикали при прицеливании (Шафт)
+SETTINGS_INVERSE_BACK_DRIVING,Inverse turn controls while moving back,Инверсное управление при движении назад
+MAP_SPECTATE,Spectator,Наблюдатель
+BATTLE_CHAT_SPECTATOR_LABEL,    [Spectator]: ,    [Наблюдатель]: 
+BATTLE_MSG_CTF_SPEC_TAKEN,got flag,взял флаг
+BATTLE_MSG_CTF_SPEC_RETURNED,returned flag,возвратил флаг
+BATTLE_MSG_CTF_SPEC_LOST,lost flag,потерял флаг
+BATTLE_MSG_CTF_SPEC_CAPTURED,captured flag,доставил флаг
+BATTLE_MSG_CTF_SPEC_RED_FLAG_RETURNED,Red flag returned,Красный флаг возвращён
+BATTLE_MSG_CTF_SPEC_BLUE_FLAG_RETURNED,Blue flag returned,Синий флаг возвращён
+MAP_THEME_HALLOWEEN,Halloween,Хэллоуин
+BATTLE_AFK_KICKED,You were removed from the battle after 2 minutes without input.,Вы исключены из боя за 2 минуты бездействия.
+SETTINGS_GFX_LEGACY_BUSHES,Legacy bushes,Классические кусты
+SHOP_LOADING,Loading…,Загрузка…
+SHOP_UNAVAILABLE,Shop unavailable. Please reconnect and try again.,Магазин недоступен. Подключитесь заново и повторите попытку.
+SHOP_PURCHASES_UNAVAILABLE,Purchases are currently unavailable.,Покупки временно недоступны.
+SHOP_CRYSTALS,Crystals,Кристаллы
+SHOP_STARS,Stars,Звёзды
+SHOP_BATTLEPASS,Battle Pass,Боевой пропуск
+SHOP_CONTAINERS,Containers,Контейнеры
+SHOP_PREMIUM,Premium,Премиум
+SHOP_PREMIUM_DAYS,Premium · %d days,Премиум · %d дн.
+SHOP_BONUS_CRYSTALS,+%d bonus crystals,+%d бонусных кристаллов
+SHOP_BONUS_PREMIUM,%d Premium days,%d дн. Премиума
+CONTROL_OVERDRIVE,Overdrive,Овердрайв
+MENU_LOGIN,LOG IN,ВОЙТИ
+MENU_LOGIN_TOOLTIP,Sign in through the launcher,Войти через лаунчер
+MENU_ACCOUNT,ACCOUNT,АККАУНТ
+MENU_ACCOUNT_TOOLTIP,Manage your account in the launcher,Управление аккаунтом в лаунчере
+MENU_WEBSITE_TOOLTIP,Open our website,Открыть наш сайт
+ERROR_UPGRADE_STATE_CHANGED,The upgrade changed. Try again,Улучшение изменилось. Попробуйте ещё раз
+ERROR_SKIN_NOT_OWNED,You do not own this skin,У вас нет этого скина
+ERROR_SKIN_OWNED,You already own this skin,У вас уже есть этот скин
+ERROR_KIT_UNAVAILABLE,This kit is not available to you right now,Этот набор сейчас вам недоступен
+ERROR_KIT_PRICE_CHANGED,The price of the kit changed. Try again,Цена набора изменилась. Попробуйте ещё раз
+ERROR_ITEM_NOT_OWNED,You do not own this item,У вас нет этого предмета
+ERROR_VALIDATION_FAILED,The request is malformed,Некорректный запрос
+SETTINGS_TAB_AUDIO,AUDIO,ЗВУК
+SETTINGS_SUBTAB_DISPLAY,DISPLAY,ЭКРАН
+SETTINGS_SUBTAB_QUALITY,QUALITY,КАЧЕСТВО
+SETTINGS_BACK,Back,Назад
+SETTINGS_RESET_TAB,Reset tab,Сбросить вкладку
+SETTINGS_VRAM_USAGE,VRAM usage,Видеопамять
+SETTINGS_VRAM_MB_FORMAT,{mb} MB,{mb} МБ
+SETTINGS_SECTION_DISPLAY,Display,Экран
+SETTINGS_SECTION_COLOUR,Colour,Цвет
+SETTINGS_SECTION_VIEW,View,Обзор
+SETTINGS_SECTION_OVERALL,Overall,Общее качество
+SETTINGS_SECTION_AA,Anti-aliasing & filtering,Сглаживание и фильтрация
+SETTINGS_SECTION_LIGHT,Light & shadow,Свет и тени
+SETTINGS_SECTION_WORLD,World & effects,Мир и эффекты
+SETTINGS_SECTION_MOUSE,Mouse,Мышь
+SETTINGS_SECTION_GENERAL,General,Общие
+SETTINGS_SECTION_PROFILE,Profile,Профиль
+SETTINGS_SECTION_SESSION,Session,Сеанс
+SETTINGS_VALUE_ENABLED,Enabled,Включено
+SETTINGS_VALUE_DISABLED,Disabled,Отключено
+SETTINGS_PREVIEW_SCREEN_FORMAT,Screen {resolution},Экран {resolution}
+SETTINGS_PREVIEW_WINDOW_FORMAT,Window {resolution},Окно {resolution}
+SETTINGS_PREVIEW_WORLD_FORMAT,3D world {resolution},3D-мир {resolution}
+SETTINGS_DESC_DISPLAY_MODE,"How the game [y]takes the screen[/y]: in a window, as a borderless window over the whole screen, or in exclusive full screen.\n\nF11 switches between the window and borderless at any time.","Как игра [y]занимает экран[/y]: в окне, окном без рамки на весь экран или в полноэкранном режиме.\n\nF11 в любой момент переключает между окном и режимом без рамки."
+SETTINGS_DESC_RESOLUTION,"In a window this is the [y]size of the window[/y]. In borderless and full screen the window keeps the screen's size and the whole picture, interface included, is [y]drawn at this size and stretched over the screen[/y]: a 4:3 or 5:4 resolution on a wide screen gives a stretched picture with wider objects.\n\nA lower resolution is lighter on the graphics card and softer to look at. Only resolutions that fit this screen are listed.","В окне это [y]размер окна[/y]. В режиме без рамки и в полноэкранном окно остаётся размером с экран, а вся картинка, вместе с интерфейсом, [y]рисуется в этом размере и растягивается на весь экран[/y]: разрешение 4:3 или 5:4 на широком экране даёт растянутую картинку с более широкими объектами.\n\nМеньшее разрешение легче для видеокарты, но картинка мягче. В списке только те разрешения, которые помещаются на этом экране."
+SETTINGS_DESC_RENDER_SCALE,"The share of the resolution the [y]3D world is drawn at[/y] before it is stretched back to the window. The interface is always drawn at full size.\n\nLower values ease the load on the graphics card and blur the world.","Доля разрешения, в которой [y]рисуется 3D-мир[/y], прежде чем его растянут до размеров окна. Интерфейс всегда рисуется в полном размере.\n\nМеньшие значения снижают нагрузку на видеокарту и размывают картинку."
+SETTINGS_DESC_FPS_MODE,"[y]Adaptive[/y] holds the game at 60 frames a second. [y]Unlocked[/y] holds it at the refresh rate of the screen the window is on.\n\nThe game never runs at an unlimited frame rate and never uses VSync.","[y]Адаптивный[/y] держит игру на 60 кадрах в секунду. [y]По частоте экрана[/y] — на частоте обновления экрана, на котором находится окно.\n\nИгра никогда не работает с неограниченной частотой кадров и не использует вертикальную синхронизацию."
+SETTINGS_DESC_SHOW_FPS,Shows the [y]FPS and ping frame[/y] in the corner of the battle screen.,Показывает [y]рамку с FPS и пингом[/y] в углу экрана боя.
+SETTINGS_DESC_GAMMA,"Lifts or darkens the [y]mid-tones of the 3D picture[/y]; black and white stay where they are. 100 % changes nothing.\n\nRaise it if the shadows of a map are hard to read on your screen.","Осветляет или затемняет [y]средние тона 3D-картинки[/y]; чёрное и белое остаются на месте. 100 % ничего не меняет.\n\nУвеличьте, если на вашем экране плохо видно в тенях карты."
+SETTINGS_DESC_SATURATION,"How [y]strong the colours[/y] of the 3D picture are: lower values lead to grey, higher ones to vivid colour. 100 % changes nothing.","Насколько [y]насыщенны цвета[/y] 3D-картинки: меньшие значения ведут к серому, большие — к ярким цветам. 100 % ничего не меняет."
+SETTINGS_DESC_FOV,"Adds up to 20° to the [y]height and width of the battle camera's view[/y].\n\nA wider view shows more of the field around the tank and makes everything in it smaller. More of the map on screen is also more for the graphics card to draw.","Добавляет до 20° к [y]высоте и ширине обзора боевой камеры[/y].\n\nШирокий обзор показывает больше поля вокруг танка, но всё на экране становится мельче. Чем больше карты на экране, тем больше работы у видеокарты."
+SETTINGS_DESC_PRESET,"Sets the [y]quality rows together[/y] — anti-aliasing, filtering, mip-mapping, shadows, lighting, fog, skybox and particles — to Low, Medium, High or Ultra.\n\nIt reads Custom once a row that changes the picture is moved by hand. Display, colour and field of view are not touched.","Выставляет [y]строки качества разом[/y] — сглаживание, фильтрацию, мип-маппинг, тени, освещение, туман, небо и частицы — на «Низкое», «Среднее», «Высокое» или «Ультра».\n\nКак только строку, меняющую картинку, двигают вручную, здесь стоит «Пользовательский». Экран, цвет и поле зрения не затрагиваются."
+SETTINGS_DESC_AA_MODE,"How the [y]jagged edges[/y] of the 3D world are smoothed. MSAA draws extra samples per pixel: the sharpest and the heaviest. FXAA and SMAA smooth the finished frame: light, FXAA slightly blurry, SMAA sharper. Off leaves the edges as they are.","Как сглаживаются [y]«лесенки» на краях[/y] 3D-мира. MSAA рисует дополнительные сэмплы на пиксель: самое чёткое и самое тяжёлое. FXAA и SMAA сглаживают готовый кадр: это легко, FXAA слегка размывает, SMAA чётче. «Выкл.» оставляет края как есть."
+SETTINGS_DESC_MSAA_SAMPLES,"The [y]samples per pixel[/y] the MSAA mode draws with. More samples give cleaner edges and cost video memory and frame time.\n\nOnly used while Anti-aliasing is on MSAA.","[y]Число сэмплов на пиксель[/y] для режима MSAA. Чем их больше, тем чище края и тем больше расход видеопамяти и времени кадра.\n\nРаботает, только когда сглаживание — MSAA."
+SETTINGS_DESC_FILTERING,"Keeps [y]ground and wall textures sharp at a slant[/y], far down a street or across a field. Higher values sample the texture more often.","Сохраняет [y]текстуры земли и стен чёткими под углом[/y] — вдоль улицы или через поле. Чем выше значение, тем чаще читается текстура."
+SETTINGS_DESC_MIPMAPPING,"Draws [y]smaller copies of a texture[/y] on distant surfaces, which stops them shimmering as the tank moves. Disabled, every surface uses the full-size texture and far ones flicker.","Рисует [y]уменьшенные копии текстур[/y] на дальних поверхностях, чтобы они не рябили при движении. Если отключить, везде используется полная текстура и вдали появляется рябь."
+SETTINGS_DESC_SHADOWS,"The [y]sun's shadows[/y] of tanks, buildings and props. Higher levels are finer and reach further from the camera, and each costs more to draw. Off draws none; the sun still lights the map.","[y]Тени от солнца[/y] — от танков, зданий и объектов. На высоких уровнях они чётче и видны дальше от камеры, но рисовать их дороже. «Выкл.» — без теней; солнце по-прежнему освещает карту."
+SETTINGS_DESC_LIGHTING,"The [y]sun and the lights of the fight[/y]. Off: a flat light with no sun. Low: the sun, but shots, fires and bonus crates light nothing around them. Medium and High add those lights, High more of them at once.","[y]Солнце и огни боя[/y]. «Выкл.»: ровный свет без солнца. «Низкое»: солнце есть, но выстрелы, огонь и бонусные ящики ничего вокруг не освещают. «Среднее» и «Высокое» добавляют эти огни, «Высокое» — больше одновременно."
+SETTINGS_DESC_FOG,"The [y]haze of the map[/y] in the distance. High is the map's own fog, Medium and Low push it further away, Off removes it. It changes how a map looks, not how heavy it is to draw.","[y]Дымка карты[/y] вдали. «Высокое» — туман карты как есть, «Среднее» и «Низкое» отодвигают его дальше, «Выкл.» убирает. Меняется вид карты, а не нагрузка."
+SETTINGS_DESC_SKYBOX,"Draws the [y]map's sky[/y]. Off replaces it with a plain colour taken from the map's haze. Low to Ultra all draw the sky; on a map whose sky is a picture they look the same.","Рисует [y]небо карты[/y]. «Выкл.» заменяет его ровным цветом дымки карты. Уровни от «Низкого» до «Ультра» рисуют небо; на картах с небом-картинкой разницы между ними нет."
+SETTINGS_DESC_PARTICLES,"Smoke, dust and fire [y]fade softly[/y] where they meet the ground and walls, and weather and fire draw all their particles. Disabled, the edges are hard and those effects draw fewer particles.","Дым, пыль и огонь [y]мягко растворяются[/y] там, где касаются земли и стен, а погода и огонь рисуют все частицы. Если отключить, края становятся резкими, а частиц у этих эффектов меньше."
+SETTINGS_DESC_SHOT_MARKS,"A shot leaves a [y]mark on what it hits[/y]. Disabled, shots leave nothing behind.","Выстрел оставляет [y]след на том, во что попал[/y]. Если отключить, следов не остаётся."
+SETTINGS_DESC_LEGACY_BUSHES,Draws the maps' bushes with their [y]original models[/y] instead of the newer ones. The original bushes cast no shadow.,Рисует кусты на картах [y]оригинальными моделями[/y] вместо новых. Оригинальные кусты не отбрасывают тень.
+SETTINGS_DESC_LANGUAGE,"The language of the [y]whole interface[/y]. It changes at once, here and on every screen.",Язык [y]всего интерфейса[/y]. Меняется сразу — здесь и на всех экранах.
+SETTINGS_DESC_SHOW_DAMAGE,Shows the [y]floating damage numbers[/y] over the tanks you hit in a battle.,"Показывает [y]всплывающие цифры урона[/y] над танками, в которые вы попали в бою."
+SETTINGS_DESC_MASTER_VOLUME,"The volume of [y]everything the game plays[/y]: shots, engines, the map and the interface. 0 % is silence.","Громкость [y]всего, что звучит в игре[/y]: выстрелы, двигатели, карта и интерфейс. 0 % — тишина."
+SETTINGS_DESC_WEATHER_VOLUME,The volume of the [y]weather alone[/y]: the storm's rain and thunder and the autumn wind. The rest of the mix is not touched.,"Громкость [y]только погоды[/y]: дождь и гром грозы, осенний ветер. Остальные звуки не меняются."
+SETTINGS_DESC_MOUSE_CONTROL,"A click on the battle view [y]captures the mouse[/y]: the turret then follows it, the left button fires and the right one looks around. Esc gives the mouse back.\n\nDisabled, the tank is driven and aimed with the keys alone.","Щелчок по полю боя [y]захватывает мышь[/y]: башня следует за ней, левая кнопка стреляет, правая — осмотр. Esc возвращает курсор.\n\nЕсли отключить, танк управляется и наводится только с клавиатуры."
+SETTINGS_DESC_MOUSE_SENSITIVITY,"How far the [y]turret and the camera turn[/y] for the same movement of the mouse, from 1 to 20.","Насколько [y]поворачиваются башня и камера[/y] при одном и том же движении мыши, от 1 до 20."
+SETTINGS_DESC_MOUSE_Y_INVERSE,Reverses what moving the mouse [y]up and down[/y] — and its wheel — does to the camera's height.,"Меняет на обратное то, как движение мыши [y]вверх и вниз[/y] — и её колесо — действует на высоту камеры."
+SETTINGS_DESC_MOUSE_Y_INVERSE_SHAFT_AIM,Reverses the mouse's [y]vertical axis in Shaft's sniper scope[/y] and nowhere else.,Меняет на обратную [y]вертикальную ось мыши в снайперском прицеле Шафта[/y] — и только там.
+SETTINGS_DESC_BINDING,"[y]Click the row[/y], then press the key this action should have. Esc cancels.\n\nA key that another action already holds is taken from it; the line under the list says which action lost it.","[y]Щёлкните по строке[/y], затем нажмите клавишу для этого действия. Esc — отмена.\n\nЕсли клавиша уже назначена другому действию, она у него забирается; строка под списком скажет, у какого."
+SETTINGS_DESC_BINDING_MOUSE,This action also takes a [y]mouse button[/y].,Этому действию можно назначить и [y]кнопку мыши[/y].
+SETTINGS_DESC_ACCOUNT_PLAYER,The [y]account you are signed in with[/y].,"[y]Аккаунт, под которым вы вошли[/y]."
+SETTINGS_DESC_ACCOUNT_RANK,Your [y]rank[/y]. It rises with the experience you earn in battles.,"Ваше [y]звание[/y]. Оно растёт с опытом, заработанным в боях."
+SETTINGS_DESC_LOG_OUT,"[y]Ends this session[/y] and returns to the launcher, where you can sign in again or with another account.","[y]Завершает сеанс[/y] и возвращает в лаунчер, где можно войти снова или под другим аккаунтом."
+SETTINGS_GFX_SHOW_SKYBOX,Show skybox,Показывать небо
+SETTINGS_GFX_FULL_SCREEN,Full screen,Полный экран
+SETTINGS_GFX_FPS_UNLOCKED,Unlocked FPS,Без ограничения FPS
+SETTINGS_CONTROLS_RESET,Reset to defaults,Сбросить по умолчанию
+SHOP_WINDOW_TITLE,SHOP,МАГАЗИН
+SHOP_HEADER_TEXT,"This is where you can buy various goods to improve your gaming experience. You agree that the purchased goods will be credited to your Account upon completion of the payment process. Purchased goods that have been credited to Your account are not subject to the user's right of withdrawal.","Здесь вы можете купить различные товары, чтобы улучшить игровой процесс. Вы соглашаетесь с тем, что купленные товары будут зачислены на ваш аккаунт после завершения оплаты. Товары, зачисленные на ваш аккаунт, не подлежат возврату."
+SHOP_SPECIAL_OFFER,Special offer,Специальное предложение
+SHOP_SPECIAL_OFFER_TEXT,Temporary offer featuring a special item or special price.,Временное предложение с особым товаром или особой ценой.
+SHOP_FOOTER_TEXT,"If your payment did not reach us, or there is a problem with your transaction, please report the matter to us.","Если ваш платёж не дошёл или возникла проблема с транзакцией, сообщите нам об этом."
+SHOP_REPORT,Report,Сообщить
+SHOP_REPORT_SENT,Payment reports are not available yet.,Сообщения о платежах пока недоступны.
+SHOP_BONUS_DAYS,+%d days,+%d дн.
+SHOP_BONUS_DAY,+%d day,+%d дн.
+SHOP_PROMO,Promo code,Промокод
+SHOP_PROMO_TEXT,"Have a promo code? Enter it below and press Activate to receive its reward. A promo code can be used once per account.","Есть промокод? Введите его ниже и нажмите «Активировать», чтобы получить награду. Промокод можно использовать один раз на аккаунт."
+SHOP_PROMO_PLACEHOLDER,Enter promo code,Введите промокод
+SHOP_PROMO_ACTIVATE,Activate,Активировать
+SHOP_PROMO_EMPTY,Enter a promo code first.,Сначала введите промокод.
+SHOP_PROMO_ACTIVATED,Promo code activated!,Промокод активирован!
+SHOP_PROMO_REWARD_RANK,Rank: %s,Звание: %s
+SHOP_PROMO_REWARD_CRYSTALS,+%s crystals,+%s кристаллов
+SHOP_PROMO_REWARD_CONTAINERS,+%s containers,+%s контейнеров
+ERROR_PROMO_INVALID,This promo code does not exist,Такого промокода не существует
+ERROR_PROMO_ALREADY_USED,You have already used this promo code,Вы уже использовали этот промокод
+RENDERER_GUARD_TITLE,Graphics renderer,Графический рендерер
+RENDERER_GUARD_MISMATCH,"The game was asked to start with %s but the engine started %s.\n\nClose this message, then choose Vulkan with the gear button next to PLAY in the launcher.","Игру попросили запустить с %s, но движок запустил %s.\n\nЗакройте это сообщение, затем выберите Vulkan кнопкой с шестерёнкой рядом с кнопкой ИГРАТЬ в лаунчере."
+RENDERER_GUARD_GL_VERSION,"Your graphics driver provides OpenGL %s, but OpenGL 3.3 Core is required.\n\nClose this message, then choose Vulkan with the gear button next to PLAY in the launcher.","Ваш графический драйвер предоставляет OpenGL %s, но требуется OpenGL 3.3 Core.\n\nЗакройте это сообщение, затем выберите Vulkan кнопкой с шестерёнкой рядом с кнопкой ИГРАТЬ в лаунчере."
+PREMIUM_WELCOME,Welcome to the ranks of Premium tankers!,Добро пожаловать в ряды Премиум танкистов!
+PREMIUM_WELCOME_BACK,Welcome back to the ranks of Premium tankers!,С возвращением в ряды Премиум танкистов!
+PREMIUM_SOON_EXPIRES,Your Premium Account is about to expire.,Действие Премиума скоро заканчивается.
+PREMIUM_EXPIRED,Your Premium Account has expired.,Действие Премиума закончилось.
+PREMIUM_EXTEND,Extend,Продлить
+PREMIUM_TIME_LEFT,Premium {time},Премиум {time}
+PREMIUM_TIME_LEFT_TOOLTIP,Premium account: {time} left. Click to extend.,"Премиум-аккаунт: осталось {time}. Нажмите, чтобы продлить."
+RESULTS_PREMIUM_BONUS,+{bonus},+{bonus}
+SHOP_PROMO_REWARD_PREMIUM,+%d days of Premium,+%d дн. Премиума
+GARAGE_LEVEL_FORMAT,Level {n},Уровень {n}
+GARAGE_BUY_LEVEL_FORMAT,Level {n},Уровень {n}
+GARAGE_HULL_LEVEL_CAPTION,LEVEL,УРОВЕНЬ
+GARAGE_HULL_LEVEL_OF,/ {max},/ {max}
+GARAGE_HULL_LEVEL_MAX,Maximum level,Максимальный уровень
+GARAGE_HULL_LEVEL_NOT_OWNED,Buy the hull to start at Level 0,Купите корпус — он начнёт с уровня 0
+GARAGE_HULL_LEVEL_NEXT,Next: Level {n},Далее: уровень {n}
+GARAGE_HULL_LEVEL_REQUIRES,Requires,Нужно звание
+GARAGE_HULL_LEVEL_TO_MAX,To Level {max},До уровня {max}
+GARAGE_HULL_STAT_HULL_ARMOR,Protection,Защита
+GARAGE_HULL_STAT_HULL_SPEED,Top speed,Макс. скорость
+GARAGE_HULL_STAT_HULL_TURN_SPEED,Turn speed,Скорость поворота
+GARAGE_HULL_STAT_HULL_POWER,Power,Мощность
+GARAGE_HULL_STAT_HULL_MASS,Mass,Масса

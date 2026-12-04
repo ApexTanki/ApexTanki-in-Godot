@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ba361s5swhgbr"
+path="res://.godot/imported/Local contrast.glsl-2dcaf7882b2f072e9aee0b9f64a775c6.res"
+
+[deps]
+
+source_file="res://rendering/color_grading/Color grading/Local contrast.glsl"
+dest_files=["res://.godot/imported/Local contrast.glsl-2dcaf7882b2f072e9aee0b9f64a775c6.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bugiufvjpg41u"
+path="res://.godot/imported/blur_downscale.glsl-5e56c693437dfcbb2f50858582d5225f.res"
+
+[deps]
+
+source_file="res://rendering/color_grading/Color grading/blur_downscale.glsl"
+dest_files=["res://.godot/imported/blur_downscale.glsl-5e56c693437dfcbb2f50858582d5225f.res"]
+
+[params]
+

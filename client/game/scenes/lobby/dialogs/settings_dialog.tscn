@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/dialogs/settings_dialog.gd" id="1_settings"]
+
+[node name="SettingsDialog" type="Window"]
+transparent_bg = true
+size = Vector2i(775, 610)
+visible = false
+unresizable = true
+borderless = true
+transient = true
+exclusive = true
+script = ExtResource("1_settings")

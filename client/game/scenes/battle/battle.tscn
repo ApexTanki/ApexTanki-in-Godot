@@ -1,0 +1,291 @@
+[gd_scene load_steps=25 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/battle.gd" id="1_battle"]
+[ext_resource type="Script" path="res://scenes/battle/map/map_loader.gd" id="2_loader"]
+[ext_resource type="PackedScene" path="res://scenes/battle/player_tank.tscn" id="3_tank"]
+[ext_resource type="PackedScene" path="res://scenes/lobby/dialogs/settings_dialog.tscn" id="4_settings"]
+[ext_resource type="PackedScene" path="res://scenes/lobby/top_bar/top_bar.tscn" id="5_topbar"]
+[ext_resource type="PackedScene" path="res://scenes/battle/hud/health_bars.tscn" id="6_health"]
+[ext_resource type="PackedScene" path="res://scenes/battle/hud/suicide_indicator.tscn" id="16_suicide"]
+[ext_resource type="PackedScene" path="res://scenes/battle/hud/supply_bar.tscn" id="7_supply"]
+[ext_resource type="PackedScene" path="res://scenes/battle/hud/scoreboard.tscn" id="8_scoreboard"]
+[ext_resource type="PackedScene" path="res://scenes/lobby/dialogs/placeholder_dialog.tscn" id="9_placeholder"]
+
+[ext_resource type="Script" path="res://scenes/battle/hud/field_score.gd" id="10_fieldscore"]
+[ext_resource type="PackedScene" path="res://scenes/battle/weather/storm_weather.tscn" id="11_storm"]
+[ext_resource type="PackedScene" path="res://scenes/battle/ambience/map_ambience.tscn" id="12_ambience"]
+[ext_resource type="PackedScene" path="res://scenes/battle/weather/winter_blizzard.tscn" id="17_blizzard"]
+[ext_resource type="PackedScene" path="res://scenes/battle/weather/autumn_leaves.tscn" id="18_autumn"]
+[ext_resource type="PackedScene" path="res://scenes/battle/leave_battle_dialog.tscn" id="20_leave"]
+[ext_resource type="Script" path="res://scenes/battle/hud/battle_messages.gd" id="21_messages"]
+[ext_resource type="Script" path="res://scenes/battle/hud/battle_action_feed.gd" id="22_feed"]
+[ext_resource type="Script" path="res://scenes/battle/hud/user_titles.gd" id="23_titles"]
+[ext_resource type="Script" path="res://scenes/battle/atmosphere/halloween_atmosphere.gd" id="24_atmosphere"]
+[ext_resource type="PackedScene" path="res://scenes/loading/loader_window.tscn" id="25_tips_loader"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_battle"]
+sky_top_color = Color(0.36, 0.52, 0.72, 1)
+sky_horizon_color = Color(0.85, 0.87, 0.9, 1)
+ground_bottom_color = Color(0.25, 0.27, 0.28, 1)
+ground_horizon_color = Color(0.85, 0.87, 0.9, 1)
+
+[sub_resource type="Sky" id="Sky_battle"]
+sky_material = SubResource("ProceduralSkyMaterial_battle")
+
+[sub_resource type="Environment" id="Environment_battle"]
+background_mode = 2
+sky = SubResource("Sky_battle")
+ambient_light_source = 3
+ambient_light_color = Color(0.55, 0.58, 0.6, 1)
+ambient_light_sky_contribution = 0.4
+tonemap_mode = 0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.85, 0.87, 0.9, 1)
+fog_density = 0.086
+fog_sky_affect = 0.0
+fog_depth_begin = 60.0
+fog_depth_end = 400.0
+
+[node name="Battle" type="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_battle")
+
+[node name="World" type="Node3D" parent="."]
+unique_name_in_owner = true
+
+[node name="Environment" type="WorldEnvironment" parent="World"]
+unique_name_in_owner = true
+environment = SubResource("Environment_battle")
+
+[node name="Sun" type="DirectionalLight3D" parent="World"]
+unique_name_in_owner = true
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 50, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 200.0
+
+[node name="MapLoader" type="Node3D" parent="World"]
+unique_name_in_owner = true
+script = ExtResource("2_loader")
+load_on_ready = false
+create_debug_markers = false
+
+[node name="PlayerTank" parent="World" instance=ExtResource("3_tank")]
+unique_name_in_owner = true
+visible = false
+
+[node name="StormWeather" parent="World" instance=ExtResource("11_storm")]
+unique_name_in_owner = true
+
+[node name="WinterBlizzard" parent="World" instance=ExtResource("17_blizzard")]
+unique_name_in_owner = true
+
+[node name="AutumnLeaves" parent="World" instance=ExtResource("18_autumn")]
+unique_name_in_owner = true
+
+[node name="HalloweenAtmosphere" type="Node3D" parent="World"]
+unique_name_in_owner = true
+script = ExtResource("24_atmosphere")
+
+[node name="MapAmbience" parent="." instance=ExtResource("12_ambience")]
+unique_name_in_owner = true
+
+[node name="Hud" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="UserTitles" type="Control" parent="Hud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("23_titles")
+
+[node name="TopBar" parent="Hud" instance=ExtResource("5_topbar")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 60.0
+grow_horizontal = 2
+
+[node name="BattleMessages" type="Control" parent="Hud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("21_messages")
+
+[node name="ActionFeed" type="Control" parent="Hud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("22_feed")
+
+[node name="MapLabel" type="Label" parent="Hud"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+
+[node name="ModeTeamLabel" type="Label" parent="Hud"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+
+[node name="SupplyBar" parent="Hud" instance=ExtResource("7_supply")]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_right = 120.0
+offset_top = -50.0
+offset_bottom = -10.0
+grow_horizontal = 2
+
+[node name="BonusLabel" type="Label" parent="Hud"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -96.0
+offset_right = 200.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_type_variation = &"HeaderLabel"
+horizontal_alignment = 1
+vertical_alignment = 1
+text_overrun_behavior = 3
+
+[node name="HealthBars" parent="Hud" instance=ExtResource("6_health")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 104.0
+offset_bottom = 15.0
+[node name="FieldScore" type="Control" parent="Hud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("10_fieldscore")
+
+[node name="Scoreboard" parent="Hud" instance=ExtResource("8_scoreboard")]
+unique_name_in_owner = true
+visible = false
+
+[node name="SuicideIndicator" parent="Hud" instance=ExtResource("16_suicide")]
+unique_name_in_owner = true
+visible = false
+
+[node name="TipsLoader" parent="." instance=ExtResource("25_tips_loader")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="LoadingOverlay" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(460, 164)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -230.0
+offset_top = -82.0
+offset_right = 230.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"DeepPanel"
+
+[node name="Margin" type="MarginContainer" parent="LoadingOverlay"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="Box" type="VBoxContainer" parent="LoadingOverlay/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="LoadingLabel" type="Label" parent="LoadingOverlay/Margin/Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"HeaderLabel"
+text = "BATTLE_LOADING"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="LoadingBar" type="ProgressBar" parent="LoadingOverlay/Margin/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+min_value = 0.0
+max_value = 100.0
+step = 0.1
+value = 0.0
+show_percentage = false
+
+[node name="LoadingError" type="Label" parent="LoadingOverlay/Margin/Box"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.937, 0.267, 0.267, 1)
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BackButton" type="Button" parent="LoadingOverlay/Margin/Box"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"GhostButton"
+text = "COMMON_BACK"
+
+[node name="SettingsDialog" parent="." instance=ExtResource("4_settings")]
+unique_name_in_owner = true
+backdrop = 1
+
+[node name="PlaceholderDialog" parent="." instance=ExtResource("9_placeholder")]
+unique_name_in_owner = true
+
+[node name="LeaveBattleDialog" parent="." instance=ExtResource("20_leave")]
+unique_name_in_owner = true

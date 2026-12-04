@@ -1,0 +1,14 @@
+RSC firebird and freeze effect art, converted by tools/import_rsc_stream.gd
+
+sheets (cell sizes and frame counts from data/resources/auth.json):
+
+firebird_particle.png  <- static/original/731304/1/  image.tara sha256 e8ea7fd277ec9e004f81a88858e606cfee4170c05fef125f6122cb181f1be25c  1024x1024
+firebird_plane_m0.png  <- static/original/810405/1/  image.tara sha256 4dffe71cdc0b1f6e4b3f2ca582323be736bdfb0d80cbeda7f3c314e9b3402b9d  256x256
+firebird_plane_m1.png  <- static/original/810406/1/  image.tara sha256 e23a277f98cf749d04c8242990fd79e336e01686b2ce7c9c1603448abe2f2588  256x256
+freeze_particle.png  <- static/original/44573/1/  image.tara sha256 c99f01eb76c094591e05411043243b44cc585ef947eb23887c84cdafaa6fcfd9  512x512
+freeze_plane.png  <- static/original/689821/1/  image.tara sha256 afda8af0ac6266ce7e5bedce7bcca3750153ced1826d83ca18a2d0e0b178e4ae  1024x512
+
+sounds (the MP3 inside sound.swf, byte for byte):
+
+firebird.mp3  <- static/original/461967/1/sound.swf from byte 367, 70583 bytes  sha256 4fd920a2dca2a4de62c3e30d7a05098eedd567159cd1ae1f78b194e65d056717
+freeze.mp3  <- static/original/842049/1/sound.swf from byte 0, 271989 bytes  sha256 cdeaa91a253141609a752a5a90d517c621b9c75f21c66a5257d9f4326cd0df39

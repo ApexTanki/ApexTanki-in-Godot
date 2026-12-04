@@ -1,0 +1,158 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/weather/winter_blizzard.gd" id="1_blizzard"]
+[ext_resource type="Shader" path="res://assets/shaders/snow_particles.gdshader" id="2_snow_shader"]
+[ext_resource type="Shader" path="res://assets/shaders/snow_process.gdshader" id="3_snow_process"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_snow"]
+render_priority = 0
+shader = ExtResource("2_snow_shader")
+shader_parameter/flake_tint = Color(0.94, 0.97, 1, 0.62)
+shader_parameter/flake_radius = 0.95
+shader_parameter/softness = 2.6
+shader_parameter/irregularity = 0.06
+shader_parameter/aspect_variation = 0.14
+shader_parameter/sparkle_intensity = 1.2
+shader_parameter/sparkle_focus = 16.0
+shader_parameter/glow = 0.14
+shader_parameter/soft_fade_distance = 1.2
+shader_parameter/near_fade_start = 0.8
+shader_parameter/near_fade_range = 1.4
+shader_parameter/gust = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_snow"]
+material = SubResource("ShaderMaterial_snow")
+size = Vector2(0.16, 0.32)
+
+[sub_resource type="ShaderMaterial" id="ProcessMaterial_snow"]
+shader = ExtResource("3_snow_process")
+shader_parameter/box_emit_size = Vector3(120, 20, 120)
+shader_parameter/initial_rotation_xz = 0.6
+shader_parameter/fade_from = 0.85
+shader_parameter/forward_speed_min = 0.15
+shader_parameter/forward_speed_max = 0.65
+shader_parameter/vel_damping = 1.0
+shader_parameter/grav = Vector3(0, -1.9, 0)
+shader_parameter/wind_direction = Vector3(0.82, -0.12, -0.56)
+shader_parameter/wind_speed_min = 2.6
+shader_parameter/wind_speed_max = 6.5
+shader_parameter/wind_change = Vector2(0.123, 0.456)
+shader_parameter/vortex_force = Vector2(0.05, 0.35)
+shader_parameter/flutter_strength = 0.55
+shader_parameter/flutter_speed_min = 1.1
+shader_parameter/flutter_speed_max = 2.6
+shader_parameter/gust = 0.0
+shader_parameter/gust_wind_gain = 0.85
+shader_parameter/gust_flutter_gain = 0.5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_near"]
+render_priority = 0
+shader = ExtResource("2_snow_shader")
+shader_parameter/flake_tint = Color(0.95, 0.98, 1, 0.17)
+shader_parameter/flake_radius = 1.0
+shader_parameter/softness = 3.4
+shader_parameter/irregularity = 0.06
+shader_parameter/aspect_variation = 0.12
+shader_parameter/sparkle_intensity = 0.4
+shader_parameter/sparkle_focus = 10.0
+shader_parameter/glow = 0.08
+shader_parameter/soft_fade_distance = 1.6
+shader_parameter/near_fade_start = 0.3
+shader_parameter/near_fade_range = 0.9
+shader_parameter/gust = 0.0
+shader_parameter/cpu_particles = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_near"]
+material = SubResource("ShaderMaterial_near")
+size = Vector2(0.3, 0.3)
+
+[sub_resource type="Gradient" id="Gradient_near_fade"]
+offsets = PackedFloat32Array(0, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_drift"]
+render_priority = 0
+shader = ExtResource("2_snow_shader")
+shader_parameter/flake_tint = Color(0.92, 0.96, 1, 0.22)
+shader_parameter/flake_radius = 0.95
+shader_parameter/softness = 2.8
+shader_parameter/irregularity = 0.04
+shader_parameter/aspect_variation = 0.12
+shader_parameter/sparkle_intensity = 0.8
+shader_parameter/sparkle_focus = 16.0
+shader_parameter/glow = 0.08
+shader_parameter/soft_fade_distance = 0.8
+shader_parameter/near_fade_start = 1.2
+shader_parameter/near_fade_range = 2.0
+shader_parameter/gust = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_drift"]
+material = SubResource("ShaderMaterial_drift")
+size = Vector2(0.11, 0.38)
+
+[sub_resource type="ShaderMaterial" id="ProcessMaterial_drift"]
+shader = ExtResource("3_snow_process")
+shader_parameter/box_emit_size = Vector3(120, 15, 120)
+shader_parameter/initial_rotation_xz = 0.3
+shader_parameter/fade_from = 0.6
+shader_parameter/forward_speed_min = 0.2
+shader_parameter/forward_speed_max = 0.8
+shader_parameter/vel_damping = 1.0
+shader_parameter/grav = Vector3(0, -0.75, 0)
+shader_parameter/wind_direction = Vector3(0.88, 0.02, -0.48)
+shader_parameter/wind_speed_min = 7.0
+shader_parameter/wind_speed_max = 15.0
+shader_parameter/wind_change = Vector2(0.123, 0.456)
+shader_parameter/vortex_force = Vector2(0.02, 0.5)
+shader_parameter/flutter_strength = 0.3
+shader_parameter/flutter_speed_min = 1.8
+shader_parameter/flutter_speed_max = 3.4
+shader_parameter/gust = 0.0
+shader_parameter/gust_wind_gain = 0.85
+shader_parameter/gust_flutter_gain = 0.5
+
+[node name="WinterBlizzard" type="Node3D"]
+physics_interpolation_mode = 2
+script = ExtResource("1_blizzard")
+
+[node name="Snow" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+emitting = false
+amount = 9950
+lifetime = 6.5
+local_coords = false
+transform_align = 3
+visibility_aabb = AABB(-100, -20, -100, 200, 40, 200)
+process_material = SubResource("ProcessMaterial_snow")
+draw_pass_1 = SubResource("QuadMesh_snow")
+
+[node name="Near" type="CPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+emitting = false
+amount = 2
+lifetime = 9.0
+local_coords = false
+mesh = SubResource("QuadMesh_near")
+visibility_aabb = AABB(-10, -14, -10, 20, 20, 20)
+emission_shape = 3
+emission_box_extents = Vector3(3.4, 1.8, 3.4)
+direction = Vector3(0.66, -0.6, -0.45)
+spread = 20.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 1.4
+initial_velocity_max = 3.2
+color_ramp = SubResource("Gradient_near_fade")
+
+[node name="Drift" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+emitting = false
+amount = 2810
+lifetime = 2.4
+local_coords = false
+transform_align = 3
+visibility_aabb = AABB(-100, -15, -100, 200, 30, 200)
+process_material = SubResource("ProcessMaterial_drift")
+draw_pass_1 = SubResource("QuadMesh_drift")

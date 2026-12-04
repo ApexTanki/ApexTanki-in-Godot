@@ -1,0 +1,463 @@
+{
+  "source": "https://en.tankiforum.com/topic/357424-material-megathread/?attempt=1#comment-6142353",
+  "section": "Shot Effects",
+  "credit": "Original Tanki Online artwork, Alternativa Game Ltd.; linked by Hex in the Material Megathread.",
+  "files": [
+    {
+      "turret": "firebird",
+      "variant": "black",
+      "file": "firebird_black.png",
+      "url": "https://en.tankiwiki.com/images/en/9/9e/Shot_effect_Firebird_Black.png",
+      "bytes": 126084,
+      "sha256": "661ed55ab37502f253ea1136a0272488e643cbf24b988626c7178b3ea6d2df5e"
+    },
+    {
+      "turret": "firebird",
+      "variant": "crimson",
+      "file": "firebird_crimson.png",
+      "url": "https://en.tankiwiki.com/images/en/f/fa/Shot_effect_Firebird_Crimson.png",
+      "bytes": 174567,
+      "sha256": "e2b060b9da8c05620e2604541fdd493d66359a7c8159762b76ef51e8717fa2f2"
+    },
+    {
+      "turret": "firebird",
+      "variant": "magma",
+      "file": "firebird_magma.png",
+      "url": "https://en.tankiwiki.com/images/en/3/3b/Shot_effect_Firebird_Magma.png",
+      "bytes": 181268,
+      "sha256": "9519b2ec4acf73c9db98d63ef3e2bf3b8686983916b9ee1fe70e6782e8c59418"
+    },
+    {
+      "turret": "firebird",
+      "variant": "pink",
+      "file": "firebird_pink.png",
+      "url": "https://en.tankiwiki.com/images/en/3/35/Shot_effect_Firebird_Pink.png",
+      "bytes": 170571,
+      "sha256": "1aed35663f96096380e11e03cbce4f0cad7891b5ca1c1f01d6ec0f31eb4945d2"
+    },
+    {
+      "turret": "firebird",
+      "variant": "standard",
+      "file": "firebird_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/3/38/Shot_effect_Firebird_Default.png",
+      "bytes": 1820,
+      "sha256": "9d9ef2467488334261a4bb812a30fda39ffd840599dbd50b51b00cc52e6a5cfd"
+    },
+    {
+      "turret": "freeze",
+      "variant": "cold",
+      "file": "freeze_cold.png",
+      "url": "https://en.tankiwiki.com/images/en/3/3c/Shot_effect_Freeze_Cold.png",
+      "bytes": 178500,
+      "sha256": "c5eab962fea1419d84f461aeca48b4b35b1571f6736b05b6bcdb885e314c5d4d"
+    },
+    {
+      "turret": "freeze",
+      "variant": "darkmoon",
+      "file": "freeze_darkmoon.png",
+      "url": "https://en.tankiwiki.com/images/en/d/d4/Shot_effect_Freeze_DarkMoon.png",
+      "bytes": 182894,
+      "sha256": "8dc9c52058c538a7421f9ef36bbab435157225a95789e7ace2060335cf531926"
+    },
+    {
+      "turret": "freeze",
+      "variant": "snow",
+      "file": "freeze_snow.png",
+      "url": "https://en.tankiwiki.com/images/en/f/ff/Shot_effect_Freeze_Snow.png",
+      "bytes": 171204,
+      "sha256": "2840492a31197a1d5eb88e4238ea484ae50226c734f0d39218e7f5aece165528"
+    },
+    {
+      "turret": "freeze",
+      "variant": "standard",
+      "file": "freeze_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/8/85/Shot_effect_Freeze_Default.png",
+      "bytes": 2220,
+      "sha256": "8d88564ebfc2f225f085c6c8372e51dc3c30f1f4c468e372d507489f9d9defa3"
+    },
+    {
+      "turret": "freeze",
+      "variant": "toxic",
+      "file": "freeze_toxic.png",
+      "url": "https://en.tankiwiki.com/images/en/3/3e/Shot_effect_Freeze_Toxic.png",
+      "bytes": 166116,
+      "sha256": "b99d169f4827663b68cee2f9d23377c527b20829844ca1b4d73706e1bddd950e"
+    },
+    {
+      "turret": "hammer",
+      "variant": "aqua",
+      "file": "hammer_aqua.png",
+      "url": "https://en.tankiwiki.com/images/en/0/00/Shot_effect_Hammer_Aqua.png",
+      "bytes": 177901,
+      "sha256": "c10ab5c7aa615b453d153f9932ee506832063ed4da4efc353054c0d109013f87"
+    },
+    {
+      "turret": "hammer",
+      "variant": "blood",
+      "file": "hammer_blood.png",
+      "url": "https://en.tankiwiki.com/images/en/5/5e/Shot_effect_Hammer_Blood.png",
+      "bytes": 158240,
+      "sha256": "32544461c076c31cfc4864a01e7951aa8a6154bbde696fe49de873369cd0e161"
+    },
+    {
+      "turret": "hammer",
+      "variant": "blue",
+      "file": "hammer_blue.png",
+      "url": "https://en.tankiwiki.com/images/en/a/a8/Shot_effect_Hammer_Blue.png",
+      "bytes": 177280,
+      "sha256": "e6294a027398f75f49143c5f9698a216463902001271e70e3eef621f4547fb29"
+    },
+    {
+      "turret": "hammer",
+      "variant": "eclipse",
+      "file": "hammer_eclipse.png",
+      "url": "https://en.tankiwiki.com/images/en/7/7a/Shot_effect_Hammer_Eclipse.png",
+      "bytes": 129328,
+      "sha256": "087121ce957af0c18519eeda84351e284f70fbb6e5ebcceb42a8732507d624cf"
+    },
+    {
+      "turret": "hammer",
+      "variant": "magma",
+      "file": "hammer_magma.png",
+      "url": "https://en.tankiwiki.com/images/en/9/97/Shot_effect_Hammer_Magma.png",
+      "bytes": 179378,
+      "sha256": "a2e533206079d210c94166cff815e02a947bcdd4dc96a1db61fd5b5c86c447a5"
+    },
+    {
+      "turret": "hammer",
+      "variant": "toxic",
+      "file": "hammer_toxic.png",
+      "url": "https://en.tankiwiki.com/images/en/3/3e/Shot_effect_Hammer_Toxic.png",
+      "bytes": 181303,
+      "sha256": "f81a0063608101c6743d63973abc951d9efeeb8e41cbdca3c6a528854bf16c00"
+    },
+    {
+      "turret": "hammer",
+      "variant": "void",
+      "file": "hammer_void.png",
+      "url": "https://en.tankiwiki.com/images/en/6/63/Shot_effect_Hammer_Void.png",
+      "bytes": 184264,
+      "sha256": "fee59f16b684353341f8a1253a1c506f20d4cd288a942ba9fde63b9140e0c7d0"
+    },
+    {
+      "turret": "isida",
+      "variant": "fire",
+      "file": "isida_fire.png",
+      "url": "https://en.tankiwiki.com/images/en/b/be/Shot_effect_Isida_Fire.png",
+      "bytes": 182534,
+      "sha256": "90a999993a132f21f43c66a021258b8e5662e9af42c4d37ac2336e876f2e939e"
+    },
+    {
+      "turret": "isida",
+      "variant": "standard",
+      "file": "isida_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/5/53/Shot_effect_Isida_Default.png",
+      "bytes": 2216,
+      "sha256": "d45edc2a7026e3c6138ba2722dba08a28a4ed52c736ccda03f1299c5b0854fe7"
+    },
+    {
+      "turret": "isida",
+      "variant": "sun",
+      "file": "isida_sun.png",
+      "url": "https://en.tankiwiki.com/images/en/1/11/Shot_effect_Isida_Sun.png",
+      "bytes": 178473,
+      "sha256": "7841ae16e0e216c67b40c72c2b8fe46130e38398b848a51093a54deaee91a0ee"
+    },
+    {
+      "turret": "railgun",
+      "variant": "blood",
+      "file": "railgun_blood.png",
+      "url": "https://en.tankiwiki.com/images/en/2/27/Shot_effect_Railgun_Blood.png",
+      "bytes": 158058,
+      "sha256": "ab088a8c394c2a98ee877b5d0d2b733c2837387d003cff49224ab0771a8cf633"
+    },
+    {
+      "turret": "railgun",
+      "variant": "blue",
+      "file": "railgun_blue.png",
+      "url": "https://en.tankiwiki.com/images/en/a/a7/Shot_effect_Railgun_Blue.png",
+      "bytes": 179662,
+      "sha256": "f84864b18e38af75c6955fa4243e22f1861365d69a02436dfb980babcaa99116"
+    },
+    {
+      "turret": "railgun",
+      "variant": "darkness",
+      "file": "railgun_darkness.png",
+      "url": "https://en.tankiwiki.com/images/en/5/57/Shot_effect_Railgun_Darkness.png",
+      "bytes": 128094,
+      "sha256": "0f568b147336053419a0fa5eeabe22c0b64fefdeb94d3ec50d2d2b103f059a33"
+    },
+    {
+      "turret": "railgun",
+      "variant": "gold",
+      "file": "railgun_gold.png",
+      "url": "https://en.tankiwiki.com/images/en/9/9c/Shot_effect_Railgun_Gold.png",
+      "bytes": 178088,
+      "sha256": "a01ff2e6da523c91b17282afd74adeff65a487e7324f02ebe52aa3f7cdb90725"
+    },
+    {
+      "turret": "railgun",
+      "variant": "green",
+      "file": "railgun_green.png",
+      "url": "https://en.tankiwiki.com/images/en/3/33/Shot_effect_Railgun_Green.png",
+      "bytes": 161987,
+      "sha256": "548373300962fc6cda2fbc03388b10cdc327f7194d0e0aeefe389218885fc61c"
+    },
+    {
+      "turret": "railgun",
+      "variant": "snow",
+      "file": "railgun_snow.png",
+      "url": "https://en.tankiwiki.com/images/en/2/21/Shot_effect_Railgun_Snow.png",
+      "bytes": 172390,
+      "sha256": "8ee6675f88a5da8c29d78f9c9df75fe1f2675689e83e2213c0e3c4f9945dbdc9"
+    },
+    {
+      "turret": "railgun",
+      "variant": "standard",
+      "file": "railgun_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/d/d0/Shot_effect_Railgun_Default.png",
+      "bytes": 2434,
+      "sha256": "a6dba0b9eb357f8041f098a970539cbc71c5f1be40362b9f2ec471ca90ff4d4b"
+    },
+    {
+      "turret": "railgun",
+      "variant": "violet",
+      "file": "railgun_violet.png",
+      "url": "https://en.tankiwiki.com/images/en/1/19/Shot_effect_Railgun_Violet.png",
+      "bytes": 175448,
+      "sha256": "95af70da3c21689f6d06d218b9bfa058247558a9a0fe503ea6db33f45d779efb"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "aqua",
+      "file": "ricochet_aqua.png",
+      "url": "https://en.tankiwiki.com/images/en/4/4e/Shot_effect_Ricochet_Aqua.png",
+      "bytes": 177259,
+      "sha256": "3178d9fc2b0e66c52809d118fffdbe12032af9b3a81606f980ee8a800573b878"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "crimson",
+      "file": "ricochet_crimson.png",
+      "url": "https://en.tankiwiki.com/images/en/5/59/Shot_effect_Ricochet_Crimson.png",
+      "bytes": 174599,
+      "sha256": "7a572b5e1336db00cdf19ee5205dd80f1f1b0f6dcac2a9e56eeac94084296d4b"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "gold",
+      "file": "ricochet_gold.png",
+      "url": "https://en.tankiwiki.com/images/en/4/4b/Shot_effect_Ricochet_Gold.png",
+      "bytes": 177415,
+      "sha256": "522840d187c27c410df66025ccc126a97d1ffba3d42982bbd0a5f5c0dcabc8e9"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "magma",
+      "file": "ricochet_magma.png",
+      "url": "https://en.tankiwiki.com/images/en/5/5a/Shot_effect_Ricochet_Magma.png",
+      "bytes": 178668,
+      "sha256": "d7752f44bbbd23e5fa487418bae952653a3b1cd7feb55c479f1ed4e7de5c3ad9"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "smoke",
+      "file": "ricochet_smoke.png",
+      "url": "https://en.tankiwiki.com/images/en/9/90/Shot_effect_Ricochet_Smoke.png",
+      "bytes": 172389,
+      "sha256": "6bcfaf092fcece179a5219f93c2139fea545c64568e2462665dd43a7ea7fcc40"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "standard",
+      "file": "ricochet_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/9/90/Shot_effect_Ricochet_Default.png",
+      "bytes": 2344,
+      "sha256": "60ad73364d419c035b5e735db830d8e52ddadcd1ab437606013e2456a90f5740"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "toxic",
+      "file": "ricochet_toxic.png",
+      "url": "https://en.tankiwiki.com/images/en/e/e4/Shot_effect_Ricochet_Toxic.png",
+      "bytes": 163895,
+      "sha256": "7007a4fd1b8a15010cecd37039845e7418618ec7659f23dab5c75f29e4ec1c18"
+    },
+    {
+      "turret": "ricochet",
+      "variant": "violet",
+      "file": "ricochet_violet.png",
+      "url": "https://en.tankiwiki.com/images/en/b/b6/Shot_effect_Ricochet_Violet.png",
+      "bytes": 174781,
+      "sha256": "4ec5f64bd6667c4dc1d80f6fb36078476affa749d1c3aed0d3bc3edcb9a0bf29"
+    },
+    {
+      "turret": "shaft",
+      "variant": "aqua",
+      "file": "shaft_aqua.png",
+      "url": "https://en.tankiwiki.com/images/en/b/ba/Shot_effect_Shaft_Aqua.png",
+      "bytes": 178911,
+      "sha256": "2889e1698a4366017f30affac1ff4e4d40db10bdab1b32bdaa70016ee7d3cc7d"
+    },
+    {
+      "turret": "shaft",
+      "variant": "blood",
+      "file": "shaft_blood.png",
+      "url": "https://en.tankiwiki.com/images/en/0/05/Shot_effect_Shaft_Blood.png",
+      "bytes": 159043,
+      "sha256": "b9b087abe29aadd76d62aeeca4c4afec5ed9f42efb63736276b43a45af94bff4"
+    },
+    {
+      "turret": "shaft",
+      "variant": "blue",
+      "file": "shaft_blue.png",
+      "url": "https://en.tankiwiki.com/images/en/3/3f/Shot_effect_Shaft_Blue.png",
+      "bytes": 180787,
+      "sha256": "4d30b2acb9573a27cf10a5dc73e6f823d30dae7c65d03a8af466d2a41a579341"
+    },
+    {
+      "turret": "shaft",
+      "variant": "eclipse",
+      "file": "shaft_eclipse.png",
+      "url": "https://en.tankiwiki.com/images/en/6/6d/Shot_effect_Shaft_Eclipse.png",
+      "bytes": 127854,
+      "sha256": "b1a663f8932d2bb123807a49b4d0b5dc695d342c64b9fe4ded342ce3fbba5fc6"
+    },
+    {
+      "turret": "shaft",
+      "variant": "green",
+      "file": "shaft_green.png",
+      "url": "https://en.tankiwiki.com/images/en/7/7c/Shot_effect_Shaft_Green.png",
+      "bytes": 163040,
+      "sha256": "a2d625722e143c18eccfdf425e5a6750489916e6196e596f3c92e6676cae4ffa"
+    },
+    {
+      "turret": "shaft",
+      "variant": "magma",
+      "file": "shaft_magma.png",
+      "url": "https://en.tankiwiki.com/images/en/8/89/Shot_effect_Shaft_Magma.png",
+      "bytes": 180246,
+      "sha256": "fed71c92ff3fb765ff70a3f9404cb8ebac2913edf39452a64f5ffeaff20884c6"
+    },
+    {
+      "turret": "shaft",
+      "variant": "noon",
+      "file": "shaft_noon.png",
+      "url": "https://en.tankiwiki.com/images/en/7/76/Shot_effect_Shaft_Noon.png",
+      "bytes": 178267,
+      "sha256": "2def4e00d6b866c97900fb6082b6c6ee9be8b264be3f7b07d811660cf0887808"
+    },
+    {
+      "turret": "shaft",
+      "variant": "standard",
+      "file": "shaft_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/a/a7/Shot_effect_Shaft_Default.png",
+      "bytes": 5009,
+      "sha256": "59e12d885c0f52c6dbb1ebd4a490b942a30f9a72a3453038cd03ea702599b234"
+    },
+    {
+      "turret": "shaft",
+      "variant": "violet",
+      "file": "shaft_violet.png",
+      "url": "https://en.tankiwiki.com/images/en/6/66/Shot_effect_Shaft_Violet.png",
+      "bytes": 176292,
+      "sha256": "6f6da5eaf6f5d48c4ccacafff33c6066b8fc4da0399b9025acf68ba615db7623"
+    },
+    {
+      "turret": "shaft",
+      "variant": "void",
+      "file": "shaft_void.png",
+      "url": "https://en.tankiwiki.com/images/en/8/80/Shot_effect_Shaft_Void.png",
+      "bytes": 185352,
+      "sha256": "9672545621aedc4be0a9283ff84ac936b77c64c1b933f4a46608ff52e96051f3"
+    },
+    {
+      "turret": "striker",
+      "variant": "blue",
+      "file": "striker_blue.png",
+      "url": "https://en.tankiwiki.com/images/en/0/08/Shot_effect_Striker_Blue.png",
+      "bytes": 176125,
+      "sha256": "764eb24dcc9dc3250925239cea74e831af5cb7683e1840cc6634481bebe60c58"
+    },
+    {
+      "turret": "striker",
+      "variant": "crimson",
+      "file": "striker_crimson.png",
+      "url": "https://en.tankiwiki.com/images/en/e/e1/Shot_effect_Striker_Crimson.png",
+      "bytes": 176538,
+      "sha256": "6bdfef32dc3c8026e71bc56dd8e21037435c0a592ffc01c52bf3958f510e1b52"
+    },
+    {
+      "turret": "striker",
+      "variant": "standard",
+      "file": "striker_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/6/61/Shot_effect_Striker_Default.png",
+      "bytes": 5400,
+      "sha256": "6a6345e260aa889608f6319d96b6730b81affcd79d470c1683e9111dc7664e2c"
+    },
+    {
+      "turret": "striker",
+      "variant": "toxic",
+      "file": "striker_toxic.png",
+      "url": "https://en.tankiwiki.com/images/en/f/f9/Shot_effect_Striker_Toxic.png",
+      "bytes": 160968,
+      "sha256": "15f88a266429b24b63e374046607d9d9e1705aed949c20502b05bf80470f6359"
+    },
+    {
+      "turret": "striker",
+      "variant": "violet",
+      "file": "striker_violet.png",
+      "url": "https://en.tankiwiki.com/images/en/5/55/Shot_effect_Striker_Violet.png",
+      "bytes": 174301,
+      "sha256": "8a4978bf005bd4492c63fb0eeb22699890deb156b8927e04c040a2ea5aa6e488"
+    },
+    {
+      "turret": "twins",
+      "variant": "coral",
+      "file": "twins_coral.png",
+      "url": "https://en.tankiwiki.com/images/en/1/14/Shot_effect_Twins_Coral.png",
+      "bytes": 178716,
+      "sha256": "743bef5fced2b35a6bf86dc561d246199439d5c7cfe5bf74be099bc4a42cf1fe"
+    },
+    {
+      "turret": "twins",
+      "variant": "darkmoon",
+      "file": "twins_darkmoon.png",
+      "url": "https://en.tankiwiki.com/images/en/0/0e/Shot_effect_Twins_DarkMoon.png",
+      "bytes": 176990,
+      "sha256": "07c7615986c64d49764412b747de0441e6731a871c85c1f1d1bd2ce436358e45"
+    },
+    {
+      "turret": "twins",
+      "variant": "gold",
+      "file": "twins_gold.png",
+      "url": "https://en.tankiwiki.com/images/en/6/60/Shot_effect_Twins_Gold.png",
+      "bytes": 180560,
+      "sha256": "121bc821910ab7aac350d81a58a5659f3f916e3d35dd66ba470bcbe817bc2535"
+    },
+    {
+      "turret": "twins",
+      "variant": "sky",
+      "file": "twins_sky.png",
+      "url": "https://en.tankiwiki.com/images/en/7/79/Shot_effect_Twins_Sky.png",
+      "bytes": 157707,
+      "sha256": "155996722a085aad5709491a3854cc52171b716aaa299d95dd49d7e9b6c0abbc"
+    },
+    {
+      "turret": "twins",
+      "variant": "standard",
+      "file": "twins_standard.png",
+      "url": "https://en.tankiwiki.com/images/en/6/62/Shot_effect_Twins_Default.png",
+      "bytes": 4879,
+      "sha256": "1ecc2142c5fbce6f1a54866356cf862ac793ac14a4f6ccbdd841956b5a4b77da"
+    },
+    {
+      "turret": "twins",
+      "variant": "violet",
+      "file": "twins_violet.png",
+      "url": "https://en.tankiwiki.com/images/en/7/71/Shot_effect_Twins_Violet.png",
+      "bytes": 175058,
+      "sha256": "0871128f47e7235f45141f13cc3b185619f84ee7af6d5f3dd43ede38b8b9627a"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bp5jq5a60s8xb"
+path="res://.godot/imported/Shader template.glsl-1b37709d26b258d27339d1e421af4086.res"
+
+[deps]
+
+source_file="res://rendering/color_grading/General/Shader template.glsl"
+dest_files=["res://.godot/imported/Shader template.glsl-1b37709d26b258d27339d1e421af4086.res"]
+
+[params]
+

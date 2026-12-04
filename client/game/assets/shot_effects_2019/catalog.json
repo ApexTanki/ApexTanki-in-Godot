@@ -1,0 +1,5934 @@
+{
+  "format": 1,
+  "era": "2018-2019",
+  "source": "tlvk-reload-resources-main",
+  "license": "CC-BY-NC-4.0",
+  "profiles": {
+    "smoky": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "flame": "res://assets/shot_effects_2019/shot_skin_smoky_standard_flame/image.png",
+          "fire": "res://assets/shot_effects_2019/shot_skin_smoky_standard_fire/image.png",
+          "staticSmoke": "res://assets/shot_effects_2019/shot_skin_smoky_standard_soot/image.png",
+          "animatedSmoke": "res://assets/shot_effects_2019/shot_skin_smoky_standard_smoke/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_smoky_standard_explosion/image.png",
+          "tracer": "res://assets/shot_effects_2019/shot_skin_thunder_standard_tracer/image.png"
+        },
+        "lights": {
+          "shotLight": "smoky_standard_shot",
+          "hitLight": "smoky_standard_hit",
+          "shellLight": "smoky_standard_shell"
+        },
+        "icon": ""
+      }
+    },
+    "firebird": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_flamethrower_standard_muzzle/image.png",
+          "particle": "res://assets/shot_effects_2019/shot_skin_flamethrower_standard_particle/image.png"
+        },
+        "lights": {
+          "startLight": "flamethrower_standard_start",
+          "loopLight": "flamethrower_standard_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/firebird_standard.png"
+      },
+      "crimson": {
+        "id": "crimson",
+        "effectId": "shot_firebird_crimson",
+        "name": {
+          "en": "Crimson",
+          "ru": "Багровый"
+        },
+        "description": {
+          "en": "This one is crimson, like the color of your wrath in battle.",
+          "ru": "Выстрелы багрового цвета несут в себе гнев, который падёт на ваших врагов, словно раскат грома."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_flamethrower_crimson_muzzle/image.png",
+          "particle": "res://assets/shot_effects_2019/shot_skin_flamethrower_crimson_particle/image.png"
+        },
+        "lights": {
+          "startLight": "flamethrower_crimson_start",
+          "loopLight": "flamethrower_crimson_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/firebird_crimson.png"
+      },
+      "magma": {
+        "id": "magma",
+        "effectId": "shot_firebird_magma",
+        "name": {
+          "en": "Magma",
+          "ru": "Магма"
+        },
+        "description": {
+          "en": "Got a hot paint job? Now you need an equally hot shot color to go with it. Here it is.",
+          "ru": "Есть краска огненного цвета? Теперь вам нужен пылающий эффект выстрела. А вот и он."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_flamethrower_magma_muzzle/image.png",
+          "particle": "res://assets/shot_effects_2019/shot_skin_flamethrower_magma_particle/image.png"
+        },
+        "lights": {
+          "startLight": "flamethrower_magma_start",
+          "loopLight": "flamethrower_magma_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/firebird_magma.png"
+      },
+      "black": {
+        "id": "black",
+        "effectId": "shot_firebird_black",
+        "name": {
+          "en": "Black",
+          "ru": "Чёрный"
+        },
+        "description": {
+          "en": "This one is black, just like the color of your enemy's tank after you've blown it up.",
+          "ru": "Эти выстрелы превращают вражеские танки в точно такие же чёрные угольки."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_flamethrower_black_muzzle/image.png",
+          "particle": "res://assets/shot_effects_2019/shot_skin_flamethrower_black_particle/image.png"
+        },
+        "lights": {
+          "startLight": "flamethrower_black_start",
+          "loopLight": "flamethrower_black_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/firebird_black.png"
+      },
+      "pink": {
+        "id": "pink",
+        "effectId": "shot_firebird_pink",
+        "name": {
+          "en": "Pink",
+          "ru": "Розовый"
+        },
+        "description": {
+          "en": "Pink... to leave your enemies roasted just like a medium-cooked steak.",
+          "ru": "Розовый — цвет сочного стейка. Так поджарьте же врагов своими выстрелами!"
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_flamethrower_pink_muzzle/image.png",
+          "particle": "res://assets/shot_effects_2019/shot_skin_flamethrower_pink_particle/image.png"
+        },
+        "lights": {
+          "startLight": "flamethrower_pink_start",
+          "loopLight": "flamethrower_pink_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/firebird_pink.png"
+      }
+    },
+    "twins": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_standard_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_standard_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_standard_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_default_shot",
+          "shellLight": "twins_default_shell",
+          "hitLight": "twins_default_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_standard.png"
+      },
+      "sky": {
+        "id": "sky",
+        "effectId": "shot_twins_sky",
+        "name": {
+          "en": "Sky",
+          "ru": "Небесный"
+        },
+        "description": {
+          "en": "The sky might not be falling, but your shots should still make your enemies run for cover.",
+          "ru": "Даже небо, обрушившееся на голову, не так опасно, как ваши смертоносные выстрелы, от которых нет спасения."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_sky_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_sky_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_sky_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_sky_shot",
+          "shellLight": "twins_sky_shell",
+          "hitLight": "twins_sky_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_sky.png"
+      },
+      "gold": {
+        "id": "gold",
+        "effectId": "shot_twins_gold",
+        "name": {
+          "en": "Gold",
+          "ru": "Золотой"
+        },
+        "description": {
+          "en": "Make it rain gold... shots, not boxes. Give them what they deserve.",
+          "ru": "Убийственный ливень из сверкающих как золотые слитки снарядов — именно то, чего заслужили ваши противники."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_gold_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_gold_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_gold_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_gold_shot",
+          "shellLight": "twins_gold_shell",
+          "hitLight": "twins_gold_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_gold.png"
+      },
+      "darkmoon": {
+        "id": "darkmoon",
+        "effectId": "shot_twins_darkmoon",
+        "name": {
+          "en": "Dark moon",
+          "ru": "Тёмная луна"
+        },
+        "description": {
+          "en": "A dark moon is often a bad omen. Your enemies should feel the same about your presence.",
+          "ru": "Тёмная луна часто считается зловещей приметой. Ваше присутствие на поле битвы послужит врагам предзнаменованием их скорого поражения."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_darkmoon_shot",
+          "shellLight": "twins_darkmoon_shell",
+          "hitLight": "twins_darkmoon_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_darkmoon.png"
+      },
+      "violet": {
+        "id": "violet",
+        "effectId": "shot_twins_violet",
+        "name": {
+          "en": "Violet",
+          "ru": "Лиловый"
+        },
+        "description": {
+          "en": "The ominous color of your shots should be a clear message to your enemies that you're not messing around.",
+          "ru": "Этот угрожающий цвет ваших выстрелов без слов расскажет противникам, что вы не собираетесь с ними шутить."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_violet_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_violet_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_violet_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_violet_shot",
+          "shellLight": "twins_violet_shell",
+          "hitLight": "twins_violet_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_violet.png"
+      },
+      "coral": {
+        "id": "coral",
+        "effectId": "shot_twins_coral",
+        "name": {
+          "en": "Coral reef",
+          "ru": "Коралловый риф"
+        },
+        "description": {
+          "en": "The coral reef might look pretty, but it cuts like a knife. Your shots should be the same.",
+          "ru": "За красотой коралла скрывается острая как нож кромка. Ваши выстрелы будут такими же."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_twins_coral_explosion/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_twins_coral_shot/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_twins_coral_muzzle/image.png"
+        },
+        "lights": {
+          "shotLight": "twins_coral_shot",
+          "shellLight": "twins_coral_shell",
+          "hitLight": "twins_coral_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/twins_coral.png"
+      }
+    },
+    "railgun": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_standard_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_standard_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_standard_charge",
+          "shotLight": "railgun_standard_shot",
+          "hitLight": "railgun_standard_hit",
+          "railLight": "railgun_standard_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_standard.png"
+      },
+      "gold": {
+        "id": "gold",
+        "effectId": "shot_railgun_gold",
+        "name": {
+          "en": "Gold",
+          "ru": "Золотой"
+        },
+        "description": {
+          "en": "Make it rain gold... shots, not boxes. Give them what they deserve.",
+          "ru": "Убийственный ливень из сверкающих как золотые слитки снарядов — именно то, чего заслужили ваши противники."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_gold_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_gold_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_gold_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_gold_charge",
+          "shotLight": "railgun_gold_shot",
+          "hitLight": "railgun_gold_hit",
+          "railLight": "railgun_gold_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_gold.png"
+      },
+      "blue": {
+        "id": "blue",
+        "effectId": "shot_railgun_blue",
+        "name": {
+          "en": "Blue",
+          "ru": "Синий"
+        },
+        "description": {
+          "en": "This one is blue, like the bruises you will leave on your enemy's ego.",
+          "ru": "Синий — это цвет синяков, которые останутся на самолюбии врагов после ваших попаданий."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_blue_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_blue_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_blue_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_blue_charge",
+          "shotLight": "railgun_blue_shot",
+          "hitLight": "railgun_blue_hit",
+          "railLight": "railgun_blue_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_blue.png"
+      },
+      "green": {
+        "id": "green",
+        "effectId": "shot_railgun_green",
+        "name": {
+          "en": "Green",
+          "ru": "Зелёный"
+        },
+        "description": {
+          "en": "Green is a nice, peaceful color. Your shot is neither nice, nor peaceful. Notice the irony?",
+          "ru": "Зелёный — это цвет мягкости и спокойствия. Ваш выстрел не является ни тем, ни другим. Замечаете иронию?"
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_green_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_green_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_green_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_green_charge",
+          "shotLight": "railgun_green_shot",
+          "hitLight": "railgun_green_hit",
+          "railLight": "railgun_green_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_green.png"
+      },
+      "blood": {
+        "id": "blood",
+        "effectId": "shot_railgun_blood",
+        "name": {
+          "en": "Blood",
+          "ru": "Кровавый"
+        },
+        "description": {
+          "en": "Tanks don't bleed, but here's a good alternative.",
+          "ru": "Вы не можете пустить кровь танкам, но этот эффект выстрела — отличная альтернатива."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_blood_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_blood_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_blood_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_blood_charge",
+          "shotLight": "railgun_blood_shot",
+          "hitLight": "railgun_blood_hit",
+          "railLight": "railgun_blood_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_blood.png"
+      },
+      "snow": {
+        "id": "snow",
+        "effectId": "shot_railgun_snow",
+        "name": {
+          "en": "Snow",
+          "ru": "Снег"
+        },
+        "description": {
+          "en": "A snowball fight sounds like fun... but yours will be more like an avalanche.",
+          "ru": "«Бой в снежки» — звучит как детская забава... Игры в сторону: обрушьтесь на врагов, словно снежная лавина."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_snow_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_snow_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_snow_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_snow_charge",
+          "shotLight": "railgun_snow_shot",
+          "hitLight": "railgun_snow_hit",
+          "railLight": "railgun_snow_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_snow.png"
+      },
+      "violet": {
+        "id": "violet",
+        "effectId": "shot_railgun_violet",
+        "name": {
+          "en": "Violet",
+          "ru": "Лиловый"
+        },
+        "description": {
+          "en": "The ominous color of your shots should be a clear message to your enemies that you're not messing around.",
+          "ru": "Этот угрожающий цвет ваших выстрелов без слов расскажет противникам, что вы не собираетесь с ними шутить."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_violet_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_violet_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_violet_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_violet_charge",
+          "shotLight": "railgun_violet_shot",
+          "hitLight": "railgun_violet_hit",
+          "railLight": "railgun_violet_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_violet.png"
+      },
+      "darkness": {
+        "id": "darkness",
+        "effectId": "shot_railgun_darkness",
+        "name": {
+          "en": "Darkness",
+          "ru": "Тьма"
+        },
+        "description": {
+          "en": "Just like a shot in the dark, your enemies will never know what hit them until it's too late.",
+          "ru": "Когда ваши враги поймут, что на них охотится сама тьма, уже станет слишком поздно."
+        },
+        "assets": {
+          "part1": "res://assets/shot_effects_2019/shot_skin_railgun_darkness_part_1/image.png",
+          "part2": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png",
+          "part3": "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_railgun_darkness_trail/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_railgun_darkness_smoke/image.png"
+        },
+        "lights": {
+          "chargeLight": "railgun_darkness_charge",
+          "shotLight": "railgun_darkness_shot",
+          "hitLight": "railgun_darkness_hit",
+          "railLight": "railgun_darkness_rail"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/railgun_darkness.png"
+      }
+    },
+    "isida": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "idleBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "damageBall": "res://assets/shot_effects_2019/shot_skin_isida_standard_ball/image.png",
+          "damageRay": "res://assets/shot_effects_2019/shot_skin_isida_standard_ray/image.png",
+          "healBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "healRay": "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png"
+        },
+        "lights": {
+          "enemyStartLight": "isida_default_enemy_start",
+          "enemyLoopLight": "isida_default_enemy_loop",
+          "enemyBeamLight": "isida_default_enemy_beam",
+          "startLight": "isida_default_start",
+          "loopLight": "isida_default_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/isida_standard.png"
+      },
+      "heal": {
+        "id": "heal",
+        "effectId": "shot_isida_heal",
+        "name": {
+          "en": "Heal",
+          "ru": "Лечение"
+        },
+        "description": {
+          "en": "The color of healing allies.",
+          "ru": "Цвет лечения союзников."
+        },
+        "assets": {
+          "idleBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "damageBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "damageRay": "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png",
+          "healBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "healRay": "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png"
+        },
+        "lights": {
+          "enemyStartLight": "isida_heal_enemy_start",
+          "enemyLoopLight": "isida_heal_enemy_loop",
+          "enemyBeamLight": "isida_heal_enemy_beam",
+          "startLight": "isida_default_start",
+          "loopLight": "isida_default_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/isida_standard.png"
+      },
+      "sun": {
+        "id": "sun",
+        "effectId": "shot_isida_sun",
+        "name": {
+          "en": "Sun",
+          "ru": "Солнечный"
+        },
+        "description": {
+          "en": "The sun is warm... it gives life. It will also burn you to a crisp if you take it too lightly.",
+          "ru": "Солнце дарит свет и тепло. Но самых легкомысленных оно может и испепелить."
+        },
+        "assets": {
+          "idleBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "damageBall": "res://assets/shot_effects_2019/shot_skin_isida_sun_ball/image.png",
+          "damageRay": "res://assets/shot_effects_2019/shot_skin_isida_sun_ray/image.png",
+          "healBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "healRay": "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png"
+        },
+        "lights": {
+          "enemyStartLight": "isida_sun_enemy_start",
+          "enemyLoopLight": "isida_sun_enemy_loop",
+          "enemyBeamLight": "isida_sun_enemy_beam",
+          "startLight": "isida_default_start",
+          "loopLight": "isida_default_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/isida_sun.png"
+      },
+      "fire": {
+        "id": "fire",
+        "effectId": "shot_isida_fire",
+        "name": {
+          "en": "Fire",
+          "ru": "Пламя"
+        },
+        "description": {
+          "en": "If your enemies underestimate you, make them realize their mistake with a lick of your fire.",
+          "ru": "Когда языки пламени от этих выстрелов коснутся ваших противников, они поймут, что жестоко ошиблись, недооценив вас."
+        },
+        "assets": {
+          "idleBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "damageBall": "res://assets/shot_effects_2019/shot_skin_isida_fire_ball/image.png",
+          "damageRay": "res://assets/shot_effects_2019/shot_skin_isida_fire_ray/image.png",
+          "healBall": "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png",
+          "healRay": "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png"
+        },
+        "lights": {
+          "enemyStartLight": "isida_fire_enemy_start",
+          "enemyLoopLight": "isida_fire_enemy_loop",
+          "enemyBeamLight": "isida_fire_enemy_beam",
+          "startLight": "isida_default_start",
+          "loopLight": "isida_default_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/isida_fire.png"
+      }
+    },
+    "thunder": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "flame": "res://assets/shot_effects_2019/shot_skin_thunder_standard_flame/image.png",
+          "fire": "res://assets/shot_effects_2019/shot_skin_thunder_standard_fire/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_thunder_standard_smoke/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_thunder_standard_explosion/image.png",
+          "tracer": "res://assets/shot_effects_2019/shot_skin_thunder_standard_tracer/image.png"
+        },
+        "lights": {
+          "shotLight": "thunder_default_shot",
+          "hitLight": "thunder_default_hit",
+          "shellLight": "thunder_default_shell"
+        },
+        "icon": ""
+      }
+    },
+    "hammer": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_standard_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_standard_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_standard_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_standard_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_default_shot",
+          "sparkleLight": "hammer_default_sparkle"
+        },
+        "icon": ""
+      },
+      "aqua": {
+        "id": "aqua",
+        "effectId": "shot_hammer_aqua",
+        "name": {
+          "en": "Aqua",
+          "ru": "Аква"
+        },
+        "description": {
+          "en": "Aqua... Latin for «water» — fluid, adaptable, but incredibly destructive when applied with focus, just like your shot.",
+          "ru": "«Aqua» означает «вода» на латыни. Эта прозрачная текучая жидкость — не только источник жизни: струя воды под давлением приобретает разрушительную мощь. Ваши выстрелы будут такими же опасными."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_aqua_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_aqua_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_aqua_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_aqua_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_aqua_shot",
+          "sparkleLight": "hammer_aqua_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_aqua.png"
+      },
+      "magma": {
+        "id": "magma",
+        "effectId": "shot_hammer_magma",
+        "name": {
+          "en": "Magma",
+          "ru": "Магма"
+        },
+        "description": {
+          "en": "Got a hot paint job? Now you need an equally hot shot color to go with it. Here it is.",
+          "ru": "Есть краска огненного цвета? Теперь вам нужен пылающий эффект выстрела. А вот и он."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_magma_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_magma_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_magma_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_magma_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_magma_shot",
+          "sparkleLight": "hammer_magma_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_magma.png"
+      },
+      "void": {
+        "id": "void",
+        "effectId": "shot_hammer_void",
+        "name": {
+          "en": "Void",
+          "ru": "Пустота"
+        },
+        "description": {
+          "en": "This one is called \"Void\", because that's exactly what will be left after you've blown your opponent to bits.",
+          "ru": "Пустота — самое подходящее слово для описания того, что останется от противника после того, как вы разнесёте его танк на мелкие кусочки."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_void_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_void_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_void_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_void_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_void_shot",
+          "sparkleLight": "hammer_void_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_void.png"
+      },
+      "toxic": {
+        "id": "toxic",
+        "effectId": "shot_hammer_toxic",
+        "name": {
+          "en": "Toxic",
+          "ru": "Ядовитый"
+        },
+        "description": {
+          "en": "A toxic attitude will get you banned. But it's perfectly fine for your tank to spread toxicity. So have fun with it.",
+          "ru": "Ядовитые вещества очень опасны, но вам это только на руку. Превратите поле битвы в токсичный полигон, отравляя врагов своими выстрелами."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_toxic_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_toxic_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_toxic_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_toxic_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_toxic_shot",
+          "sparkleLight": "hammer_toxic_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_toxic.png"
+      },
+      "eclipse": {
+        "id": "eclipse",
+        "effectId": "shot_hammer_eclipse",
+        "name": {
+          "en": "Eclipse",
+          "ru": "Затмение"
+        },
+        "description": {
+          "en": "The moon merges with the sun as one in the sky, just like your bullet with your enemy's armor.",
+          "ru": "Точно так же, как луна сливается с солнцем в одно целое при затмении, ваши снаряды пробивают вражескую броню."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_eclipse_shot",
+          "sparkleLight": "hammer_eclipse_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_eclipse.png"
+      },
+      "blue": {
+        "id": "blue",
+        "effectId": "shot_hammer_blue",
+        "name": {
+          "en": "Blue",
+          "ru": "Синий"
+        },
+        "description": {
+          "en": "This one is blue, like the bruises you will leave on your enemy's ego.",
+          "ru": "Синий — это цвет синяков, которые останутся на самолюбии врагов после ваших попаданий."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_blue_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_blue_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_blue_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_blue_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_blue_shot",
+          "sparkleLight": "hammer_blue_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_blue.png"
+      },
+      "blood": {
+        "id": "blood",
+        "effectId": "shot_hammer_blood",
+        "name": {
+          "en": "Blood",
+          "ru": "Кровавый"
+        },
+        "description": {
+          "en": "Tanks don't bleed, but here's a good alternative.",
+          "ru": "Вы не можете пустить кровь танкам, но этот эффект выстрела — отличная альтернатива."
+        },
+        "assets": {
+          "pelletTrail": "res://assets/shot_effects_2019/shot_skin_hammer_blood_pellet_trail/image.png",
+          "shotAcross": "res://assets/shot_effects_2019/shot_skin_hammer_blood_shot_across/image.png",
+          "shotAlong": "res://assets/shot_effects_2019/shot_skin_hammer_blood_shot_along/image.png",
+          "sparkle": "res://assets/shot_effects_2019/shot_skin_hammer_blood_sparkle/image.png"
+        },
+        "lights": {
+          "shotLight": "hammer_blood_shot",
+          "sparkleLight": "hammer_blood_sparkle"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/hammer_blood.png"
+      }
+    },
+    "freeze": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "particle": "res://assets/shot_effects_2019/shot_skin_freeze_standard_particle/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_freeze_standard_muzzle/image.png"
+        },
+        "lights": {
+          "startLight": "freeze_standard_start",
+          "loopLight": "freeze_standard_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/freeze_standard.png"
+      },
+      "darkmoon": {
+        "id": "darkmoon",
+        "effectId": "shot_freeze_darkmoon",
+        "name": {
+          "en": "Dark moon",
+          "ru": "Тёмная луна"
+        },
+        "description": {
+          "en": "A dark moon is often a bad omen. Your enemies should feel the same about your presence.",
+          "ru": "Тёмная луна часто считается зловещей приметой. Ваше присутствие на поле битвы послужит врагам предзнаменованием их скорого поражения."
+        },
+        "assets": {
+          "particle": "res://assets/shot_effects_2019/shot_skin_freeze_darkmoon_particle/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_freeze_darkmoon_muzzle/image.png"
+        },
+        "lights": {
+          "startLight": "freeze_darkmoon_start",
+          "loopLight": "freeze_darkmoon_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/freeze_darkmoon.png"
+      },
+      "toxic": {
+        "id": "toxic",
+        "effectId": "shot_freeze_toxic",
+        "name": {
+          "en": "Toxic",
+          "ru": "Ядовитый"
+        },
+        "description": {
+          "en": "A toxic attitude will get you banned. But it's perfectly fine for your tank to spread toxicity. So have fun with it.",
+          "ru": "Ядовитые вещества очень опасны, но вам это только на руку. Превратите поле битвы в токсичный полигон, отравляя врагов своими выстрелами."
+        },
+        "assets": {
+          "particle": "res://assets/shot_effects_2019/shot_skin_freeze_toxic_particle/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_freeze_toxic_muzzle/image.png"
+        },
+        "lights": {
+          "startLight": "freeze_toxic_start",
+          "loopLight": "freeze_toxic_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/freeze_toxic.png"
+      },
+      "cold": {
+        "id": "cold",
+        "effectId": "shot_freeze_cold",
+        "name": {
+          "en": "Cold",
+          "ru": "Мороз"
+        },
+        "description": {
+          "en": "Get your enemies shivering before they even feel your freeze spray.",
+          "ru": "Заставьте противников дрожать ещё до того, как они ощутят леденящий холод ваших выстрелов."
+        },
+        "assets": {
+          "particle": "res://assets/shot_effects_2019/shot_skin_freeze_cold_particle/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_freeze_cold_muzzle/image.png"
+        },
+        "lights": {
+          "startLight": "freeze_cold_start",
+          "loopLight": "freeze_cold_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/freeze_cold.png"
+      },
+      "snow": {
+        "id": "snow",
+        "effectId": "shot_freeze_snow",
+        "name": {
+          "en": "Snow",
+          "ru": "Снег"
+        },
+        "description": {
+          "en": "A snowball fight sounds like fun... but yours will be more like an avalanche.",
+          "ru": "«Бой в снежки» — звучит как детская забава... Игры в сторону: обрушьтесь на врагов, словно снежная лавина."
+        },
+        "assets": {
+          "particle": "res://assets/shot_effects_2019/shot_skin_freeze_snow_particle/image.png",
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_freeze_snow_muzzle/image.png"
+        },
+        "lights": {
+          "startLight": "freeze_snow_start",
+          "loopLight": "freeze_snow_loop"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/freeze_snow.png"
+      }
+    },
+    "ricochet": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_standard_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_standard_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_standard_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_standard_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_standard_shot",
+          "shellLight": "ricochet_standard_shell",
+          "ricochetLight": "ricochet_standard_ricochet",
+          "hitLight": "ricochet_standard_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_standard.png"
+      },
+      "gold": {
+        "id": "gold",
+        "effectId": "shot_ricochet_gold",
+        "name": {
+          "en": "Gold",
+          "ru": "Золотой"
+        },
+        "description": {
+          "en": "Make it rain gold... shots, not boxes. Give them what they deserve.",
+          "ru": "Убийственный ливень из сверкающих как золотые слитки снарядов — именно то, чего заслужили ваши противники."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_gold_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_gold_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_gold_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_gold_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_gold_shot",
+          "shellLight": "ricochet_gold_shell",
+          "ricochetLight": "ricochet_gold_ricochet",
+          "hitLight": "ricochet_gold_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_gold.png"
+      },
+      "smoke": {
+        "id": "smoke",
+        "effectId": "shot_ricochet_smoke",
+        "name": {
+          "en": "Smoke",
+          "ru": "Дымчатый"
+        },
+        "description": {
+          "en": "They say that where there's smoke there's fire. Show your enemies that your smoke also brings pain.",
+          "ru": "Говорят, дыма без огня не бывает. Покажите вашим врагам, что в этом дыму сгорают их мечты о победе в бою."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_smoke_shot",
+          "shellLight": "ricochet_smoke_shell",
+          "ricochetLight": "ricochet_smoke_ricochet",
+          "hitLight": "ricochet_smoke_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_smoke.png"
+      },
+      "crimson": {
+        "id": "crimson",
+        "effectId": "shot_ricochet_crimson",
+        "name": {
+          "en": "Crimson",
+          "ru": "Багровый"
+        },
+        "description": {
+          "en": "This one is crimson, like the color of your wrath in battle.",
+          "ru": "Выстрелы багрового цвета несут в себе гнев, который падёт на ваших врагов, словно раскат грома."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_crimson_shot",
+          "shellLight": "ricochet_crimson_shell",
+          "ricochetLight": "ricochet_crimson_ricochet",
+          "hitLight": "ricochet_crimson_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_crimson.png"
+      },
+      "magma": {
+        "id": "magma",
+        "effectId": "shot_ricochet_magma",
+        "name": {
+          "en": "Magma",
+          "ru": "Магма"
+        },
+        "description": {
+          "en": "Got a hot paint job? Now you need an equally hot shot color to go with it. Here it is.",
+          "ru": "Есть краска огненного цвета? Теперь вам нужен пылающий эффект выстрела. А вот и он."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_magma_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_magma_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_magma_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_magma_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_magma_shot",
+          "shellLight": "ricochet_magma_shell",
+          "ricochetLight": "ricochet_magma_ricochet",
+          "hitLight": "ricochet_magma_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_magma.png"
+      },
+      "toxic": {
+        "id": "toxic",
+        "effectId": "shot_ricochet_toxic",
+        "name": {
+          "en": "Toxic",
+          "ru": "Ядовитый"
+        },
+        "description": {
+          "en": "A toxic attitude will get you banned. But it's perfectly fine for your tank to spread toxicity. So have fun with it.",
+          "ru": "Ядовитые вещества очень опасны, но вам это только на руку. Превратите поле битвы в токсичный полигон, отравляя врагов своими выстрелами."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_toxic_shot",
+          "shellLight": "ricochet_toxic_shell",
+          "ricochetLight": "ricochet_toxic_ricochet",
+          "hitLight": "ricochet_toxic_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_toxic.png"
+      },
+      "violet": {
+        "id": "violet",
+        "effectId": "shot_ricochet_violet",
+        "name": {
+          "en": "Violet",
+          "ru": "Лиловый"
+        },
+        "description": {
+          "en": "The ominous color of your shots should be a clear message to your enemies that you're not messing around.",
+          "ru": "Этот угрожающий цвет ваших выстрелов без слов расскажет противникам, что вы не собираетесь с ними шутить."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_violet_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_violet_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_violet_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_violet_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_violet_shot",
+          "shellLight": "ricochet_violet_shell",
+          "ricochetLight": "ricochet_violet_ricochet",
+          "hitLight": "ricochet_violet_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_violet.png"
+      },
+      "aqua": {
+        "id": "aqua",
+        "effectId": "shot_ricochet_aqua",
+        "name": {
+          "en": "Aqua",
+          "ru": "Аква"
+        },
+        "description": {
+          "en": "Aqua... Latin for «water» — fluid, adaptable, but incredibly destructive when applied with focus, just like your shot.",
+          "ru": "«Aqua» означает «вода» на латыни. Эта прозрачная текучая жидкость — не только источник жизни: струя воды под давлением приобретает разрушительную мощь. Ваши выстрелы будут такими же опасными."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_muzzle/image.png",
+          "shot": "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_shot/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_explosion/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_trail/image.png"
+        },
+        "lights": {
+          "shotLight": "ricochet_aqua_shot",
+          "shellLight": "ricochet_aqua_shell",
+          "ricochetLight": "ricochet_aqua_ricochet",
+          "hitLight": "ricochet_aqua_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/ricochet_aqua.png"
+      }
+    },
+    "shaft": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_standard_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_standard_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_standard_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_standard_shot",
+          "hitLight": "shaft_standard_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_standard.png"
+      },
+      "eclipse": {
+        "id": "eclipse",
+        "effectId": "shot_shaft_eclipse",
+        "name": {
+          "en": "Eclipse",
+          "ru": "Затмение"
+        },
+        "description": {
+          "en": "The moon merges with the sun as one in the sky, just like your bullet with your enemy's armor.",
+          "ru": "Точно так же, как луна сливается с солнцем в одно целое при затмении, ваши снаряды пробивают вражескую броню."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_eclipse_shot",
+          "hitLight": "shaft_eclipse_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_eclipse.png"
+      },
+      "noon": {
+        "id": "noon",
+        "effectId": "shot_shaft_noon",
+        "name": {
+          "en": "Noon",
+          "ru": "Зенит"
+        },
+        "description": {
+          "en": "The blinding light of the noon sun, as inescapable as your shot.",
+          "ru": "Как и от ослепительного света полуденного солнца, от ваших выстрелов невозможно скрыться."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_noon_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_noon_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_noon_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_noon_shot",
+          "hitLight": "shaft_noon_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_noon.png"
+      },
+      "green": {
+        "id": "green",
+        "effectId": "shot_shaft_green",
+        "name": {
+          "en": "Green",
+          "ru": "Зелёный"
+        },
+        "description": {
+          "en": "Green is a nice, peaceful color. Your shot is neither nice, nor peaceful. Notice the irony?",
+          "ru": "Зелёный — это цвет мягкости и спокойствия. Ваш выстрел не является ни тем, ни другим. Замечаете иронию?"
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_green_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_green_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_green_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_green_shot",
+          "hitLight": "shaft_green_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_green.png"
+      },
+      "aqua": {
+        "id": "aqua",
+        "effectId": "shot_shaft_aqua",
+        "name": {
+          "en": "Aqua",
+          "ru": "Аква"
+        },
+        "description": {
+          "en": "Aqua... Latin for «water» — fluid, adaptable, but incredibly destructive when applied with focus, just like your shot.",
+          "ru": "«Aqua» означает «вода» на латыни. Эта прозрачная текучая жидкость — не только источник жизни: струя воды под давлением приобретает разрушительную мощь. Ваши выстрелы будут такими же опасными."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_aqua_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_aqua_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_aqua_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_aqua_shot",
+          "hitLight": "shaft_aqua_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_aqua.png"
+      },
+      "blue": {
+        "id": "blue",
+        "effectId": "shot_shaft_blue",
+        "name": {
+          "en": "Blue",
+          "ru": "Синий"
+        },
+        "description": {
+          "en": "This one is blue, like the bruises you will leave on your enemy's ego.",
+          "ru": "Синий — это цвет синяков, которые останутся на самолюбии врагов после ваших попаданий."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_blue_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_blue_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_blue_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_blue_shot",
+          "hitLight": "shaft_blue_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_blue.png"
+      },
+      "blood": {
+        "id": "blood",
+        "effectId": "shot_shaft_blood",
+        "name": {
+          "en": "Blood",
+          "ru": "Кровавый"
+        },
+        "description": {
+          "en": "Tanks don't bleed, but here's a good alternative.",
+          "ru": "Вы не можете пустить кровь танкам, но этот эффект выстрела — отличная альтернатива."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_blood_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_blood_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_blood_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_blood_shot",
+          "hitLight": "shaft_blood_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_blood.png"
+      },
+      "violet": {
+        "id": "violet",
+        "effectId": "shot_shaft_violet",
+        "name": {
+          "en": "Violet",
+          "ru": "Лиловый"
+        },
+        "description": {
+          "en": "The ominous color of your shots should be a clear message to your enemies that you're not messing around.",
+          "ru": "Этот угрожающий цвет ваших выстрелов без слов расскажет противникам, что вы не собираетесь с ними шутить."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_violet_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_violet_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_violet_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_violet_shot",
+          "hitLight": "shaft_violet_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_violet.png"
+      },
+      "void": {
+        "id": "void",
+        "effectId": "shot_shaft_void",
+        "name": {
+          "en": "Void",
+          "ru": "Пустота"
+        },
+        "description": {
+          "en": "This one is called \"Void\", because that's exactly what will be left after you've blown your opponent to bits.",
+          "ru": "Пустота — самое подходящее слово для описания того, что останется от противника после того, как вы разнесёте его танк на мелкие кусочки."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_void_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_void_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_void_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_void_shot",
+          "hitLight": "shaft_void_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_void.png"
+      },
+      "magma": {
+        "id": "magma",
+        "effectId": "shot_shaft_magma",
+        "name": {
+          "en": "Magma",
+          "ru": "Магма"
+        },
+        "description": {
+          "en": "Got a hot paint job? Now you need an equally hot shot color to go with it. Here it is.",
+          "ru": "Есть краска огненного цвета? Теперь вам нужен пылающий эффект выстрела. А вот и он."
+        },
+        "assets": {
+          "muzzle": "res://assets/shot_effects_2019/shot_skin_shaft_magma_muzzle/image.png",
+          "trail": "res://assets/shot_effects_2019/shot_skin_shaft_magma_trail/image.png",
+          "explosion": "res://assets/shot_effects_2019/shot_skin_shaft_magma_explosion/image.png"
+        },
+        "lights": {
+          "shotLight": "shaft_magma_shot",
+          "hitLight": "shaft_magma_hit"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/shaft_magma.png"
+      }
+    },
+    "vulcan": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "fireAlong": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_fire_along/image.png",
+          "fireAcross": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_fire_across/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_smoke/image.png",
+          "tracer": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_tracer/image.png",
+          "dust": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_dust/image.png",
+          "sparkles": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_sparkles/image.png",
+          "tankSparkles": "res://assets/shot_effects_2019/shot_skin_vulcan_standard_tank_sparkles/image.png"
+        },
+        "lights": {
+          "fireLight": "vulcan_standard_fire",
+          "traceLight": "vulcan_standard_trace"
+        },
+        "icon": ""
+      }
+    },
+    "striker": {
+      "standard": {
+        "id": "standard",
+        "effectId": "",
+        "name": {
+          "en": "Standard settings",
+          "ru": "Стандартные настройки"
+        },
+        "description": {
+          "en": "Standard factory settings without any special effects",
+          "ru": "Стандартные заводские настройки без специальных эффектов"
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_striker_standard_explosion/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_striker_standard_smoke/image.png"
+        },
+        "lights": {
+          "rocketLight": "striker_standard_rocket",
+          "explosionLight": "striker_standard_explosion"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/striker_standard.png"
+      },
+      "toxic": {
+        "id": "toxic",
+        "effectId": "shot_striker_toxic",
+        "name": {
+          "en": "Toxic",
+          "ru": "Ядовитый"
+        },
+        "description": {
+          "en": "A toxic attitude will get you banned. But it's perfectly fine for your tank to spread toxicity. So have fun with it.",
+          "ru": "Ядовитые вещества очень опасны, но вам это только на руку. Превратите поле битвы в токсичный полигон, отравляя врагов своими выстрелами."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_striker_toxic_explosion/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_striker_toxic_smoke/image.png"
+        },
+        "lights": {
+          "rocketLight": "striker_standard_rocket",
+          "explosionLight": "striker_toxic_explosion"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/striker_toxic.png"
+      },
+      "crimson": {
+        "id": "crimson",
+        "effectId": "shot_striker_crimson",
+        "name": {
+          "en": "Crimson",
+          "ru": "Багровый"
+        },
+        "description": {
+          "en": "This one is crimson, like the color of your wrath in battle.",
+          "ru": "Выстрелы багрового цвета несут в себе гнев, который падёт на ваших врагов, словно раскат грома."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_striker_crimson_explosion/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_striker_crimson_smoke/image.png"
+        },
+        "lights": {
+          "rocketLight": "striker_standard_rocket",
+          "explosionLight": "striker_crimson_explosion"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/striker_crimson.png"
+      },
+      "blue": {
+        "id": "blue",
+        "effectId": "shot_striker_blue",
+        "name": {
+          "en": "Blue",
+          "ru": "Синий"
+        },
+        "description": {
+          "en": "This one is blue, like the bruises you will leave on your enemy's ego.",
+          "ru": "Синий — это цвет синяков, которые останутся на самолюбии врагов после ваших попаданий."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_striker_blue_explosion/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_striker_blue_smoke/image.png"
+        },
+        "lights": {
+          "rocketLight": "striker_standard_rocket",
+          "explosionLight": "striker_blue_explosion"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/striker_blue.png"
+      },
+      "violet": {
+        "id": "violet",
+        "effectId": "shot_striker_violet",
+        "name": {
+          "en": "Violet",
+          "ru": "Лиловый"
+        },
+        "description": {
+          "en": "The ominous color of your shots should be a clear message to your enemies that you're not messing around.",
+          "ru": "Этот угрожающий цвет ваших выстрелов без слов расскажет противникам, что вы не собираетесь с ними шутить."
+        },
+        "assets": {
+          "explosion": "res://assets/shot_effects_2019/shot_skin_striker_violet_explosion/image.png",
+          "smoke": "res://assets/shot_effects_2019/shot_skin_striker_violet_smoke/image.png"
+        },
+        "lights": {
+          "rocketLight": "striker_standard_rocket",
+          "explosionLight": "striker_violet_explosion"
+        },
+        "icon": "res://assets/shot_effects_2019/logos/striker_violet.png"
+      }
+    }
+  },
+  "resources": {
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_flame/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_fire/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_soot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 25,
+      "fps": 22,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_explosion/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 25,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_thunder_standard_tracer/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_standard_muzzle/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 51,
+      "numFrames": 5,
+      "fps": 30,
+      "imageHeight": 256,
+      "imageWidth": 256,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_standard_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 51,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_crimson_muzzle/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 51,
+      "numFrames": 5,
+      "fps": 30,
+      "imageHeight": 256,
+      "imageWidth": 256,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_crimson_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 51,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_magma_muzzle/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 51,
+      "numFrames": 5,
+      "fps": 30,
+      "imageHeight": 256,
+      "imageWidth": 256,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_magma_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 51,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_black_muzzle/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 51,
+      "numFrames": 5,
+      "fps": 30,
+      "imageHeight": 256,
+      "imageWidth": 256,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_black_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 51,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_pink_muzzle/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 51,
+      "numFrames": 5,
+      "fps": 30,
+      "imageHeight": 256,
+      "imageWidth": 256,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_flamethrower_pink_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 51,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_standard_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_standard_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_standard_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_sky_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_sky_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_sky_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_gold_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_gold_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_gold_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_darkmoon_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_violet_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_violet_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_violet_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_coral_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_coral_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_twins_coral_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_2/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_standard_part_3/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_standard_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_standard_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_gold_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_gold_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_gold_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blue_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blue_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blue_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_green_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_green_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_green_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blood_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blood_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_blood_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_snow_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_snow_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_snow_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_violet_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_violet_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_violet_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_darkness_part_1/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_darkness_trail/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_railgun_darkness_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_heal_ball/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_standard_ball/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_standard_ray/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_heal_ray/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_sun_ball/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_sun_ray/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_fire_ball/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_isida_fire_ray/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_thunder_standard_flame/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_thunder_standard_fire/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_thunder_standard_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_thunder_standard_explosion/image.png": {
+      "frameWidth": 170,
+      "frameHeight": 170,
+      "numFrames": 32,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_standard_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_standard_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_standard_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_standard_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_aqua_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_aqua_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_aqua_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_aqua_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_magma_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_magma_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_magma_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_magma_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_void_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_void_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_void_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_void_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_toxic_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_toxic_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_toxic_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_toxic_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_eclipse_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blue_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blue_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blue_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blue_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blood_pellet_trail/image.png": {
+      "frameWidth": 14,
+      "frameHeight": 311,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 14,
+      "height": 311
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blood_shot_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blood_shot_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 8,
+      "fps": 60,
+      "width": 512,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_hammer_blood_sparkle/image.png": {
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 32,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_standard_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 13,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 512,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_standard_muzzle/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 150,
+      "numFrames": 11,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_darkmoon_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 13,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 512,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_darkmoon_muzzle/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 150,
+      "numFrames": 11,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_toxic_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 13,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 512,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_toxic_muzzle/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 150,
+      "numFrames": 11,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_cold_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 13,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 512,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_cold_muzzle/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 150,
+      "numFrames": 11,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_snow_particle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 13,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 512,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_freeze_snow_muzzle/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 150,
+      "numFrames": 11,
+      "fps": 30,
+      "imageHeight": 512,
+      "imageWidth": 1024,
+      "width": 1024,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_standard_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_standard_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_standard_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_standard_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_gold_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_gold_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_gold_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_gold_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_smoke_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_crimson_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_magma_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_magma_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_magma_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_magma_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_toxic_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_violet_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_violet_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_violet_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_violet_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_muzzle/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_shot/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 10,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_explosion/image.png": {
+      "frameWidth": 204,
+      "frameHeight": 204,
+      "numFrames": 20,
+      "fps": 30,
+      "width": 1024,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_ricochet_aqua_trail/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 32,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 512,
+      "height": 32
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_standard_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_standard_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_standard_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_eclipse_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_noon_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_noon_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_noon_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_green_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_green_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_green_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_aqua_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_aqua_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_aqua_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blue_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blue_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blue_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blood_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blood_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_blood_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_violet_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_violet_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_violet_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_void_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_void_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_void_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_magma_muzzle/image.png": {
+      "frameWidth": 102,
+      "frameHeight": 102,
+      "numFrames": 5,
+      "fps": 30,
+      "width": 512,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_magma_trail/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 512,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 64,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_shaft_magma_explosion/image.png": {
+      "frameWidth": 78,
+      "frameHeight": 195,
+      "numFrames": 13,
+      "fps": 30,
+      "width": 1024,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_fire_along/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 16,
+      "fps": 60,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_fire_across/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 16,
+      "fps": 60,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 16,
+      "fps": 30,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_tracer/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 64,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 64
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_dust/image.png": {
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "numFrames": 16,
+      "fps": 40,
+      "width": 256,
+      "height": 256
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_sparkles/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 16,
+      "fps": 60,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_vulcan_standard_tank_sparkles/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 16,
+      "fps": 60,
+      "width": 512,
+      "height": 512
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_standard_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 32,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 2048,
+      "width": 2048,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_standard_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_toxic_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 32,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 2048,
+      "width": 2048,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_toxic_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_crimson_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 32,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 2048,
+      "width": 2048,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_crimson_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_blue_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 32,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 2048,
+      "width": 2048,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_blue_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_violet_explosion/image.png": {
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "numFrames": 32,
+      "fps": 30,
+      "imageHeight": 1024,
+      "imageWidth": 2048,
+      "width": 2048,
+      "height": 1024
+    },
+    "res://assets/shot_effects_2019/shot_skin_striker_violet_smoke/image.png": {
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "numFrames": 1,
+      "fps": 0,
+      "width": 128,
+      "height": 128
+    },
+    "res://assets/shot_effects_2019/shot_skin_smoky_standard_critical_hit/image.png": {
+      "frameWidth": 512,
+      "frameHeight": 476,
+      "numFrames": 9,
+      "fps": 22,
+      "width": 1536,
+      "height": 1428
+    }
+  },
+  "lights": {
+    "smoky_standard_shot": [
+      {
+        "attenuationBegin": 190,
+        "attenuationEnd": 450,
+        "color": 16571766,
+        "intensity": 1.9,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16571766,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "smoky_standard_hit": [
+      {
+        "attenuationBegin": 170,
+        "attenuationEnd": 300,
+        "color": 16760576,
+        "intensity": 1.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 16760576,
+        "intensity": 0,
+        "time": 400
+      }
+    ],
+    "smoky_standard_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16571766,
+        "intensity": 1,
+        "time": 0
+      }
+    ],
+    "flamethrower_standard_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16746496,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1000,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 200
+      }
+    ],
+    "flamethrower_standard_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 100
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 300
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16746496,
+        "intensity": 1,
+        "time": 400
+      }
+    ],
+    "flamethrower_crimson_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16523554,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1000,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 200
+      }
+    ],
+    "flamethrower_crimson_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 100
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 300
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16523554,
+        "intensity": 1,
+        "time": 400
+      }
+    ],
+    "flamethrower_magma_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16722462,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1000,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 200
+      }
+    ],
+    "flamethrower_magma_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 100
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 300
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16722462,
+        "intensity": 1,
+        "time": 400
+      }
+    ],
+    "flamethrower_black_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1000,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 200
+      }
+    ],
+    "flamethrower_black_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 100
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 300
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16777215,
+        "intensity": 1,
+        "time": 400
+      }
+    ],
+    "flamethrower_pink_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16484062,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1000,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 200
+      }
+    ],
+    "flamethrower_pink_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 100
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 800,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 300
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1000,
+        "color": 16484062,
+        "intensity": 1,
+        "time": 400
+      }
+    ],
+    "twins_default_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 65280,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65280,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_default_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 65280,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_default_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 65280,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65280,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_sky_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 64764,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 64764,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_sky_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 64764,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_sky_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 64764,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 64764,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_gold_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 15651077,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15651077,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_gold_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 15651077,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_gold_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 15651077,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15651077,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_darkmoon_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 1077203,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 1077203,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_darkmoon_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 1077203,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_darkmoon_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 1077203,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 1077203,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_violet_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 15734015,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15734015,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_violet_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 15734015,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_violet_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 15734015,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15734015,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_coral_shot": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 500,
+        "color": 16724515,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16724515,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "twins_coral_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 300,
+        "color": 16724515,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "twins_coral_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 16724515,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16724515,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_standard_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 5883129,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 5883129,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_standard_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 5883129,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 5883129,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_standard_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 5883129,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 5883129,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_standard_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 5883129,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 5883129,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_gold_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 16772670,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 16772670,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_gold_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16772670,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16772670,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_gold_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16772670,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16772670,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_gold_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 16772670,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16772670,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_blue_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 6056702,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 6056702,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_blue_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 6056702,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6056702,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_blue_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 6056702,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6056702,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_blue_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 6056702,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6056702,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_green_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 130911,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 130911,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_green_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 130911,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 130911,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_green_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 130911,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 130911,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_green_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 130911,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 130911,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_blood_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 8393730,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 8393730,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_blood_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 8393730,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 8393730,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_blood_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 8393730,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 8393730,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_blood_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 8393730,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 8393730,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_snow_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 15793150,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 15793150,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_snow_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 15793150,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15793150,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_snow_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 15793150,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15793150,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_snow_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 15793150,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15793150,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_violet_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 16343039,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 16343039,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_violet_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16343039,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16343039,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_violet_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16343039,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16343039,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_violet_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 16343039,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16343039,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "railgun_darkness_charge": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 200,
+        "color": 16777215,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 600
+      }
+    ],
+    "railgun_darkness_shot": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16777215,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_darkness_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16777215,
+        "intensity": 0.7,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 300
+      }
+    ],
+    "railgun_darkness_rail": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 16777215,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "isida_default_enemy_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16664675,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16664675,
+        "intensity": 0.1,
+        "time": 200
+      }
+    ],
+    "isida_default_enemy_loop": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16664675,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16664675,
+        "intensity": 0.2,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16664675,
+        "intensity": 0.3,
+        "time": 400
+      }
+    ],
+    "isida_default_enemy_beam": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16664675,
+        "intensity": 0.2,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16664675,
+        "intensity": 0.15,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16664675,
+        "intensity": 0.2,
+        "time": 400
+      }
+    ],
+    "isida_default_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6421436,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.2,
+        "time": 200
+      }
+    ],
+    "isida_default_loop": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 6421436,
+        "intensity": 0.2,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.3,
+        "time": 400
+      }
+    ],
+    "isida_heal_enemy_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6421436,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.1,
+        "time": 200
+      }
+    ],
+    "isida_heal_enemy_loop": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 6421436,
+        "intensity": 0.2,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.3,
+        "time": 400
+      }
+    ],
+    "isida_heal_enemy_beam": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.2,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 6421436,
+        "intensity": 0.15,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 6421436,
+        "intensity": 0.2,
+        "time": 400
+      }
+    ],
+    "isida_sun_enemy_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16776704,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16776704,
+        "intensity": 0.1,
+        "time": 200
+      }
+    ],
+    "isida_sun_enemy_loop": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16776704,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16776704,
+        "intensity": 0.2,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16776704,
+        "intensity": 0.3,
+        "time": 400
+      }
+    ],
+    "isida_sun_enemy_beam": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16776704,
+        "intensity": 0.2,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16776704,
+        "intensity": 0.15,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16776704,
+        "intensity": 0.2,
+        "time": 400
+      }
+    ],
+    "isida_fire_enemy_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16700476,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16700476,
+        "intensity": 0.1,
+        "time": 200
+      }
+    ],
+    "isida_fire_enemy_loop": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16700476,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16700476,
+        "intensity": 0.2,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16700476,
+        "intensity": 0.3,
+        "time": 400
+      }
+    ],
+    "isida_fire_enemy_beam": [
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16700476,
+        "intensity": 0.2,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 600,
+        "color": 16700476,
+        "intensity": 0.15,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 250,
+        "attenuationEnd": 700,
+        "color": 16700476,
+        "intensity": 0.2,
+        "time": 400
+      }
+    ],
+    "thunder_default_shot": [
+      {
+        "attenuationBegin": 190,
+        "attenuationEnd": 500,
+        "color": 16741656,
+        "intensity": 1.9,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16741656,
+        "intensity": 0,
+        "time": 250
+      }
+    ],
+    "thunder_default_hit": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 16741656,
+        "intensity": 1.8,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 800,
+        "color": 16741656,
+        "intensity": 0,
+        "time": 700
+      }
+    ],
+    "thunder_default_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16741656,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "hammer_default_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 16431616,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16431616,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_default_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 16431616,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16431616,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_aqua_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 4063212,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 4063212,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_aqua_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 4063212,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 4063212,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_magma_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 15622660,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15622660,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_magma_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 15622660,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15622660,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_void_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 15413759,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15413759,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_void_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 15413759,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15413759,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_toxic_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 65280,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65280,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_toxic_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 65280,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65280,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_eclipse_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 16448250,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16448250,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_eclipse_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 16448250,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16448250,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_blue_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 231,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 231,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_blue_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 231,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 231,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "hammer_blood_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 700,
+        "color": 16646144,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16646144,
+        "intensity": 0,
+        "time": 200
+      }
+    ],
+    "hammer_blood_sparkle": [
+      {
+        "attenuationBegin": 10,
+        "attenuationEnd": 100,
+        "color": 16646144,
+        "intensity": 1,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16646144,
+        "intensity": 0,
+        "time": 800
+      }
+    ],
+    "freeze_standard_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65535,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 200
+      }
+    ],
+    "freeze_standard_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 400
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 600
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 65535,
+        "intensity": 0.3,
+        "time": 800
+      }
+    ],
+    "freeze_darkmoon_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 1017,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 200
+      }
+    ],
+    "freeze_darkmoon_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 400
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 600
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 1017,
+        "intensity": 0.3,
+        "time": 800
+      }
+    ],
+    "freeze_toxic_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 393052,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 200
+      }
+    ],
+    "freeze_toxic_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 400
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 600
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 393052,
+        "intensity": 0.3,
+        "time": 800
+      }
+    ],
+    "freeze_cold_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 8365823,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 200
+      }
+    ],
+    "freeze_cold_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 400
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 600
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 8365823,
+        "intensity": 0.3,
+        "time": 800
+      }
+    ],
+    "freeze_snow_start": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 200
+      }
+    ],
+    "freeze_snow_loop": [
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 200
+      },
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 1500,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 400
+      },
+      {
+        "attenuationBegin": 150,
+        "attenuationEnd": 1000,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 600
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 1500,
+        "color": 16777215,
+        "intensity": 0.3,
+        "time": 800
+      }
+    ],
+    "ricochet_standard_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 16741656,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16741656,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_standard_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16741656,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_standard_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 16741656,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 16741656,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_standard_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16741656,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16741656,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_gold_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 16775936,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16775936,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_gold_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16775936,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_gold_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 16775936,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 16775936,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_gold_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16775936,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16775936,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_smoke_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 14277081,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 14277081,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_smoke_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 14277081,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_smoke_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 14277081,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 14277081,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_smoke_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 14277081,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 14277081,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_crimson_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 16711680,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16711680,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_crimson_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16711680,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_crimson_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 16711680,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 16711680,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_crimson_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16711680,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16711680,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_magma_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 16744448,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16744448,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_magma_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 16744448,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_magma_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 16744448,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 16744448,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_magma_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16744448,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 16744448,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_toxic_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 3604224,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 3604224,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_toxic_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 3604224,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_toxic_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 3604224,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 3604224,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_toxic_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 3604224,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 3604224,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_violet_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 13320191,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 13320191,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_violet_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 13320191,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_violet_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 13320191,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 13320191,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_violet_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 13320191,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 13320191,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_aqua_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 65408,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 65408,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_aqua_shell": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 350,
+        "color": 65408,
+        "intensity": 0.5,
+        "time": 0
+      }
+    ],
+    "ricochet_aqua_ricochet": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 400,
+        "color": 65408,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 50,
+        "attenuationEnd": 200,
+        "color": 65408,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "ricochet_aqua_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 65408,
+        "intensity": 0.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 600,
+        "color": 65408,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_standard_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16731904,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16731904,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_standard_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 16731904,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16731904,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_eclipse_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16777215,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_eclipse_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 16777215,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16777215,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_noon_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 15787660,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15787660,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_noon_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 15787660,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 15787660,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_green_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 3658286,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 3658286,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_green_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 3658286,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 3658286,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_aqua_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 3653556,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 3653556,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_aqua_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 3653556,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 3653556,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_blue_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 24575,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 24575,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_blue_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 24575,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 24575,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_blood_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 9502720,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 9502720,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_blood_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 9502720,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 9502720,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_violet_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 13652735,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 13652735,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_violet_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 13652735,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 13652735,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_void_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 7078000,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 7078000,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_void_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 7078000,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 7078000,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_magma_shot": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 9650944,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 9650944,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "shaft_magma_hit": [
+      {
+        "attenuationBegin": 300,
+        "attenuationEnd": 700,
+        "color": 9650944,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 9650944,
+        "intensity": 0,
+        "time": 600
+      }
+    ],
+    "vulcan_standard_fire": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 600,
+        "color": 16746496,
+        "intensity": 0.9,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 500,
+        "color": 16746496,
+        "intensity": 0,
+        "time": 100
+      }
+    ],
+    "vulcan_standard_trace": [
+      {
+        "attenuationBegin": 100,
+        "attenuationEnd": 500,
+        "color": 16746496,
+        "intensity": 1.5,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16746496,
+        "intensity": 0,
+        "time": 1800
+      }
+    ],
+    "striker_standard_rocket": [
+      {
+        "attenuationBegin": 200,
+        "attenuationEnd": 400,
+        "color": 16753920,
+        "intensity": 1,
+        "time": 0
+      }
+    ],
+    "striker_standard_explosion": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16753920,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 400,
+        "attenuationEnd": 500,
+        "color": 16753920,
+        "intensity": 1,
+        "time": 130
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16753920,
+        "intensity": 0,
+        "time": 400
+      }
+    ],
+    "striker_toxic_explosion": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 393052,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 400,
+        "attenuationEnd": 500,
+        "color": 393052,
+        "intensity": 1,
+        "time": 130
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 393052,
+        "intensity": 0,
+        "time": 400
+      }
+    ],
+    "striker_crimson_explosion": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16711680,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 400,
+        "attenuationEnd": 500,
+        "color": 16711680,
+        "intensity": 1,
+        "time": 130
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 16711680,
+        "intensity": 0,
+        "time": 400
+      }
+    ],
+    "striker_blue_explosion": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6056702,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 400,
+        "attenuationEnd": 500,
+        "color": 6056702,
+        "intensity": 1,
+        "time": 130
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 6056702,
+        "intensity": 0,
+        "time": 400
+      }
+    ],
+    "striker_violet_explosion": [
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 13320191,
+        "intensity": 0,
+        "time": 0
+      },
+      {
+        "attenuationBegin": 400,
+        "attenuationEnd": 500,
+        "color": 13320191,
+        "intensity": 1,
+        "time": 130
+      },
+      {
+        "attenuationBegin": 1,
+        "attenuationEnd": 2,
+        "color": 13320191,
+        "intensity": 0,
+        "time": 400
+      }
+    ]
+  },
+  "critical": "res://assets/shot_effects_2019/shot_skin_smoky_standard_critical_hit/image.png"
+}

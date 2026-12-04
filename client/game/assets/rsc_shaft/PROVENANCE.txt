@@ -1,0 +1,10 @@
+RSC shaft art, converted by tools/import_rsc_shaft.gd
+
+muzzle.png  <- static/original/75337/1/  image.tara sha256 f356fecf888065e4bb2e21c854fe8f8d4e97658e61381832bc2ee54695a76188  512x128
+explosion.png  <- static/original/970970/1/  image.tara sha256 1da8bf53f60871e8d640c2381027d7b83bf68b806fac49483557a296d3db87c9  1024x256
+trail.png  <- static/original/500334/1/  image.jpg sha256 6c769fcbc30f341cac81e591c8ee34ff99d4bf197602c32513ac19d9a9d4b554, alpha.jpg sha256 b7f102611652165723833d7e95d983a06b7d07fd1e2a080c321406898622f874  64x512
+hit_mark.png  <- static/original/870536/1/  image.jpg sha256 0dce30f6d203ed7329b97b20247b7452bc7f17573ea189fb3230312b777ce678, alpha.jpg sha256 c01fbfb8b84bcdabc6db422db3dc9ab78ad3a99c4da4d1cdba0072b73531cf5c  35x35
+reticle_m0.png  <- static/original/339826/1/  image.jpg sha256 955ac24881a9d3179105b01f187885e70c7ec9c0ac03cd768d57284fa5662aad, alpha.jpg sha256 ea8f0c6d6563bdcc590478233414fb5c81644109f13baaf70412475990b52d9b  484x484
+reticle_m1.png  <- static/original/213432/1/  image.jpg sha256 f2d00ef967b5c6b16715b12686dba9c66d8ff70219661031c14d2896aa609b21, alpha.jpg sha256 4471be87e49d45092bff9e3763e46306caba8e11ff3d6ce912eafd4476c5f037  484x484
+reticle_m2.png  <- static/original/575434/1/  image.jpg sha256 037e8a257330a48da58d28e3eac7f1ff6a5038a657fec9f6433ece80dbb776ba, alpha.jpg sha256 8faa93f40c82105e88a672170cb05072f034141997a6a7315e39836b31b001ae  484x484
+reticle_m3.png  <- static/original/213443/1/  image.jpg sha256 6b10fbcb39247401336f68b6f8ab9ed9b1659d23b805821ce075adc7694d402f, alpha.jpg sha256 3330230e348a755ddcd86eeb524671e3de0ab60c78d4b1cff9a50875b4214009  484x484

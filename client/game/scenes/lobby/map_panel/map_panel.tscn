@@ -1,0 +1,178 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/map_panel/map_panel.gd" id="1_map_panel"]
+[ext_resource type="PackedScene" path="res://scenes/lobby/map_panel/team_list.tscn" id="2_team_list"]
+
+[node name="MapPanel" type="PanelContainer"]
+visible = false
+script = ExtResource("1_map_panel")
+
+[node name="Box" type="Control" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="PreviewFrame" type="PanelContainer" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="PreviewClip" type="Control" parent="Box/PreviewFrame"]
+layout_mode = 2
+clip_contents = true
+mouse_filter = 2
+
+[node name="Preview" type="TextureRect" parent="Box/PreviewFrame/PreviewClip"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+expand_mode = 1
+stretch_mode = 3
+
+[node name="MapNameBar" type="Control" parent="Box/PreviewFrame/PreviewClip"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="MapNameLabel" type="Label" parent="Box/PreviewFrame/PreviewClip/MapNameBar"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_right = 1.0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = -9.0
+offset_bottom = 34.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 18
+text_overrun_behavior = 3
+mouse_filter = 2
+
+[node name="InfoRow" type="HBoxContainer" parent="Box/PreviewFrame/PreviewClip/MapNameBar"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 39.0
+offset_right = 400.0
+offset_bottom = 63.0
+theme_override_constants/separation = 8
+mouse_filter = 2
+
+[node name="PlayersIcon" type="TextureRect" parent="Box/PreviewFrame/PreviewClip/MapNameBar/InfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="PlayingLabel" type="Label" parent="Box/PreviewFrame/PreviewClip/MapNameBar/InfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 14
+mouse_filter = 2
+
+[node name="FreeLabel" type="Label" parent="Box/PreviewFrame/PreviewClip/MapNameBar/InfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 14
+mouse_filter = 2
+
+[node name="IconBar" type="HBoxContainer" parent="Box/PreviewFrame/PreviewClip/MapNameBar"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 9.0
+offset_top = 63.0
+offset_right = 400.0
+offset_bottom = 87.0
+theme_override_constants/separation = 8
+mouse_filter = 2
+
+[node name="RankBar" type="Control" parent="Box/PreviewFrame/PreviewClip"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -23.0
+offset_top = -23.0
+offset_right = -23.0
+offset_bottom = -23.0
+mouse_filter = 2
+
+[node name="SpectateButton" type="Button" parent="Box/PreviewFrame/PreviewClip"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -121.0
+offset_top = -73.0
+offset_right = -9.0
+offset_bottom = -43.0
+grow_horizontal = 0
+grow_vertical = 0
+custom_minimum_size = Vector2(0, 28)
+text = "MAP_SPECTATE"
+
+[node name="BattleIdentifier" type="LineEdit" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 0
+editable = false
+mouse_default_cursor_shape = 1
+
+[node name="CopyIdentifierButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 0
+text = "MAP_COPY_ID"
+
+[node name="RedTeam" parent="Box" instance=ExtResource("2_team_list")]
+unique_name_in_owner = true
+layout_mode = 0
+team = "red"
+
+[node name="BlueTeam" parent="Box" instance=ExtResource("2_team_list")]
+unique_name_in_owner = true
+layout_mode = 0
+team = "blue"
+
+[node name="DmPlayers" parent="Box" instance=ExtResource("2_team_list")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+team = "dm"
+
+[node name="JoinRedButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 0
+disabled = true
+text = "MAP_JOIN_RED"
+
+[node name="JoinBlueButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 0
+disabled = true
+text = "MAP_JOIN_BLUE"
+
+[node name="JoinDmButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+disabled = true
+text = "MAP_JOIN"

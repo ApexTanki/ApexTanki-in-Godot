@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/player_tank.gd" id="1_player_tank"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hull"]
+size = Vector3(3.3, 1.335, 5.24)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hull"]
+friction = 0.2
+
+[node name="PlayerTank" type="RigidBody3D"]
+collision_layer = 2
+collision_mask = 1
+physics_material_override = SubResource("PhysicsMaterial_hull")
+mass = 1965.0
+custom_integrator = true
+contact_monitor = true
+max_contacts_reported = 24
+can_sleep = false
+gravity_scale = 0.0
+linear_damp_mode = 1
+linear_damp = 0.0
+angular_damp_mode = 1
+angular_damp = 0.0
+script = ExtResource("1_player_tank")
+
+[node name="Shape" type="CollisionShape3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6675, 0)
+shape = SubResource("BoxShape3D_hull")
+
+[node name="Visual" type="Node3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+
+[node name="HullRoot" type="Node3D" parent="Visual"]
+unique_name_in_owner = true
+
+[node name="TurretRoot" type="Node3D" parent="Visual"]
+unique_name_in_owner = true
+
+[node name="CameraArm" type="Node3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.951057, -0.309017, 0, 0.309017, 0.951057, 0, 2.235, 0)
+
+[node name="Camera" type="Camera3D" parent="CameraArm"]
+unique_name_in_owner = true
+fov = 61.927513
+near = 0.4
+far = 2500.0

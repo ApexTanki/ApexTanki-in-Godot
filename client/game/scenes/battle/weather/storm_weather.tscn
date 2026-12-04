@@ -1,0 +1,115 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/weather/storm_weather.gd" id="1_storm"]
+[ext_resource type="Shader" path="res://assets/shaders/rain_particles.gdshader" id="2_rain_shader"]
+[ext_resource type="AudioStream" path="res://assets/sfx/storm/rain_loop.ogg" id="3_rain_loop"]
+[ext_resource type="AudioStream" path="res://assets/sfx/storm/thunder_near.ogg" id="4_thunder_near"]
+[ext_resource type="AudioStream" path="res://assets/sfx/storm/thunder_mid.ogg" id="5_thunder_mid"]
+[ext_resource type="AudioStream" path="res://assets/sfx/storm/thunder_far.ogg" id="6_thunder_far"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rain"]
+render_priority = 0
+shader = ExtResource("2_rain_shader")
+shader_parameter/water_tint = Color(0.84, 0.9, 1, 0.8)
+shader_parameter/refraction_strength = 0.06
+shader_parameter/chromatic_aberration = 0.008
+shader_parameter/drop_stretch = 7.0
+shader_parameter/edge_softness = 0.85
+shader_parameter/brightness_boost = 1.25
+shader_parameter/fresnel_strength = 0.7
+shader_parameter/backlight_intensity = 2.6
+shader_parameter/backlight_focus = 7.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_rain"]
+material = SubResource("ShaderMaterial_rain")
+flip_faces = true
+size = Vector2(0.042, 1.05)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_rain"]
+lifetime_randomness = 0.2
+emission_shape = 3
+emission_box_extents = Vector3(17, 0.5, 17)
+direction = Vector3(0.14, -1, 0.06)
+spread = 2.5
+initial_velocity_min = 17.0
+initial_velocity_max = 26.0
+gravity = Vector3(1.8, -32, 0.9)
+scale_min = 0.7
+scale_max = 1.35
+collision_mode = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_splash"]
+render_priority = 0
+shader = ExtResource("2_rain_shader")
+shader_parameter/water_tint = Color(0.88, 0.93, 1, 0.72)
+shader_parameter/refraction_strength = 0.04
+shader_parameter/chromatic_aberration = 0.006
+shader_parameter/drop_stretch = 1.6
+shader_parameter/edge_softness = 1.0
+shader_parameter/brightness_boost = 1.5
+shader_parameter/fresnel_strength = 0.9
+shader_parameter/backlight_intensity = 3.2
+shader_parameter/backlight_focus = 6.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_splash"]
+material = SubResource("ShaderMaterial_splash")
+flip_faces = true
+size = Vector2(0.05, 0.17)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_splash"]
+lifetime_randomness = 0.35
+emission_shape = 3
+emission_box_extents = Vector3(7, 0.05, 7)
+direction = Vector3(0, 1, 0)
+spread = 32.0
+initial_velocity_min = 1.7
+initial_velocity_max = 3.6
+gravity = Vector3(0, -9.5, 0)
+scale_min = 0.5
+scale_max = 1.1
+
+[node name="StormWeather" type="Node3D"]
+physics_interpolation_mode = 2
+script = ExtResource("1_storm")
+thunder_near = ExtResource("4_thunder_near")
+thunder_mid = ExtResource("5_thunder_mid")
+thunder_far = ExtResource("6_thunder_far")
+
+[node name="Rain" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+emitting = false
+amount = 6000
+lifetime = 1.5
+local_coords = false
+visibility_aabb = AABB(-40, -46, -40, 80, 60, 80)
+process_material = SubResource("ParticleProcessMaterial_rain")
+draw_pass_1 = SubResource("QuadMesh_rain")
+
+[node name="Ground" type="GPUParticlesCollisionHeightField3D" parent="."]
+unique_name_in_owner = true
+size = Vector3(72, 44, 72)
+resolution = 1
+update_mode = 0
+follow_camera_enabled = true
+
+[node name="Splash" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+emitting = false
+amount = 1800
+lifetime = 0.42
+local_coords = false
+visibility_aabb = AABB(-14, -2, -14, 28, 8, 28)
+process_material = SubResource("ParticleProcessMaterial_splash")
+draw_pass_1 = SubResource("QuadMesh_splash")
+
+[node name="RainAudio" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("3_rain_loop")
+volume_db = -80.0
+
+[node name="ThunderAudio" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("4_thunder_near")
+volume_db = -2.0

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://xtjwuhw22yj7"
+path="res://.godot/imported/present.obj-26862384db42ddeb471ed1d91d9f546c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/present.obj-26862384db42ddeb471ed1d91d9f546c.mesh"]
+
+source_file="res://assets/christmas_blast/present.obj"
+dest_files=["res://.godot/imported/present.obj-26862384db42ddeb471ed1d91d9f546c.mesh", "res://.godot/imported/present.obj-26862384db42ddeb471ed1d91d9f546c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=false
+generate_shadow_mesh=false
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,14 @@
+Christmas death blast art (scenes/battle/christmas_blast.gd), owner request of 2026-11-05.
+Source: "VFX Library - Christmas edition" by Petr Medved (Desktop/VFX_library_Christmas_edition), supplied by the owner.
+Converted with Blender 5.2 (meshes: transforms applied, OBJ Y up, metres; masks: grey = brightness x alpha, shrunk).
+
+globe.obj, crystal_1..4.obj, candy_cane.obj, present.obj  <- 3D_models/<Name>.fbx
+candy_cane.png, present.png (256)                          <- 3D_models/Model_textures/<Name>.png (2048)
+burst.png (256)            <- Masks_textures/Circular_explosion_2.png
+snowflake.png (512)        <- Masks_textures/Snowflake_1.png
+snowflake_small.png (128)  <- Masks_textures/Snowflake_3.png
+ring.png (512)             <- Masks_textures/Circular_splash_2.png
+crack.png (512)            <- Masks_textures/Crack_1.png
+smoke.png (512)            <- Masks_textures/Smoke_1.png (2 x 2 sheet)
+flow.png (256)             <- Masks_textures/Flow_pattern_tiling_1.png
+sparkle.png (64)           <- Masks_textures/Basic_particle_improved.png

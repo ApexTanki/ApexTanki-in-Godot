@@ -1,0 +1,116 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scenes/garage/containers/container_window.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgOneClosed.jpg" id="2_closedone"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgThreeClosed.jpg" id="3_closedthree"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgFiveClosed.jpg" id="4_closedfive"]
+
+[node name="ContainerWindow" type="Control"]
+custom_minimum_size = Vector2(625, 591)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 625.0
+offset_bottom = 591.0
+script = ExtResource("1_script")
+
+[node name="Frame" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Inner" type="Panel" parent="."]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 0
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 614.0
+offset_bottom = 521.0
+mouse_filter = 2
+
+[node name="Closed1" type="TextureRect" parent="Inner"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_closedone")
+expand_mode = 1
+
+[node name="Closed5" type="TextureRect" parent="Inner"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_closedthree")
+expand_mode = 1
+
+[node name="Closed15" type="TextureRect" parent="Inner"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_closedfive")
+expand_mode = 1
+
+[node name="Open1Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 110
+offset_top = 530
+offset_right = 240
+offset_bottom = 580
+focus_mode = 0
+mouse_default_cursor_shape = 2
+text = "CONTAINER_OPEN_FORMAT"
+
+[node name="Open5Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 245
+offset_top = 530
+offset_right = 375
+offset_bottom = 580
+focus_mode = 0
+mouse_default_cursor_shape = 2
+text = "CONTAINER_OPEN_FORMAT"
+
+[node name="Open15Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 380
+offset_top = 530
+offset_right = 510
+offset_bottom = 580
+focus_mode = 0
+mouse_default_cursor_shape = 2
+text = "CONTAINER_OPEN_FORMAT"
+
+[node name="CloseButton" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 518
+offset_top = 550
+offset_right = 614
+offset_bottom = 580
+focus_mode = 0
+mouse_default_cursor_shape = 2
+text = "CONTAINER_CLOSE"

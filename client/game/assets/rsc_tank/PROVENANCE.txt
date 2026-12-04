@@ -1,0 +1,7 @@
+RSC tank art, converted by tools/import_rsc_tank.gd
+
+fireball.png  <- static/original/450080/2/  image.tara sha256 6643b775cea8061240a736c2369f07567d25229a6ebf878a6c38eaa190faebab  1024x1024
+shock_wave.png  <- static/original/644720/1/  image.tara sha256 6a96f28b01bde73d1b866a8859fb8fa8049503969f7d9bfe2e3e77a59b88b98b  512x512
+smoke.png  <- static/original/839177/1/  image.tara sha256 9921df35a3e239faa3bcd8c8731b8f406d0670af972e42db8ab42f9bd8682d23  256x256
+dust.png  <- static/original/110001/2/  image.tara sha256 22c56d04ba1c515e1c05a6e6a3bf4cb20c63a7fa04d0fc1b47f47df34d8252d9  480x32
+dead.jpg  <- static/original/97860/1/  image.jpg sha256 cf4cdd1d514e32eb07246e362bcac6b63a57a3e8d51fc834e89b113c7e8f9bb6  512x512

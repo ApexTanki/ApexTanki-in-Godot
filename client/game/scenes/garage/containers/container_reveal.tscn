@@ -1,0 +1,234 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scenes/garage/containers/container_reveal.gd" id="1_script"]
+[ext_resource type="Script" path="res://scenes/garage/containers/container_dust.gd" id="2_dust"]
+[ext_resource type="Script" path="res://scenes/garage/containers/container_stars.gd" id="3_stars"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgOneClosed.jpg" id="4_closedone"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgThreeClosed.jpg" id="5_closedthree"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgFiveClosed.jpg" id="6_closedfive"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgOneOpen.jpg" id="7_openone"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgThreeOpen.jpg" id="8_openthree"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgFiveOpen.jpg" id="9_openfive"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgOneLight.jpg" id="10_lightone"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgThreeLight.jpg" id="11_lightthree"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/BgFiveLight.jpg" id="12_lightfive"]
+[ext_resource type="Texture2D" path="res://assets/rsc/lootbox/Shine.jpg" id="shine"]
+
+[node name="ContainerReveal" type="Control"]
+custom_minimum_size = Vector2(625, 591)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 625.0
+offset_bottom = 591.0
+script = ExtResource("1_script")
+
+[node name="Frame" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Inner" type="Panel" parent="."]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 0
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 614.0
+offset_bottom = 521.0
+mouse_filter = 2
+
+[node name="BgClosed" type="Control" parent="Inner"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="One" type="TextureRect" parent="Inner/BgClosed"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_closedone")
+expand_mode = 1
+
+[node name="Three" type="TextureRect" parent="Inner/BgClosed"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_closedthree")
+expand_mode = 1
+
+[node name="Five" type="TextureRect" parent="Inner/BgClosed"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_closedfive")
+expand_mode = 1
+
+[node name="BgOpen" type="Control" parent="Inner"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="One" type="TextureRect" parent="Inner/BgOpen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("7_openone")
+expand_mode = 1
+
+[node name="Three" type="TextureRect" parent="Inner/BgOpen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("8_openthree")
+expand_mode = 1
+
+[node name="Five" type="TextureRect" parent="Inner/BgOpen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_openfive")
+expand_mode = 1
+
+[node name="BgLight" type="Control" parent="Inner"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="One" type="TextureRect" parent="Inner/BgLight"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("10_lightone")
+expand_mode = 1
+
+[node name="Three" type="TextureRect" parent="Inner/BgLight"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("11_lightthree")
+expand_mode = 1
+
+[node name="Five" type="TextureRect" parent="Inner/BgLight"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("12_lightfive")
+expand_mode = 1
+
+[node name="Shine1" type="Node2D" parent="Inner"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(312.5, 295.5)
+
+[node name="Sprite" type="Sprite2D" parent="Inner/Shine1"]
+texture = ExtResource("shine")
+
+[node name="Shine2" type="Node2D" parent="Inner"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(312.5, 295.5)
+
+[node name="Sprite" type="Sprite2D" parent="Inner/Shine2"]
+texture = ExtResource("shine")
+
+[node name="Dust" type="Node2D" parent="Inner"]
+unique_name_in_owner = true
+position = Vector2(50, 20)
+script = ExtResource("2_dust")
+
+[node name="Stars" type="Node2D" parent="Inner"]
+unique_name_in_owner = true
+position = Vector2(312.5, 295.5)
+script = ExtResource("3_stars")
+
+[node name="Present" type="Node2D" parent="Inner"]
+unique_name_in_owner = true
+position = Vector2(312.5, 295.5)
+
+[node name="Preview" type="Sprite2D" parent="Inner/Present"]
+unique_name_in_owner = true
+visible = false
+
+[node name="ItemLabel" type="Label" parent="Inner/Present"]
+unique_name_in_owner = true
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+mouse_filter = 2
+horizontal_alignment = 1
+
+[node name="MultiplierLabel" type="Label" parent="Inner/Present"]
+unique_name_in_owner = true
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+mouse_filter = 2
+horizontal_alignment = 1
+
+[node name="CloseButton" type="Button" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 518.0
+offset_top = 550.0
+offset_right = 614.0
+offset_bottom = 580.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+text = "CONTAINER_CLOSE"

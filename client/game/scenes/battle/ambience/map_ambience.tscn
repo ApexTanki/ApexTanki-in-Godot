@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/ambience/map_ambience.gd" id="1_ambience"]
+
+[node name="MapAmbience" type="Node"]
+script = ExtResource("1_ambience")
+
+[node name="Bed" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+
+[node name="Layer" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true

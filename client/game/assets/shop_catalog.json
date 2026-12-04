@@ -1,0 +1,242 @@
+{
+  "categories": [
+    {
+      "id": "crystals",
+      "name": "Crystals",
+      "description": "Crystals serve as the in-game currency, enabling players to purchase and upgrade equipment, as well as buy various items in the garage."
+    },
+    {
+      "id": "stars",
+      "name": "Stars",
+      "description": "Stars help you progress in the challenges, giving you new rewards."
+    },
+    {
+      "id": "battlepass",
+      "name": "Battle Pass",
+      "description": "A Battle Pass is a special pass that grants access to premium rewards for each level of the Challenge. You can purchase a Battle Pass at any time while the Challenge is in progress."
+    },
+    {
+      "id": "containers",
+      "name": "Containers",
+      "description": "A container is a reward item with randomized contents. All earned or purchased containers can be found in the garage."
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "description": "A Premium account is a paid subscription that grants several bonuses and privileges to its owner. It is available for purchase at any rank, remains active for a specified number of days, and can be extended at any time."
+    }
+  ],
+  "offers": [
+    {
+      "id": "crystals1",
+      "category": "crystals",
+      "amount": 6000,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 1.99,
+      "currency": "USD"
+    },
+    {
+      "id": "crystals2",
+      "category": "crystals",
+      "amount": 15000,
+      "bonusCrystals": 4000,
+      "premiumDays": 0,
+      "price": 4.99,
+      "currency": "USD"
+    },
+    {
+      "id": "crystals3",
+      "category": "crystals",
+      "amount": 30000,
+      "bonusCrystals": 15000,
+      "premiumDays": 0,
+      "price": 9.99,
+      "currency": "USD"
+    },
+    {
+      "id": "claude",
+      "category": "crystals",
+      "name": "Claude",
+      "amount": 50000,
+      "bonusCrystals": 0,
+      "premiumDays": 30,
+      "containers": 25,
+      "paintId": "claude",
+      "shotEffectId": "shot_hammer_magma",
+      "price": 29.00,
+      "currency": "USD"
+    },
+    {
+      "id": "premium1",
+      "category": "premium",
+      "amount": 1,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 0.99,
+      "currency": "USD"
+    },
+    {
+      "id": "premium2",
+      "category": "premium",
+      "amount": 7,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 2.99,
+      "currency": "USD"
+    },
+    {
+      "id": "premium3",
+      "category": "premium",
+      "amount": 14,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 4.99,
+      "currency": "USD"
+    },
+    {
+      "id": "premium4",
+      "category": "premium",
+      "amount": 30,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 9.99,
+      "currency": "USD"
+    },
+    {
+      "id": "premium5",
+      "category": "premium",
+      "amount": 60,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 19.99,
+      "currency": "USD"
+    },
+    {
+      "id": "premium6",
+      "category": "premium",
+      "amount": 90,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 27.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container1",
+      "category": "containers",
+      "amount": 1,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 0.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container2",
+      "category": "containers",
+      "amount": 3,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 2.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container3",
+      "category": "containers",
+      "amount": 10,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 4.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container4",
+      "category": "containers",
+      "amount": 25,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 9.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container5",
+      "category": "containers",
+      "amount": 50,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 20.99,
+      "currency": "USD"
+    },
+    {
+      "id": "container6",
+      "category": "containers",
+      "amount": 100,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 40.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars1",
+      "category": "stars",
+      "amount": 10,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 0.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars2",
+      "category": "stars",
+      "amount": 50,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 3.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars3",
+      "category": "stars",
+      "amount": 100,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 7.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars4",
+      "category": "stars",
+      "amount": 250,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 15.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars5",
+      "category": "stars",
+      "amount": 500,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 30.99,
+      "currency": "USD"
+    },
+    {
+      "id": "stars6",
+      "category": "stars",
+      "amount": 1000,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 59.99,
+      "currency": "USD"
+    },
+    {
+      "id": "battlepass",
+      "category": "battlepass",
+      "amount": 1,
+      "bonusCrystals": 0,
+      "premiumDays": 0,
+      "price": 8.99,
+      "currency": "USD"
+    }
+  ]
+}

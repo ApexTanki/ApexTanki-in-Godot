@@ -1,0 +1,34 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/garage/containers/container_flow.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/garage/containers/container_window.tscn" id="2_window"]
+[ext_resource type="PackedScene" path="res://scenes/garage/containers/container_reveal.tscn" id="3_reveal"]
+
+[node name="ContainerFlow" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="SelectionWindow" parent="." instance=ExtResource("2_window")]
+unique_name_in_owner = true
+layout_mode = 0
+
+[node name="Reveal" parent="." instance=ExtResource("3_reveal")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0

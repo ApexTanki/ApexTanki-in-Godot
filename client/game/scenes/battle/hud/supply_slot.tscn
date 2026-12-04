@@ -1,0 +1,95 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/hud/supply_slot.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/legacy/alternativa.tanks.models.battlefield.inventory.hud.HudInventoryIcon_bgdClass.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/legacy/alternativa.tanks.models.battlefield.inventory.hud.HudInventoryIcon_borderClass.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/legacy/alternativa.tanks.models.battlefield.inventory.hud.HudInventoryIcon_lockClass.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/legacy/alternativa.tanks.models.battlefield.inventory.hud.HudInventoryIcon_darkClass.png" id="5"]
+
+[node name="SupplySlot" type="Control"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Composite" type="CanvasGroup" parent="."]
+unique_name_in_owner = true
+fit_margin = 0.0
+clear_margin = 0.0
+
+[node name="Background" type="TextureRect" parent="Composite"]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("2")
+
+[node name="Border" type="TextureRect" parent="Composite"]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("3")
+
+[node name="CooldownDisc" type="TextureProgressBar" parent="Composite"]
+unique_name_in_owner = true
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.0
+value = 1.0
+fill_mode = 4
+texture_progress = ExtResource("5")
+
+[node name="EffectDisc" type="TextureProgressBar" parent="Composite"]
+unique_name_in_owner = true
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.0
+value = 1.0
+fill_mode = 4
+
+[node name="Icon" type="TextureRect" parent="Composite"]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="KeyLabel" type="Label" parent="Composite"]
+unique_name_in_owner = true
+offset_left = 25.0
+offset_top = 26.0
+offset_right = 38.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 10
+horizontal_alignment = 2
+
+[node name="Lock" type="TextureRect" parent="Composite"]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("4")
+
+[node name="CountLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = -2.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1

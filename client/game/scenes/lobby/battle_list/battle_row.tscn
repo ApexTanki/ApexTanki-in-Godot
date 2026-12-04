@@ -1,0 +1,111 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/battle_list/battle_row.gd" id="1"]
+
+[node name="BattleRow" type="Button"]
+custom_minimum_size = Vector2(0,20)
+theme_type_variation = &"TileButton"
+toggle_mode = true
+clip_contents = true
+script = ExtResource("1")
+
+[node name="Art" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+
+[node name="Row" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ModeIcon" type="TextureRect" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 15.0
+offset_bottom = 16.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+offset_left = 16.0
+offset_top = 0.0
+anchor_right = 0.55
+offset_right = -22.0
+offset_bottom = 20.0
+text_overrun_behavior = 3
+theme_override_font_sizes/font_size = 12
+
+[node name="NightIcon" type="TextureRect" parent="Row"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+anchor_left = 0.55
+anchor_right = 0.55
+offset_left = -18.0
+offset_right = -4.0
+offset_top = 3.0
+offset_bottom = 17.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MapNameLabel" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+anchor_left = 0.7
+anchor_right = 1.0
+offset_right = -3.0
+offset_bottom = 20.0
+horizontal_alignment = 2
+text_overrun_behavior = 3
+
+[node name="PlayersLabel" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+visible = false
+
+[node name="RedCount" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+anchor_left = 0.55
+anchor_right = 0.55
+offset_top = 2.0
+offset_bottom = 16.0
+offset_right = 27.0
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 12
+
+[node name="BlueCount" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+anchor_left = 0.55
+anchor_right = 0.55
+offset_top = 2.0
+offset_bottom = 16.0
+offset_right = 27.0
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 12
+
+[node name="DmCount" type="Label" parent="Row"]
+unique_name_in_owner = true
+mouse_filter = 2
+anchor_left = 0.55
+anchor_right = 0.55
+offset_top = 2.0
+offset_bottom = 16.0
+offset_right = 27.0
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 12
+

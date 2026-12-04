@@ -1,0 +1,130 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/top_bar/top_bar.gd" id="1_topbar"]
+
+[node name="TopBar" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 60.0
+grow_horizontal = 2
+mouse_filter = 2
+script = ExtResource("1_topbar")
+
+[node name="Canvas" type="Control" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="RankIcon" type="TextureRect" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 1
+
+[node name="XpBar" type="ProgressBar" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 1
+show_percentage = false
+
+[node name="Identity" type="Control" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+clip_contents = true
+mouse_filter = 1
+
+[node name="LevelLabel" type="Label" parent="Canvas/Identity"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="RankLabel" type="Label" parent="Canvas/Identity"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="NameLabel" type="Label" parent="Canvas/Identity"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="CrystalsLabel" type="Label" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+horizontal_alignment = 2
+mouse_filter = 1
+
+[node name="CrystalIcon" type="TextureRect" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="StarsLabel" type="Label" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+horizontal_alignment = 2
+mouse_filter = 2
+
+[node name="StarIcon" type="TextureRect" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+mouse_filter = 2
+
+[node name="ShopButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+text = "TOP_SHOP"
+clip_text = true
+
+[node name="BattlesButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+text = "TOP_LOBBY"
+clip_text = true
+
+[node name="GarageButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+text = "TOP_GARAGE"
+clip_text = true
+
+[node name="ClanButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+text = "TOP_CLAN"
+clip_text = true
+
+[node name="MissionsButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_MISSIONS"
+
+[node name="FriendsButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_FRIENDS"
+
+[node name="SettingsButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_SETTINGS"
+
+[node name="SoundButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_SOUND"
+
+[node name="FullscreenButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_FULLSCREEN"
+
+[node name="HelpButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_HELP"
+
+[node name="QuitButton" type="Button" parent="Canvas"]
+unique_name_in_owner = true
+layout_mode = 0
+tooltip_text = "TOP_QUIT"

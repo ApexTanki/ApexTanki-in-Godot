@@ -1,0 +1,142 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/weather/autumn_leaves.gd" id="1_autumn"]
+[ext_resource type="Shader" path="res://assets/shaders/autumn_leaves.gdshader" id="2_leaf_shader"]
+[ext_resource type="Texture2D" path="res://assets/StylizedProjectiles/leaf_maple.png" id="3_maple"]
+[ext_resource type="Texture2D" path="res://assets/StylizedProjectiles/leaf_oak.png" id="4_oak"]
+[ext_resource type="Texture2D" path="res://assets/StylizedProjectiles/leaf_birch.png" id="5_birch"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_maple"]
+shader = ExtResource("2_leaf_shader")
+shader_parameter/color = Color(0.86, 0.34, 0.12, 1)
+shader_parameter/box_emit_size = Vector3(26, 2, 26)
+shader_parameter/initial_rotation_xz = 0.5
+shader_parameter/fade_from = 0.88
+shader_parameter/forward_speed_min = 0.25
+shader_parameter/forward_speed_max = 0.9
+shader_parameter/rot_speed_x = Vector2(0, 0.5)
+shader_parameter/rot_speed_y = Vector2(1, 2)
+shader_parameter/rot_speed_z = Vector2(1, 2)
+shader_parameter/vel_damping = 1.0
+shader_parameter/grav = Vector3(0, -1.1, 0)
+shader_parameter/wind_direction = Vector3(0.82, -0.12, -0.56)
+shader_parameter/wind_speed_min = 0.4
+shader_parameter/wind_speed_max = 2.6
+shader_parameter/wind_change = Vector2(0.123, 0.456)
+shader_parameter/vortex_force = Vector2(0.05, 0.35)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oak"]
+shader = ExtResource("2_leaf_shader")
+shader_parameter/color = Color(0.78, 0.55, 0.16, 1)
+shader_parameter/box_emit_size = Vector3(26, 2, 26)
+shader_parameter/initial_rotation_xz = 0.62
+shader_parameter/fade_from = 0.88
+shader_parameter/forward_speed_min = 0.2
+shader_parameter/forward_speed_max = 0.75
+shader_parameter/rot_speed_x = Vector2(0, 0.7)
+shader_parameter/rot_speed_y = Vector2(0.8, 1.7)
+shader_parameter/rot_speed_z = Vector2(1.2, 2.4)
+shader_parameter/vel_damping = 1.0
+shader_parameter/grav = Vector3(0, -0.95, 0)
+shader_parameter/wind_direction = Vector3(0.82, -0.12, -0.56)
+shader_parameter/wind_speed_min = 0.4
+shader_parameter/wind_speed_max = 2.6
+shader_parameter/wind_change = Vector2(0.123, 0.456)
+shader_parameter/vortex_force = Vector2(0.05, 0.35)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_birch"]
+shader = ExtResource("2_leaf_shader")
+shader_parameter/color = Color(0.88, 0.75, 0.3, 1)
+shader_parameter/box_emit_size = Vector3(26, 2, 26)
+shader_parameter/initial_rotation_xz = 0.74
+shader_parameter/fade_from = 0.88
+shader_parameter/forward_speed_min = 0.3
+shader_parameter/forward_speed_max = 1.05
+shader_parameter/rot_speed_x = Vector2(0, 0.9)
+shader_parameter/rot_speed_y = Vector2(1.2, 2.6)
+shader_parameter/rot_speed_z = Vector2(1.4, 3.0)
+shader_parameter/vel_damping = 1.0
+shader_parameter/grav = Vector3(0, -0.8, 0)
+shader_parameter/wind_direction = Vector3(0.82, -0.12, -0.56)
+shader_parameter/wind_speed_min = 0.4
+shader_parameter/wind_speed_max = 2.6
+shader_parameter/wind_change = Vector2(0.123, 0.456)
+shader_parameter/vortex_force = Vector2(0.05, 0.35)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_maple"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.42, 0.28, 1)
+albedo_texture = ExtResource("3_maple")
+texture_filter = 3
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oak"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.42, 0.28, 1)
+albedo_texture = ExtResource("4_oak")
+texture_filter = 3
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_birch"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.42, 0.28, 1)
+albedo_texture = ExtResource("5_birch")
+texture_filter = 3
+
+[sub_resource type="QuadMesh" id="QuadMesh_maple"]
+material = SubResource("StandardMaterial3D_maple")
+size = Vector2(0.18, 0.18)
+
+[sub_resource type="QuadMesh" id="QuadMesh_oak"]
+material = SubResource("StandardMaterial3D_oak")
+size = Vector2(0.14, 0.16)
+
+[sub_resource type="QuadMesh" id="QuadMesh_birch"]
+material = SubResource("StandardMaterial3D_birch")
+size = Vector2(0.12, 0.15)
+
+[node name="AutumnLeaves" type="Node3D"]
+script = ExtResource("1_autumn")
+
+[node name="Maple" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+gi_mode = 0
+emitting = false
+amount = 170
+lifetime = 12.0
+local_coords = false
+visibility_aabb = AABB(-46, -34, -46, 92, 48, 92)
+process_material = SubResource("ShaderMaterial_maple")
+draw_pass_1 = SubResource("QuadMesh_maple")
+
+[node name="Oak" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+gi_mode = 0
+emitting = false
+amount = 150
+lifetime = 12.0
+local_coords = false
+visibility_aabb = AABB(-46, -34, -46, 92, 48, 92)
+process_material = SubResource("ShaderMaterial_oak")
+draw_pass_1 = SubResource("QuadMesh_oak")
+
+[node name="Birch" type="GPUParticles3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
+gi_mode = 0
+emitting = false
+amount = 130
+lifetime = 12.0
+local_coords = false
+visibility_aabb = AABB(-46, -34, -46, 92, 48, 92)
+process_material = SubResource("ShaderMaterial_birch")
+draw_pass_1 = SubResource("QuadMesh_birch")

@@ -1,0 +1,35 @@
+# Hidden files and folders: Godot's import cache (.godot/), editor and local tool state, .env files
+.*
+!.gitignore
+!.gitattributes
+
+# AI assistant notes
+CLAUDE.md
+AGENTS.md
+docs/superpowers/
+
+# Secrets and keys
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+
+# Local databases, logs, temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+
+# Build output and export settings (they hold local paths)
+build/
+export_presets.cfg
+export_credentials.cfg
+*.pck
+*.exe
+
+# Local developer output
+/client/game/artifacts/

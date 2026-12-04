@@ -1,0 +1,1800 @@
+{
+  "sourceRoot": "<local>/tlvk-reload-resources-main",
+  "license": "LICENCE.md",
+  "files": [
+    {
+      "source": "images/shot_skin_standard_icon/image.png",
+      "path": "logos/standard.png",
+      "bytes": 2031,
+      "sha256": "74b6ef93a982209a0aca16048eda22b559a53c29455a0fec944f12299f9396a7"
+    },
+    {
+      "source": "textures/shot_skin_smoky_standard_flame/image.png",
+      "path": "shot_skin_smoky_standard_flame/image.png",
+      "bytes": 62033,
+      "sha256": "2bfd494106f3fb65b444c1770ecb4d6e29b5a34ccee88daecc575f2534a61e59"
+    },
+    {
+      "source": "textures/shot_skin_smoky_standard_fire/image.png",
+      "path": "shot_skin_smoky_standard_fire/image.png",
+      "bytes": 10501,
+      "sha256": "e529ba890299ce18fbfaf3d9844c3b2ce9634b41e9bd8f83fe2a37873a9fb29b"
+    },
+    {
+      "source": "textures/shot_skin_smoky_standard_soot/image.png",
+      "path": "shot_skin_smoky_standard_soot/image.png",
+      "bytes": 10347,
+      "sha256": "413fc44269ced89fff262505029610e045ab76dcafc7ac73efdbb89e991ae7ca"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_smoke/frame.json",
+      "path": "shot_skin_smoky_standard_smoke/frame.json",
+      "bytes": 62,
+      "sha256": "92e71818b039a329dac5ef97ffc652f8474de64ef375542480e088e61bdae0f9"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_smoke/image.png",
+      "path": "shot_skin_smoky_standard_smoke/image.png",
+      "bytes": 234511,
+      "sha256": "c4e80a7d8bbd2cf1776c07276ec6ac6223b738a8a745434137d8859a24ac574c"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_explosion/frame.json",
+      "path": "shot_skin_smoky_standard_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "428efb9db6d16b4b358f9a46ed3023eef891381080ddcd1c686635f01601e173"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_explosion/image.png",
+      "path": "shot_skin_smoky_standard_explosion/image.png",
+      "bytes": 309420,
+      "sha256": "2024c57c8822709c4ef41368066c34d904c1940cb85b0b0d0732e116e29b899d"
+    },
+    {
+      "source": "textures/shot_skin_thunder_standard_tracer/image.png",
+      "path": "shot_skin_thunder_standard_tracer/image.png",
+      "bytes": 24119,
+      "sha256": "0c43b95e83887f652611d6067c8f357758f66531d1aa7ed10ce87647b8257c15"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_standard_muzzle/frame.json",
+      "path": "shot_skin_flamethrower_standard_muzzle/frame.json",
+      "bytes": 95,
+      "sha256": "c96ea363ef4994c922ba400ac8992528992a9e4502a5cf4051c11f69956c2c01"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_standard_muzzle/image.png",
+      "path": "shot_skin_flamethrower_standard_muzzle/image.png",
+      "bytes": 96553,
+      "sha256": "0f15fe0895e2a6e76deeb92369f0e3708b4dc800b2737d0a23afa7d198ec1858"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_standard_particle/frame.json",
+      "path": "shot_skin_flamethrower_standard_particle/frame.json",
+      "bytes": 99,
+      "sha256": "ea31b1e4157fbc63e65deaa87d540173e2434a232d396cad675d1b3cee54ae75"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_standard_particle/image.png",
+      "path": "shot_skin_flamethrower_standard_particle/image.png",
+      "bytes": 1599840,
+      "sha256": "4fc89579e0195c8050c2da98942fe101f71550fbfc5a202bde7bbe8a0a75c46a"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_crimson_muzzle/frame.json",
+      "path": "shot_skin_flamethrower_crimson_muzzle/frame.json",
+      "bytes": 95,
+      "sha256": "c96ea363ef4994c922ba400ac8992528992a9e4502a5cf4051c11f69956c2c01"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_crimson_muzzle/image.png",
+      "path": "shot_skin_flamethrower_crimson_muzzle/image.png",
+      "bytes": 100817,
+      "sha256": "cddf31d99a3841792314470c9ac336b13c0d41bdf56b05e33542122874a38bbf"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_crimson_particle/frame.json",
+      "path": "shot_skin_flamethrower_crimson_particle/frame.json",
+      "bytes": 99,
+      "sha256": "ea31b1e4157fbc63e65deaa87d540173e2434a232d396cad675d1b3cee54ae75"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_crimson_particle/image.png",
+      "path": "shot_skin_flamethrower_crimson_particle/image.png",
+      "bytes": 1393446,
+      "sha256": "e5a56830f8014c3a8a04f9272f4da043350c16d7b7da477d5ad8413cc79ae1bc"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_magma_muzzle/frame.json",
+      "path": "shot_skin_flamethrower_magma_muzzle/frame.json",
+      "bytes": 95,
+      "sha256": "c96ea363ef4994c922ba400ac8992528992a9e4502a5cf4051c11f69956c2c01"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_magma_muzzle/image.png",
+      "path": "shot_skin_flamethrower_magma_muzzle/image.png",
+      "bytes": 108861,
+      "sha256": "858b3f390602c1eada5d44d82d747421c4783838a12dd5c365bb30dae69f3a28"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_magma_particle/frame.json",
+      "path": "shot_skin_flamethrower_magma_particle/frame.json",
+      "bytes": 99,
+      "sha256": "ea31b1e4157fbc63e65deaa87d540173e2434a232d396cad675d1b3cee54ae75"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_magma_particle/image.png",
+      "path": "shot_skin_flamethrower_magma_particle/image.png",
+      "bytes": 1456927,
+      "sha256": "e0fe3da9804086c6649416133979e862e6dadece37179bead447bfbf95229bd2"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_black_muzzle/frame.json",
+      "path": "shot_skin_flamethrower_black_muzzle/frame.json",
+      "bytes": 95,
+      "sha256": "c96ea363ef4994c922ba400ac8992528992a9e4502a5cf4051c11f69956c2c01"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_black_muzzle/image.png",
+      "path": "shot_skin_flamethrower_black_muzzle/image.png",
+      "bytes": 41622,
+      "sha256": "e227ab254573b63c262f1b8029aac22b1937d7e4dc6ca65d99b0d684258a6786"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_black_particle/frame.json",
+      "path": "shot_skin_flamethrower_black_particle/frame.json",
+      "bytes": 99,
+      "sha256": "ea31b1e4157fbc63e65deaa87d540173e2434a232d396cad675d1b3cee54ae75"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_black_particle/image.png",
+      "path": "shot_skin_flamethrower_black_particle/image.png",
+      "bytes": 677215,
+      "sha256": "4bea415f0b97f1322deb60c189d59c51ffaa775b29282e8db1a1c02f269760b4"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_pink_muzzle/frame.json",
+      "path": "shot_skin_flamethrower_pink_muzzle/frame.json",
+      "bytes": 95,
+      "sha256": "c96ea363ef4994c922ba400ac8992528992a9e4502a5cf4051c11f69956c2c01"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_pink_muzzle/image.png",
+      "path": "shot_skin_flamethrower_pink_muzzle/image.png",
+      "bytes": 109108,
+      "sha256": "7e5a0bc5abbab573836983c80021f8aac60931e547737b46c222773b6792ec3d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_pink_particle/frame.json",
+      "path": "shot_skin_flamethrower_pink_particle/frame.json",
+      "bytes": 99,
+      "sha256": "ea31b1e4157fbc63e65deaa87d540173e2434a232d396cad675d1b3cee54ae75"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_flamethrower_pink_particle/image.png",
+      "path": "shot_skin_flamethrower_pink_particle/image.png",
+      "bytes": 1768318,
+      "sha256": "9503386ba6d87585425d7e890408bbc835a4054410202cd1314342b7788b2993"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_standard_explosion/frame.json",
+      "path": "shot_skin_twins_standard_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_standard_explosion/image.png",
+      "path": "shot_skin_twins_standard_explosion/image.png",
+      "bytes": 365905,
+      "sha256": "30a83248047c2036391c96273c2a6298a400ed6d40b6fb207a221a3f720fcc74"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_standard_shot/frame.json",
+      "path": "shot_skin_twins_standard_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_standard_shot/image.png",
+      "path": "shot_skin_twins_standard_shot/image.png",
+      "bytes": 235832,
+      "sha256": "281deddcbcb7bb9b5ccbafacde1c3d9ffacfe5b70cab2d11d297241de6682e93"
+    },
+    {
+      "source": "textures/shot_skin_twins_standard_muzzle/image.png",
+      "path": "shot_skin_twins_standard_muzzle/image.png",
+      "bytes": 27758,
+      "sha256": "f32f9c1242c98e42d50a3021aec5e667ec71ee9a084c60f665dda98cf0067d08"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_sky_explosion/frame.json",
+      "path": "shot_skin_twins_sky_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_sky_explosion/image.png",
+      "path": "shot_skin_twins_sky_explosion/image.png",
+      "bytes": 360538,
+      "sha256": "eb5532ec92de5d1cef5ebe8da429c3d5534f8d007bf228c44787735bae459f04"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_sky_shot/frame.json",
+      "path": "shot_skin_twins_sky_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_sky_shot/image.png",
+      "path": "shot_skin_twins_sky_shot/image.png",
+      "bytes": 193718,
+      "sha256": "2b4fd95072e3e350a5f36f81852d2719ae3cb910d82a2f11aa7dfc3a267ffc76"
+    },
+    {
+      "source": "textures/shot_skin_twins_sky_muzzle/image.png",
+      "path": "shot_skin_twins_sky_muzzle/image.png",
+      "bytes": 24006,
+      "sha256": "5e65c8e6f5afc2a34e7f1412bf40639b561408e84ee2615766478a0e7d38004d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_gold_explosion/frame.json",
+      "path": "shot_skin_twins_gold_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_gold_explosion/image.png",
+      "path": "shot_skin_twins_gold_explosion/image.png",
+      "bytes": 355319,
+      "sha256": "cfaf9cb9c923e4ed58fb132ee26784353fd570d7e2c148a26d16b0a4a80451ec"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_gold_shot/frame.json",
+      "path": "shot_skin_twins_gold_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_gold_shot/image.png",
+      "path": "shot_skin_twins_gold_shot/image.png",
+      "bytes": 235451,
+      "sha256": "f2a108b29bbec20307cfd7918a84157af0c2a221d1c26c485296ca824d40ab85"
+    },
+    {
+      "source": "textures/shot_skin_twins_gold_muzzle/image.png",
+      "path": "shot_skin_twins_gold_muzzle/image.png",
+      "bytes": 25924,
+      "sha256": "c83decfd8c58e5672706ca3c20c8c7b2c16d88db001be49bad560ba9fc1303e8"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_darkmoon_explosion/frame.json",
+      "path": "shot_skin_twins_darkmoon_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_darkmoon_explosion/image.png",
+      "path": "shot_skin_twins_darkmoon_explosion/image.png",
+      "bytes": 407925,
+      "sha256": "bb9c1c9b3484607ce428bae51d33c8039f3634562e0d3681566890e2184cc6e6"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_darkmoon_shot/frame.json",
+      "path": "shot_skin_twins_darkmoon_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_darkmoon_shot/image.png",
+      "path": "shot_skin_twins_darkmoon_shot/image.png",
+      "bytes": 254505,
+      "sha256": "20123fc1cfaa41a3b563b67b4bfe086b3fc0760765145cb82df7c066876d548f"
+    },
+    {
+      "source": "textures/shot_skin_twins_darkmoon_muzzle/image.png",
+      "path": "shot_skin_twins_darkmoon_muzzle/image.png",
+      "bytes": 28569,
+      "sha256": "748fe4d27d0cea89a105f08c12f74991fcb4f8ce2e087d42de610c99eca7a274"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_violet_explosion/frame.json",
+      "path": "shot_skin_twins_violet_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_violet_explosion/image.png",
+      "path": "shot_skin_twins_violet_explosion/image.png",
+      "bytes": 360263,
+      "sha256": "3aa01e6d84114cfec1c9be403cf7e7e5fdb513fa42bba46508f5b194f10ba234"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_violet_shot/frame.json",
+      "path": "shot_skin_twins_violet_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_violet_shot/image.png",
+      "path": "shot_skin_twins_violet_shot/image.png",
+      "bytes": 236320,
+      "sha256": "41811b04255da3626e49ed1d7e471e067cf6d76e91c3aed6522d2d855186a1af"
+    },
+    {
+      "source": "textures/shot_skin_twins_violet_muzzle/image.png",
+      "path": "shot_skin_twins_violet_muzzle/image.png",
+      "bytes": 27382,
+      "sha256": "4265d6a12c49f763068c11a7a028f1679b870d76cc2d75563fdbb4f29f29339a"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_coral_explosion/frame.json",
+      "path": "shot_skin_twins_coral_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "4c510de89bc3394c97ee0b4679e5bde266faf70e225f14ce45a4457a53736854"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_coral_explosion/image.png",
+      "path": "shot_skin_twins_coral_explosion/image.png",
+      "bytes": 340903,
+      "sha256": "af6e011219be8f87cfc2692a6362ddbe13b5c96e0811792ec1ecc6e47f258d42"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_coral_shot/frame.json",
+      "path": "shot_skin_twins_coral_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_twins_coral_shot/image.png",
+      "path": "shot_skin_twins_coral_shot/image.png",
+      "bytes": 239043,
+      "sha256": "b807fea7b315d1aa2c5abb02c09ffd511a2bdcf01cbd8f606d8d14e63aead990"
+    },
+    {
+      "source": "textures/shot_skin_twins_coral_muzzle/image.png",
+      "path": "shot_skin_twins_coral_muzzle/image.png",
+      "bytes": 26485,
+      "sha256": "4c421482579ff02673a5c685da692c2a64c6c42b3cc234fcac5eff76cbb80ff4"
+    },
+    {
+      "source": "textures/shot_skin_railgun_standard_part_1/image.png",
+      "path": "shot_skin_railgun_standard_part_1/image.png",
+      "bytes": 43936,
+      "sha256": "0231e86afd8dadb0ff2ef0ee9332725a70395cba755397cba9ad77bb6ec18746"
+    },
+    {
+      "source": "textures/shot_skin_railgun_standard_part_2/image.png",
+      "path": "shot_skin_railgun_standard_part_2/image.png",
+      "bytes": 44151,
+      "sha256": "9ad5e5e5b3c99b5fecf0fbbf9a53513a8a780ea275bdb0f7d4ec330c0aca924a"
+    },
+    {
+      "source": "textures/shot_skin_railgun_standard_part_3/image.png",
+      "path": "shot_skin_railgun_standard_part_3/image.png",
+      "bytes": 37924,
+      "sha256": "dba453e2b555c9e504a9a49b8cc1ebd79017fa29b854a3035cd5d3afa44c64a2"
+    },
+    {
+      "source": "textures/shot_skin_railgun_standard_trail/image.png",
+      "path": "shot_skin_railgun_standard_trail/image.png",
+      "bytes": 31924,
+      "sha256": "6890e536f63c8d5c829de1fbb958a4fedc75e8166737e269f81c53178b3ddb7f"
+    },
+    {
+      "source": "textures/shot_skin_railgun_standard_smoke/image.png",
+      "path": "shot_skin_railgun_standard_smoke/image.png",
+      "bytes": 80759,
+      "sha256": "9e660972bae44211e37902ad5ee1a966f08ef423fd4c07901682ae05e2a9f509"
+    },
+    {
+      "source": "textures/shot_skin_railgun_gold_part_1/image.png",
+      "path": "shot_skin_railgun_gold_part_1/image.png",
+      "bytes": 52449,
+      "sha256": "93c937bd80e2b05016670da99ca96bfccc9a88b1d17a0f8f3e483611b2b02375"
+    },
+    {
+      "source": "textures/shot_skin_railgun_gold_trail/image.png",
+      "path": "shot_skin_railgun_gold_trail/image.png",
+      "bytes": 37830,
+      "sha256": "35b07cd55708deb5e02f09c93554116622fd61b1c31654b35b68c81e8a9dcf32"
+    },
+    {
+      "source": "textures/shot_skin_railgun_gold_smoke/image.png",
+      "path": "shot_skin_railgun_gold_smoke/image.png",
+      "bytes": 88375,
+      "sha256": "75f688eac3620f51711cf63596722430b454ebab13017c1c5e86d3ff70395d10"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blue_part_1/image.png",
+      "path": "shot_skin_railgun_blue_part_1/image.png",
+      "bytes": 51717,
+      "sha256": "bec268237a265118c809a6f52090416e3c1d5c90c51aa9136234ad29000c497a"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blue_trail/image.png",
+      "path": "shot_skin_railgun_blue_trail/image.png",
+      "bytes": 37180,
+      "sha256": "56bd03bb17506cd63a8f8cc758f06cea81ef4bbb0bea7ea4e4436102e903be35"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blue_smoke/image.png",
+      "path": "shot_skin_railgun_blue_smoke/image.png",
+      "bytes": 91943,
+      "sha256": "1e04c7a871ac102328b99ca8f59c944d0e2d4e351230b80e4d288c3f6a4889d9"
+    },
+    {
+      "source": "textures/shot_skin_railgun_green_part_1/image.png",
+      "path": "shot_skin_railgun_green_part_1/image.png",
+      "bytes": 50689,
+      "sha256": "f40b1f950cf33a32f1b2f91ddcc29de56c5ba6ad007abbab8687350b9e301dc3"
+    },
+    {
+      "source": "textures/shot_skin_railgun_green_trail/image.png",
+      "path": "shot_skin_railgun_green_trail/image.png",
+      "bytes": 35978,
+      "sha256": "a08ec33ec687453b3dc1336ccf6b9bd24b1b09e25d12b41f6594de61d709614d"
+    },
+    {
+      "source": "textures/shot_skin_railgun_green_smoke/image.png",
+      "path": "shot_skin_railgun_green_smoke/image.png",
+      "bytes": 94397,
+      "sha256": "98e7fc4bcae24a213bcf3181a8e7d5afb54e55275104883182498204aac49cd3"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blood_part_1/image.png",
+      "path": "shot_skin_railgun_blood_part_1/image.png",
+      "bytes": 42182,
+      "sha256": "83cc251d5b755493b8649820dfaf70e7d798c49cab3f0d7190baea139415a8fe"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blood_trail/image.png",
+      "path": "shot_skin_railgun_blood_trail/image.png",
+      "bytes": 29142,
+      "sha256": "5361ff85e9f173ac0e3a5c41ceccd0b4b246dfc5acf726879b22324a5e898457"
+    },
+    {
+      "source": "textures/shot_skin_railgun_blood_smoke/image.png",
+      "path": "shot_skin_railgun_blood_smoke/image.png",
+      "bytes": 93740,
+      "sha256": "d3179c80fcad00ac8580d56846a2e5301dfb7a92c984874de2b1c915b58e1bbc"
+    },
+    {
+      "source": "textures/shot_skin_railgun_snow_part_1/image.png",
+      "path": "shot_skin_railgun_snow_part_1/image.png",
+      "bytes": 36943,
+      "sha256": "298d5111907bb23288b77459a94e72aa2420a79e79f00e50a73ff33067dc5532"
+    },
+    {
+      "source": "textures/shot_skin_railgun_snow_trail/image.png",
+      "path": "shot_skin_railgun_snow_trail/image.png",
+      "bytes": 25688,
+      "sha256": "5792d3fc8d8ac260e6d86e79a46fd0ef32ea425126e816d6df6de45d30457bfd"
+    },
+    {
+      "source": "textures/shot_skin_railgun_snow_smoke/image.png",
+      "path": "shot_skin_railgun_snow_smoke/image.png",
+      "bytes": 53540,
+      "sha256": "07a59172264988f2f004a875ec1b54ba43908d9afcab1b627aafe93038b2b0b2"
+    },
+    {
+      "source": "textures/shot_skin_railgun_violet_part_1/image.png",
+      "path": "shot_skin_railgun_violet_part_1/image.png",
+      "bytes": 46444,
+      "sha256": "8c395e022d8eeb2d87454333e08dd1085143f3a30da80fa568ca6f3cf88f1d1a"
+    },
+    {
+      "source": "textures/shot_skin_railgun_violet_trail/image.png",
+      "path": "shot_skin_railgun_violet_trail/image.png",
+      "bytes": 32375,
+      "sha256": "18aae7c3759d0a338da403d34e6ee0cca1736de746d25ab2296c18bb36c1858f"
+    },
+    {
+      "source": "textures/shot_skin_railgun_violet_smoke/image.png",
+      "path": "shot_skin_railgun_violet_smoke/image.png",
+      "bytes": 78298,
+      "sha256": "b0dee9415b8391740edffd4f713bee83ef361c1f2a0ec4dbe023ff48b2723267"
+    },
+    {
+      "source": "textures/shot_skin_railgun_darkness_part_1/image.png",
+      "path": "shot_skin_railgun_darkness_part_1/image.png",
+      "bytes": 12711,
+      "sha256": "de8070bc48ce2245cc10e28293108a6e8fbb7a799fd90cad3929dba276e3e64a"
+    },
+    {
+      "source": "textures/shot_skin_railgun_darkness_trail/image.png",
+      "path": "shot_skin_railgun_darkness_trail/image.png",
+      "bytes": 8907,
+      "sha256": "ec11b478758e99fb4b6e17a696845ea910c6cbc20d11015b7a508a08a6d5415d"
+    },
+    {
+      "source": "textures/shot_skin_railgun_darkness_smoke/image.png",
+      "path": "shot_skin_railgun_darkness_smoke/image.png",
+      "bytes": 25744,
+      "sha256": "fcd8704272b1f5c39c5eff9e7c69d39fb47743d0c4cb7a38a1a06c137dc79c5e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_heal_ball/frame.json",
+      "path": "shot_skin_isida_heal_ball/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_heal_ball/image.png",
+      "path": "shot_skin_isida_heal_ball/image.png",
+      "bytes": 660983,
+      "sha256": "21ee9d40681e3cb11bbe821e0e04f6d6e262f027587751eae06107571d5d4501"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_standard_ball/frame.json",
+      "path": "shot_skin_isida_standard_ball/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_standard_ball/image.png",
+      "path": "shot_skin_isida_standard_ball/image.png",
+      "bytes": 596253,
+      "sha256": "f1d55bb4bf85c8b63e3b53963eb78f3216b0d0c251a36e9a783a19f9e929ee6f"
+    },
+    {
+      "source": "textures/shot_skin_isida_standard_ray/image.png",
+      "path": "shot_skin_isida_standard_ray/image.png",
+      "bytes": 56736,
+      "sha256": "2a5cb90b1e61534755ff0d6423bb2d8ae59f9235d522ef6e647e2dd3786ed8d2"
+    },
+    {
+      "source": "textures/shot_skin_isida_heal_ray/image.png",
+      "path": "shot_skin_isida_heal_ray/image.png",
+      "bytes": 59157,
+      "sha256": "342d9d9ab29e3fe7a30c386ddf476a1a06ae7e0017e3e17a2b378193065353ea"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_sun_ball/frame.json",
+      "path": "shot_skin_isida_sun_ball/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_sun_ball/image.png",
+      "path": "shot_skin_isida_sun_ball/image.png",
+      "bytes": 596393,
+      "sha256": "c3e3b5ce284ece3e5924e6bd0b43a1880598fd0094b86cf232c8daca2a8bf006"
+    },
+    {
+      "source": "textures/shot_skin_isida_sun_ray/image.png",
+      "path": "shot_skin_isida_sun_ray/image.png",
+      "bytes": 59928,
+      "sha256": "88e3aeec49a62f4faa49933dbe53aa57e2b182201676098bff4f4f6bee7edc6b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_fire_ball/frame.json",
+      "path": "shot_skin_isida_fire_ball/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_isida_fire_ball/image.png",
+      "path": "shot_skin_isida_fire_ball/image.png",
+      "bytes": 572420,
+      "sha256": "760a543c63001a887ba48990beca896ba43574939193e80c0b266b3653e5f8c8"
+    },
+    {
+      "source": "textures/shot_skin_isida_fire_ray/image.png",
+      "path": "shot_skin_isida_fire_ray/image.png",
+      "bytes": 63902,
+      "sha256": "1aca526d182803f00edbdfb05bc41f2a2ec6bad80c3b87bb2133edb5cea8bfbd"
+    },
+    {
+      "source": "textures/shot_skin_thunder_standard_flame/image.png",
+      "path": "shot_skin_thunder_standard_flame/image.png",
+      "bytes": 4730,
+      "sha256": "8d7478df2c471b28ee82ee7707441e7789af27f8c53f5f21c25c6f07afa90830"
+    },
+    {
+      "source": "textures/shot_skin_thunder_standard_fire/image.png",
+      "path": "shot_skin_thunder_standard_fire/image.png",
+      "bytes": 21878,
+      "sha256": "4d2979e8dc8f94f3d50a8dd7e5992de0ab7cbbca7b11365dc91ff9d8f9cb9e87"
+    },
+    {
+      "source": "textures/shot_skin_thunder_standard_smoke/image.png",
+      "path": "shot_skin_thunder_standard_smoke/image.png",
+      "bytes": 13931,
+      "sha256": "0ebc69b88b55d732f37b57df5433e02aafac4eec16f02ce8bacc7d017a036842"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_thunder_standard_explosion/frame.json",
+      "path": "shot_skin_thunder_standard_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "5c4f0c35e7c2350b853590853e3e229d975fb82b2fd20ca8afd8c0f584bedc86"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_thunder_standard_explosion/image.png",
+      "path": "shot_skin_thunder_standard_explosion/image.png",
+      "bytes": 692387,
+      "sha256": "778a7a715ad0e5f9500d89bbd6272c1de832e3ea6e6011abf53c04f0df35dd58"
+    },
+    {
+      "source": "textures/shot_skin_hammer_standard_pellet_trail/image.png",
+      "path": "shot_skin_hammer_standard_pellet_trail/image.png",
+      "bytes": 7321,
+      "sha256": "6fc8f93b20509bc9ef9ffd0f1b2dfc8124e46628f6480b39ca3c63fe38f4e0eb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_standard_shot_across/frame.json",
+      "path": "shot_skin_hammer_standard_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_standard_shot_across/image.png",
+      "path": "shot_skin_hammer_standard_shot_across/image.png",
+      "bytes": 104855,
+      "sha256": "f9e49ffa8cef13b4caf71baaf85b46698770b1c7c4a3e53401783fb0d47fe742"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_standard_shot_along/frame.json",
+      "path": "shot_skin_hammer_standard_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_standard_shot_along/image.png",
+      "path": "shot_skin_hammer_standard_shot_along/image.png",
+      "bytes": 114238,
+      "sha256": "59003d918a3bc54d135a6377aff4ce054ef54886a0c87e342cb6c62b9da10550"
+    },
+    {
+      "source": "textures/shot_skin_hammer_standard_sparkle/image.png",
+      "path": "shot_skin_hammer_standard_sparkle/image.png",
+      "bytes": 1629,
+      "sha256": "2fc61396ef4235655861497b57e84daabfd34862bb7ce4b879ef97139b5a5725"
+    },
+    {
+      "source": "textures/shot_skin_hammer_aqua_pellet_trail/image.png",
+      "path": "shot_skin_hammer_aqua_pellet_trail/image.png",
+      "bytes": 5251,
+      "sha256": "9e763a4e48f4b35263049f0e7496c0ab98d4755a9f9d76443ee704fd1986acbd"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_aqua_shot_across/frame.json",
+      "path": "shot_skin_hammer_aqua_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_aqua_shot_across/image.png",
+      "path": "shot_skin_hammer_aqua_shot_across/image.png",
+      "bytes": 106925,
+      "sha256": "75f6616006477a7ace3e199b8e5b24163d8f59355e198887a697488e2a4288ba"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_aqua_shot_along/frame.json",
+      "path": "shot_skin_hammer_aqua_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_aqua_shot_along/image.png",
+      "path": "shot_skin_hammer_aqua_shot_along/image.png",
+      "bytes": 116675,
+      "sha256": "a0b62906c17ed44ccf984d64d09d4307c2442509830c1d293ef6e59973ffe42d"
+    },
+    {
+      "source": "textures/shot_skin_hammer_aqua_sparkle/image.png",
+      "path": "shot_skin_hammer_aqua_sparkle/image.png",
+      "bytes": 1644,
+      "sha256": "196ca17929364f07756d9f43918e7d00d08375e466474ad0e998746f54434e0a"
+    },
+    {
+      "source": "textures/shot_skin_hammer_magma_pellet_trail/image.png",
+      "path": "shot_skin_hammer_magma_pellet_trail/image.png",
+      "bytes": 5724,
+      "sha256": "829f48cc3cd419e42205790313d8fee3f3a8f2ba19deb6bdcfebad88f945965c"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_magma_shot_across/frame.json",
+      "path": "shot_skin_hammer_magma_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_magma_shot_across/image.png",
+      "path": "shot_skin_hammer_magma_shot_across/image.png",
+      "bytes": 77811,
+      "sha256": "f02bd4ccd9a70b7c924261c08162d11ab722ba8c8ad06e8f8e4d549435506eda"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_magma_shot_along/frame.json",
+      "path": "shot_skin_hammer_magma_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_magma_shot_along/image.png",
+      "path": "shot_skin_hammer_magma_shot_along/image.png",
+      "bytes": 87172,
+      "sha256": "720d19e6c2ae97ef5fb4207f1a82febe5498fb0eddecf8738c04cd8f08539458"
+    },
+    {
+      "source": "textures/shot_skin_hammer_magma_sparkle/image.png",
+      "path": "shot_skin_hammer_magma_sparkle/image.png",
+      "bytes": 1945,
+      "sha256": "b9312082f701c1b67583c67c8977f455d02cac3f1216a0c178f645cd4459ec83"
+    },
+    {
+      "source": "textures/shot_skin_hammer_void_pellet_trail/image.png",
+      "path": "shot_skin_hammer_void_pellet_trail/image.png",
+      "bytes": 7264,
+      "sha256": "334fc42dc476ba822d8b1d5a1c1b97cef03b15f7f80748a951040eaaab882f56"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_void_shot_across/frame.json",
+      "path": "shot_skin_hammer_void_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_void_shot_across/image.png",
+      "path": "shot_skin_hammer_void_shot_across/image.png",
+      "bytes": 92838,
+      "sha256": "8d5878f05aec34a5752cf4a7468fab115460ef00e9f5a1689505f4b579eadf6d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_void_shot_along/frame.json",
+      "path": "shot_skin_hammer_void_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_void_shot_along/image.png",
+      "path": "shot_skin_hammer_void_shot_along/image.png",
+      "bytes": 101884,
+      "sha256": "b0e36145f08d88f6fd2618b3c5c8491fced3d612faf2f11dae4d87fa9aa569fb"
+    },
+    {
+      "source": "textures/shot_skin_hammer_void_sparkle/image.png",
+      "path": "shot_skin_hammer_void_sparkle/image.png",
+      "bytes": 1703,
+      "sha256": "202aef975e0bc8d51e41e4c7526c4564784aba05c5b4301e2d56314cde652fb1"
+    },
+    {
+      "source": "textures/shot_skin_hammer_toxic_pellet_trail/image.png",
+      "path": "shot_skin_hammer_toxic_pellet_trail/image.png",
+      "bytes": 4203,
+      "sha256": "8a2be359778a28a8190db3f9f74de1b027be2aeea9dab0ba9af22dd9072619d2"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_toxic_shot_across/frame.json",
+      "path": "shot_skin_hammer_toxic_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_toxic_shot_across/image.png",
+      "path": "shot_skin_hammer_toxic_shot_across/image.png",
+      "bytes": 73822,
+      "sha256": "c016115d6d3132bd08955a9cc484a2e3c5d2e5a4219428383e6052fbf68ab3db"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_toxic_shot_along/frame.json",
+      "path": "shot_skin_hammer_toxic_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_toxic_shot_along/image.png",
+      "path": "shot_skin_hammer_toxic_shot_along/image.png",
+      "bytes": 81021,
+      "sha256": "923ab950a8baed407bd01ed65347e398bfff202d7dba7f3f66be9ca559977fe5"
+    },
+    {
+      "source": "textures/shot_skin_hammer_toxic_sparkle/image.png",
+      "path": "shot_skin_hammer_toxic_sparkle/image.png",
+      "bytes": 1678,
+      "sha256": "1ae91f4fe8861a15ce3c0d68d457f3db6559a614fab45511941389093d800f7e"
+    },
+    {
+      "source": "textures/shot_skin_hammer_eclipse_pellet_trail/image.png",
+      "path": "shot_skin_hammer_eclipse_pellet_trail/image.png",
+      "bytes": 3316,
+      "sha256": "08ec291f66847d1e0cf09ed56562826a61a12b335c83073a4199740bae0cddcd"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_eclipse_shot_across/frame.json",
+      "path": "shot_skin_hammer_eclipse_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_eclipse_shot_across/image.png",
+      "path": "shot_skin_hammer_eclipse_shot_across/image.png",
+      "bytes": 52990,
+      "sha256": "8d11bc67e3a0d41ae5940e9a4213b8fc082aff59c9259a56679448bd2fa48974"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_eclipse_shot_along/frame.json",
+      "path": "shot_skin_hammer_eclipse_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_eclipse_shot_along/image.png",
+      "path": "shot_skin_hammer_eclipse_shot_along/image.png",
+      "bytes": 60378,
+      "sha256": "ceae68fa7715705455eb5646549445a9831b48212842e90f75165d33c1a946a0"
+    },
+    {
+      "source": "textures/shot_skin_hammer_eclipse_sparkle/image.png",
+      "path": "shot_skin_hammer_eclipse_sparkle/image.png",
+      "bytes": 1062,
+      "sha256": "d6040e84a477fdbc5e9a8e4dcd1ab6b4f46ef8a848d0ca8227b88c9e0893a52a"
+    },
+    {
+      "source": "textures/shot_skin_hammer_blue_pellet_trail/image.png",
+      "path": "shot_skin_hammer_blue_pellet_trail/image.png",
+      "bytes": 6686,
+      "sha256": "5f3060a989734dbd945aacca9bd1db58832c2d2b0835003d65e9f75ee68ef95e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blue_shot_across/frame.json",
+      "path": "shot_skin_hammer_blue_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blue_shot_across/image.png",
+      "path": "shot_skin_hammer_blue_shot_across/image.png",
+      "bytes": 106630,
+      "sha256": "5a057ac9b372a0df83b0deb05d4d9d7de3dd62c8730b7b4f7096afea9a12e0dd"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blue_shot_along/frame.json",
+      "path": "shot_skin_hammer_blue_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blue_shot_along/image.png",
+      "path": "shot_skin_hammer_blue_shot_along/image.png",
+      "bytes": 116377,
+      "sha256": "7086bfba2e5af678546a6cb848087f7543927ab0723f8a663d44d78c4a784486"
+    },
+    {
+      "source": "textures/shot_skin_hammer_blue_sparkle/image.png",
+      "path": "shot_skin_hammer_blue_sparkle/image.png",
+      "bytes": 1750,
+      "sha256": "9c7a1acaa4b64962b7630dbf49adc2a61d9b9941c3309b29cf637c79a0885e48"
+    },
+    {
+      "source": "textures/shot_skin_hammer_blood_pellet_trail/image.png",
+      "path": "shot_skin_hammer_blood_pellet_trail/image.png",
+      "bytes": 4252,
+      "sha256": "12e8bf74ed71344aaea5f45691460410409ff35612e687a40b89eac6bee2302a"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blood_shot_across/frame.json",
+      "path": "shot_skin_hammer_blood_shot_across/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blood_shot_across/image.png",
+      "path": "shot_skin_hammer_blood_shot_across/image.png",
+      "bytes": 77146,
+      "sha256": "ce53b0e1c9ebb10e3f4647e88b68b9131960de6b1226941355d63832100fb84e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blood_shot_along/frame.json",
+      "path": "shot_skin_hammer_blood_shot_along/frame.json",
+      "bytes": 61,
+      "sha256": "dbdccfbfeb56a86207aa0a273fe948c964825efb561d593f6361c2d8fba11edb"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_hammer_blood_shot_along/image.png",
+      "path": "shot_skin_hammer_blood_shot_along/image.png",
+      "bytes": 82450,
+      "sha256": "a4275ab2cb75edce70d60cf21157014c832bc91ca7f2deb9fb28fe0e78ea4c21"
+    },
+    {
+      "source": "textures/shot_skin_hammer_blood_sparkle/image.png",
+      "path": "shot_skin_hammer_blood_sparkle/image.png",
+      "bytes": 1875,
+      "sha256": "2697efea8bae2e532b922d498720f01f274929b9c0ded56a6cc52444f0792d6d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_standard_particle/frame.json",
+      "path": "shot_skin_freeze_standard_particle/frame.json",
+      "bytes": 97,
+      "sha256": "25f3b643e7ce6063a026ae1ba5e61e59b45715f5bb67ac2dfe9c5a57e3caae9e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_standard_particle/image.png",
+      "path": "shot_skin_freeze_standard_particle/image.png",
+      "bytes": 523983,
+      "sha256": "29020a0198bfa68da808f89bc80e19a3fc4b0c4df98079e114d717d72f0b8b30"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_standard_muzzle/frame.json",
+      "path": "shot_skin_freeze_standard_muzzle/frame.json",
+      "bytes": 98,
+      "sha256": "7a8f76371099d2d8f1ee1f143810a3a5efa9a69382bef16a0398fcc166411c91"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_standard_muzzle/image.png",
+      "path": "shot_skin_freeze_standard_muzzle/image.png",
+      "bytes": 908065,
+      "sha256": "3d08be0a67288e260bc2cac90f3f5ed27f8069ce92727ef12f1eac85bb073a3f"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_darkmoon_particle/frame.json",
+      "path": "shot_skin_freeze_darkmoon_particle/frame.json",
+      "bytes": 97,
+      "sha256": "25f3b643e7ce6063a026ae1ba5e61e59b45715f5bb67ac2dfe9c5a57e3caae9e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_darkmoon_particle/image.png",
+      "path": "shot_skin_freeze_darkmoon_particle/image.png",
+      "bytes": 372933,
+      "sha256": "b903904e5046197bd756220279b2aa3054699c536d8bb5ed7fe537cf377804f6"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_darkmoon_muzzle/frame.json",
+      "path": "shot_skin_freeze_darkmoon_muzzle/frame.json",
+      "bytes": 98,
+      "sha256": "7a8f76371099d2d8f1ee1f143810a3a5efa9a69382bef16a0398fcc166411c91"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_darkmoon_muzzle/image.png",
+      "path": "shot_skin_freeze_darkmoon_muzzle/image.png",
+      "bytes": 554648,
+      "sha256": "fe17166756cae34077335da0b8404ac6a355655323fe5f883406b008f483e94d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_toxic_particle/frame.json",
+      "path": "shot_skin_freeze_toxic_particle/frame.json",
+      "bytes": 97,
+      "sha256": "25f3b643e7ce6063a026ae1ba5e61e59b45715f5bb67ac2dfe9c5a57e3caae9e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_toxic_particle/image.png",
+      "path": "shot_skin_freeze_toxic_particle/image.png",
+      "bytes": 480563,
+      "sha256": "47beaa096596d96b00e9e093a26916347a6a5862ab5c293bf286612259f179aa"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_toxic_muzzle/frame.json",
+      "path": "shot_skin_freeze_toxic_muzzle/frame.json",
+      "bytes": 98,
+      "sha256": "7a8f76371099d2d8f1ee1f143810a3a5efa9a69382bef16a0398fcc166411c91"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_toxic_muzzle/image.png",
+      "path": "shot_skin_freeze_toxic_muzzle/image.png",
+      "bytes": 892880,
+      "sha256": "ca3e9d3ef7dc7b90e79ec656d0a7ecaf7831f58d616f324060b3481ef6558e8f"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_cold_particle/frame.json",
+      "path": "shot_skin_freeze_cold_particle/frame.json",
+      "bytes": 97,
+      "sha256": "25f3b643e7ce6063a026ae1ba5e61e59b45715f5bb67ac2dfe9c5a57e3caae9e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_cold_particle/image.png",
+      "path": "shot_skin_freeze_cold_particle/image.png",
+      "bytes": 477405,
+      "sha256": "c934705db709e76d4470781a6ff001990fd36d49b4333ea88a6852893e4d765d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_cold_muzzle/frame.json",
+      "path": "shot_skin_freeze_cold_muzzle/frame.json",
+      "bytes": 98,
+      "sha256": "7a8f76371099d2d8f1ee1f143810a3a5efa9a69382bef16a0398fcc166411c91"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_cold_muzzle/image.png",
+      "path": "shot_skin_freeze_cold_muzzle/image.png",
+      "bytes": 911242,
+      "sha256": "f2ef3c42557bfc1d366de3bb642e5f85f75bf16cd1decf4982fee866533de378"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_snow_particle/frame.json",
+      "path": "shot_skin_freeze_snow_particle/frame.json",
+      "bytes": 97,
+      "sha256": "25f3b643e7ce6063a026ae1ba5e61e59b45715f5bb67ac2dfe9c5a57e3caae9e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_snow_particle/image.png",
+      "path": "shot_skin_freeze_snow_particle/image.png",
+      "bytes": 145168,
+      "sha256": "3081130a51828caf3686702f5688b5ef8ff6c04cec509167aa7f3e8e5ca01264"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_snow_muzzle/frame.json",
+      "path": "shot_skin_freeze_snow_muzzle/frame.json",
+      "bytes": 98,
+      "sha256": "7a8f76371099d2d8f1ee1f143810a3a5efa9a69382bef16a0398fcc166411c91"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_freeze_snow_muzzle/image.png",
+      "path": "shot_skin_freeze_snow_muzzle/image.png",
+      "bytes": 288755,
+      "sha256": "e46c9e8f606efdec8d144d708a11a4e10e462059d83e9a23975e2d92e95d98b0"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_standard_muzzle/image.png",
+      "path": "shot_skin_ricochet_standard_muzzle/image.png",
+      "bytes": 23075,
+      "sha256": "7492c95b39d8d8209d08bc3542204fc3539c0ac9256473d518724b50e03f2c78"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_standard_shot/frame.json",
+      "path": "shot_skin_ricochet_standard_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_standard_shot/image.png",
+      "path": "shot_skin_ricochet_standard_shot/image.png",
+      "bytes": 190667,
+      "sha256": "ed86fff298dc9923316fab05b92625c16ee8c5f756ce85647a48872c9080d5dc"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_standard_explosion/frame.json",
+      "path": "shot_skin_ricochet_standard_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_standard_explosion/image.png",
+      "path": "shot_skin_ricochet_standard_explosion/image.png",
+      "bytes": 1199420,
+      "sha256": "6fec2236874e95f682fb40ec1716e2d8c74e721b6491813d5a84dd6b228ad06c"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_standard_trail/image.png",
+      "path": "shot_skin_ricochet_standard_trail/image.png",
+      "bytes": 21772,
+      "sha256": "25ad89a30d9f86cdd71631373ecac64ed0416d7e37bccf30bbb9ef28e7e9ee25"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_gold_muzzle/image.png",
+      "path": "shot_skin_ricochet_gold_muzzle/image.png",
+      "bytes": 20669,
+      "sha256": "27b8789dd3bf58de16c96255e144e13d6856a6c42bd7a973d02de89a5865b245"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_gold_shot/frame.json",
+      "path": "shot_skin_ricochet_gold_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_gold_shot/image.png",
+      "path": "shot_skin_ricochet_gold_shot/image.png",
+      "bytes": 164013,
+      "sha256": "4abbce1567b86202138879bf0e2b37e7daf5b9f7374e7c0dec87d9d9d86500ea"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_gold_explosion/frame.json",
+      "path": "shot_skin_ricochet_gold_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_gold_explosion/image.png",
+      "path": "shot_skin_ricochet_gold_explosion/image.png",
+      "bytes": 1038170,
+      "sha256": "3b47ae7323c514ee5ad4ae4c19963806baba3b3c7b0e254de7f73589f5d7d352"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_gold_trail/image.png",
+      "path": "shot_skin_ricochet_gold_trail/image.png",
+      "bytes": 19899,
+      "sha256": "bca3aaac432c5547abb0f9837e55699ca496247b429cdec379b8d53647eee056"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_smoke_muzzle/image.png",
+      "path": "shot_skin_ricochet_smoke_muzzle/image.png",
+      "bytes": 15748,
+      "sha256": "7d3fa7c759518f4695525c1e104fb38371db82b1d3caa44a717e7660f1a28d9f"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_smoke_shot/frame.json",
+      "path": "shot_skin_ricochet_smoke_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_smoke_shot/image.png",
+      "path": "shot_skin_ricochet_smoke_shot/image.png",
+      "bytes": 138813,
+      "sha256": "ac1dee84b4f297774ae700c7d4c160f7980142f4b44a748c13b111149a1fe2db"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_smoke_explosion/frame.json",
+      "path": "shot_skin_ricochet_smoke_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_smoke_explosion/image.png",
+      "path": "shot_skin_ricochet_smoke_explosion/image.png",
+      "bytes": 794646,
+      "sha256": "3357a9a2500fd0a7fd56bf155e195db8830b4224fbb56bbc0ec467d70a149efb"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_smoke_trail/image.png",
+      "path": "shot_skin_ricochet_smoke_trail/image.png",
+      "bytes": 18114,
+      "sha256": "4c835623553311af0f6b057103ed7824c9547efd4802fd98b86da4957b30e0a4"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_crimson_muzzle/image.png",
+      "path": "shot_skin_ricochet_crimson_muzzle/image.png",
+      "bytes": 22244,
+      "sha256": "852c8c20aa7ccd5851c740059fd724bbbb159dbc2d2bacd0c2950ecc223bd4c9"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_crimson_shot/frame.json",
+      "path": "shot_skin_ricochet_crimson_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_crimson_shot/image.png",
+      "path": "shot_skin_ricochet_crimson_shot/image.png",
+      "bytes": 187521,
+      "sha256": "06d13025847e419a71ae7a7ff68e7e97f6746b4ee654f447d892c67441225190"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_crimson_explosion/frame.json",
+      "path": "shot_skin_ricochet_crimson_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_crimson_explosion/image.png",
+      "path": "shot_skin_ricochet_crimson_explosion/image.png",
+      "bytes": 1142658,
+      "sha256": "117caaaa185bc1d7a081fcb0b7215c01eb230fac3f27a60ec59b31dad5dec509"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_crimson_trail/image.png",
+      "path": "shot_skin_ricochet_crimson_trail/image.png",
+      "bytes": 22048,
+      "sha256": "85a9e54afa63670671b9eb5092a25ef7c93d02b4a8461405badf3ddba35b6beb"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_magma_muzzle/image.png",
+      "path": "shot_skin_ricochet_magma_muzzle/image.png",
+      "bytes": 25741,
+      "sha256": "7cd0b161ab22b694c2f8be1dcd057bf431196c14f99f5d1b9253ce92a1902410"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_magma_shot/frame.json",
+      "path": "shot_skin_ricochet_magma_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_magma_shot/image.png",
+      "path": "shot_skin_ricochet_magma_shot/image.png",
+      "bytes": 223591,
+      "sha256": "fbbd6b4f2f35c76865564f4511deac524e9f00c44f4ef4fd94d79c05ddd233b0"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_magma_explosion/frame.json",
+      "path": "shot_skin_ricochet_magma_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_magma_explosion/image.png",
+      "path": "shot_skin_ricochet_magma_explosion/image.png",
+      "bytes": 1011872,
+      "sha256": "9d9a3d7eadf156375d738ff8233230ee8a017abf0b5434ea38a0d56e08911d0f"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_magma_trail/image.png",
+      "path": "shot_skin_ricochet_magma_trail/image.png",
+      "bytes": 22480,
+      "sha256": "b02b0993973809e4eb6edf320b60617105e26a79fb0ae10888fcedacec6317a5"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_toxic_muzzle/image.png",
+      "path": "shot_skin_ricochet_toxic_muzzle/image.png",
+      "bytes": 22086,
+      "sha256": "6c534eb5c9909ff7e84fafb953bb2993a56a1e2bdae11231e24b9d9768c19526"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_toxic_shot/frame.json",
+      "path": "shot_skin_ricochet_toxic_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_toxic_shot/image.png",
+      "path": "shot_skin_ricochet_toxic_shot/image.png",
+      "bytes": 186033,
+      "sha256": "241f1b77de8cf9bc966985cb26b08871e367fbd14ae74e3d83c3e1a9d86aed62"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_toxic_explosion/frame.json",
+      "path": "shot_skin_ricochet_toxic_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_toxic_explosion/image.png",
+      "path": "shot_skin_ricochet_toxic_explosion/image.png",
+      "bytes": 1216255,
+      "sha256": "c68f4271815df2426715b24c28c92b7ca70c81cab75b4a6343741c9bfe0afc6a"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_toxic_trail/image.png",
+      "path": "shot_skin_ricochet_toxic_trail/image.png",
+      "bytes": 21166,
+      "sha256": "49b8225fa1797e5eb4d48fe80abc8865f7a4c15ab38465dfd11ba754a0acfde8"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_violet_muzzle/image.png",
+      "path": "shot_skin_ricochet_violet_muzzle/image.png",
+      "bytes": 21366,
+      "sha256": "7580fe7c6a59f5fbcdb7af2cb9bea39c0411d2d7d46ae3117ba84957637b2083"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_violet_shot/frame.json",
+      "path": "shot_skin_ricochet_violet_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_violet_shot/image.png",
+      "path": "shot_skin_ricochet_violet_shot/image.png",
+      "bytes": 178610,
+      "sha256": "b29808ac46f742ea70c304e238b092b060b19f9a37ec49f0c821a7f05042ef28"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_violet_explosion/frame.json",
+      "path": "shot_skin_ricochet_violet_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_violet_explosion/image.png",
+      "path": "shot_skin_ricochet_violet_explosion/image.png",
+      "bytes": 1176832,
+      "sha256": "884599eac80f5f6f67c6b5637714717200140b4818b9ad4eb0c812aa4790c2f2"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_violet_trail/image.png",
+      "path": "shot_skin_ricochet_violet_trail/image.png",
+      "bytes": 21661,
+      "sha256": "fc0f1da56e047466545567a31090431451f061838d5fa152aa7e1fe38bc57980"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_aqua_muzzle/image.png",
+      "path": "shot_skin_ricochet_aqua_muzzle/image.png",
+      "bytes": 21797,
+      "sha256": "6c7dfe69cb3e7c1ebda399b9ad6d7504ab2fd0eb58c7d4dd00a805835e0fc308"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_aqua_shot/frame.json",
+      "path": "shot_skin_ricochet_aqua_shot/frame.json",
+      "bytes": 62,
+      "sha256": "10281d72dd2f63504cc0bf7db1829b04f98102b315784d6bdd8df432d79d3959"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_aqua_shot/image.png",
+      "path": "shot_skin_ricochet_aqua_shot/image.png",
+      "bytes": 186334,
+      "sha256": "def5c1d3481add44731e342ced7572bd5e39553ba040803c20dfc5c17da398ad"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_aqua_explosion/frame.json",
+      "path": "shot_skin_ricochet_aqua_explosion/frame.json",
+      "bytes": 62,
+      "sha256": "e2fbc6cad2e7c683018e4c79cbb81ee1c1a3442d494960cdc62d6188faab9e3b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_ricochet_aqua_explosion/image.png",
+      "path": "shot_skin_ricochet_aqua_explosion/image.png",
+      "bytes": 1146765,
+      "sha256": "2d490963df702fadabdbe48a615e7cdc85cb549055ea9d3ab090ef6280018164"
+    },
+    {
+      "source": "textures/shot_skin_ricochet_aqua_trail/image.png",
+      "path": "shot_skin_ricochet_aqua_trail/image.png",
+      "bytes": 20559,
+      "sha256": "c4d0f6cdc3cf4f113d450be46f1c8e10454b6c71c9e0443dbca131b713c65215"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_standard_muzzle/frame.json",
+      "path": "shot_skin_shaft_standard_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_standard_muzzle/image.png",
+      "path": "shot_skin_shaft_standard_muzzle/image.png",
+      "bytes": 90779,
+      "sha256": "075cb3f2de2964dc58454446f437905be3ea69b9f25599176f8550a9d51c09fd"
+    },
+    {
+      "source": "textures/shot_skin_shaft_standard_trail/image.png",
+      "path": "shot_skin_shaft_standard_trail/image.png",
+      "bytes": 56194,
+      "sha256": "89aabc793b3fb53a0f72578c3d07cdbb0cbf7a11df6a81fccf3523dfa9372d4e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_standard_explosion/frame.json",
+      "path": "shot_skin_shaft_standard_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_standard_explosion/image.png",
+      "path": "shot_skin_shaft_standard_explosion/image.png",
+      "bytes": 303243,
+      "sha256": "3723e70012d7e02c97126f3b1d17629858ae51fafd0339ca78801f810498819c"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_eclipse_muzzle/frame.json",
+      "path": "shot_skin_shaft_eclipse_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_eclipse_muzzle/image.png",
+      "path": "shot_skin_shaft_eclipse_muzzle/image.png",
+      "bytes": 31772,
+      "sha256": "64d9902b825c7a7912fb8320379e39bea6d19b904f8717bbfc4287efb5f13ea9"
+    },
+    {
+      "source": "textures/shot_skin_shaft_eclipse_trail/image.png",
+      "path": "shot_skin_shaft_eclipse_trail/image.png",
+      "bytes": 20822,
+      "sha256": "f6aecfc8404f0f333ecc49a7c5080ad3687d378c7026afe75abc0144ddc00d05"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_eclipse_explosion/frame.json",
+      "path": "shot_skin_shaft_eclipse_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_eclipse_explosion/image.png",
+      "path": "shot_skin_shaft_eclipse_explosion/image.png",
+      "bytes": 202491,
+      "sha256": "96320ab34ac09cbec4c888f8d128cffa5df1d6534f67efb26e0a31f9bacf8ff7"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_noon_muzzle/frame.json",
+      "path": "shot_skin_shaft_noon_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_noon_muzzle/image.png",
+      "path": "shot_skin_shaft_noon_muzzle/image.png",
+      "bytes": 110654,
+      "sha256": "7f65efa2071429aab1b7df085f7ce8c3bef5b5db35a92ebae1c406308dbd2835"
+    },
+    {
+      "source": "textures/shot_skin_shaft_noon_trail/image.png",
+      "path": "shot_skin_shaft_noon_trail/image.png",
+      "bytes": 49122,
+      "sha256": "bfc9dc031daaf84fee62d6c3b120c6d71ed1c2b91228e5aec9775089db70513d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_noon_explosion/frame.json",
+      "path": "shot_skin_shaft_noon_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_noon_explosion/image.png",
+      "path": "shot_skin_shaft_noon_explosion/image.png",
+      "bytes": 259736,
+      "sha256": "775613b17e54483d5895ded498ff041d4a98ea8db40138a517a8bc3b9b01b23d"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_green_muzzle/frame.json",
+      "path": "shot_skin_shaft_green_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_green_muzzle/image.png",
+      "path": "shot_skin_shaft_green_muzzle/image.png",
+      "bytes": 90326,
+      "sha256": "79b71ee11c5303eaabc966cf769d635a7b3f7a78150616fe944cf9249dfc57f2"
+    },
+    {
+      "source": "textures/shot_skin_shaft_green_trail/image.png",
+      "path": "shot_skin_shaft_green_trail/image.png",
+      "bytes": 49577,
+      "sha256": "8538eb8b18986cb802d1e6bcbba6d313c3271bf1a2b2f51170946bf8cd14f5b9"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_green_explosion/frame.json",
+      "path": "shot_skin_shaft_green_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_green_explosion/image.png",
+      "path": "shot_skin_shaft_green_explosion/image.png",
+      "bytes": 291116,
+      "sha256": "385ef035a7ff0f3bcc72b494875ff6da7dd0075b62ca5a458fc74592a6c2c82e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_aqua_muzzle/frame.json",
+      "path": "shot_skin_shaft_aqua_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_aqua_muzzle/image.png",
+      "path": "shot_skin_shaft_aqua_muzzle/image.png",
+      "bytes": 95591,
+      "sha256": "739f6a54e6e485a684a3cf221e730be6baa54b018e2b13370dacba2d56cba1da"
+    },
+    {
+      "source": "textures/shot_skin_shaft_aqua_trail/image.png",
+      "path": "shot_skin_shaft_aqua_trail/image.png",
+      "bytes": 51124,
+      "sha256": "c2e9a2c5fa54dcbff3e5eeef0d3ae87d86ee6e0a5c0388dac6d7c04e69175dab"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_aqua_explosion/frame.json",
+      "path": "shot_skin_shaft_aqua_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_aqua_explosion/image.png",
+      "path": "shot_skin_shaft_aqua_explosion/image.png",
+      "bytes": 291485,
+      "sha256": "bda38f2977c2ae4790b2a50adbbc0abde7fc19a82292adb610876c952490b651"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blue_muzzle/frame.json",
+      "path": "shot_skin_shaft_blue_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blue_muzzle/image.png",
+      "path": "shot_skin_shaft_blue_muzzle/image.png",
+      "bytes": 87836,
+      "sha256": "ebd78f0de23d3bf612e109a6ea52d218ec4a6ffaf4483e638c347ea65323c3a8"
+    },
+    {
+      "source": "textures/shot_skin_shaft_blue_trail/image.png",
+      "path": "shot_skin_shaft_blue_trail/image.png",
+      "bytes": 57516,
+      "sha256": "8f9780b841c0b8776873fc4dff3bfc31e11c68bd8dec5f0dc535050e504e54ff"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blue_explosion/frame.json",
+      "path": "shot_skin_shaft_blue_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blue_explosion/image.png",
+      "path": "shot_skin_shaft_blue_explosion/image.png",
+      "bytes": 307857,
+      "sha256": "b5c14513959a0366abdb517225e85b50bfb0b97cf5ebbaf63cd1a99094f859b8"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blood_muzzle/frame.json",
+      "path": "shot_skin_shaft_blood_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blood_muzzle/image.png",
+      "path": "shot_skin_shaft_blood_muzzle/image.png",
+      "bytes": 51430,
+      "sha256": "fdd27bc9798ebe1f97a1bb54fb8db9b3ebbcfa540f3720336acff25a7d5a8a9f"
+    },
+    {
+      "source": "textures/shot_skin_shaft_blood_trail/image.png",
+      "path": "shot_skin_shaft_blood_trail/image.png",
+      "bytes": 35317,
+      "sha256": "b48f37a31cdde650a50d286572a3819e1f9fa32e74d81e646091837903023c5f"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blood_explosion/frame.json",
+      "path": "shot_skin_shaft_blood_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_blood_explosion/image.png",
+      "path": "shot_skin_shaft_blood_explosion/image.png",
+      "bytes": 266967,
+      "sha256": "97b7d3220c5b723a2437a361cf1a657f11ea4b8a68a765413ad0079ee911ad1e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_violet_muzzle/frame.json",
+      "path": "shot_skin_shaft_violet_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_violet_muzzle/image.png",
+      "path": "shot_skin_shaft_violet_muzzle/image.png",
+      "bytes": 91849,
+      "sha256": "e26616d8d2b1fad46710f38b86e7be3e5100dec5764b12f401200b8a3fbb732b"
+    },
+    {
+      "source": "textures/shot_skin_shaft_violet_trail/image.png",
+      "path": "shot_skin_shaft_violet_trail/image.png",
+      "bytes": 52010,
+      "sha256": "e67c9071fd1a04db2a5af91d21ed9da7440215d9b3f538ee621b5e703974848e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_violet_explosion/frame.json",
+      "path": "shot_skin_shaft_violet_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_violet_explosion/image.png",
+      "path": "shot_skin_shaft_violet_explosion/image.png",
+      "bytes": 306910,
+      "sha256": "53d13d6072f24b9166e17ac6764e94729615d201d926ab034a894981d03ad6f6"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_void_muzzle/frame.json",
+      "path": "shot_skin_shaft_void_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_void_muzzle/image.png",
+      "path": "shot_skin_shaft_void_muzzle/image.png",
+      "bytes": 44133,
+      "sha256": "44708fb292b651a85a2dbfaac8dc4569661d0ff1662cdf1a2815f7c59ec7c5c8"
+    },
+    {
+      "source": "textures/shot_skin_shaft_void_trail/image.png",
+      "path": "shot_skin_shaft_void_trail/image.png",
+      "bytes": 27314,
+      "sha256": "b75fb5c092e136e224bf0e989b3ad5cbfb2dc3b2cf05bc84b9f661e5f85857d3"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_void_explosion/frame.json",
+      "path": "shot_skin_shaft_void_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_void_explosion/image.png",
+      "path": "shot_skin_shaft_void_explosion/image.png",
+      "bytes": 303109,
+      "sha256": "7005093a91e4d6b422a1c9e9db3dace3ed71287203b4c9d684e494032bdebd3e"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_magma_muzzle/frame.json",
+      "path": "shot_skin_shaft_magma_muzzle/frame.json",
+      "bytes": 61,
+      "sha256": "eb5d47a6a0b63b3637c376c9d7e71df902407370c44915a8e396bdf18980ef41"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_magma_muzzle/image.png",
+      "path": "shot_skin_shaft_magma_muzzle/image.png",
+      "bytes": 44980,
+      "sha256": "3dc2c876f9e14fe405724baddb02835bd6a5f4552ea2f6d0561a7171536ddbbe"
+    },
+    {
+      "source": "textures/shot_skin_shaft_magma_trail/image.png",
+      "path": "shot_skin_shaft_magma_trail/image.png",
+      "bytes": 27710,
+      "sha256": "353adc6a769dd45163d5f1b7617bb6e517d3a1c9df70602d78cb4f49ecdef701"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_magma_explosion/frame.json",
+      "path": "shot_skin_shaft_magma_explosion/frame.json",
+      "bytes": 61,
+      "sha256": "65ea1b2b74dffe5c25a4af7f05c07e206b8f3d46458f14699d8dbdfaec3faa32"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_shaft_magma_explosion/image.png",
+      "path": "shot_skin_shaft_magma_explosion/image.png",
+      "bytes": 291309,
+      "sha256": "a522a964edeb155a84723fe16b4507305cd48811081d549b1d0ecd85be6a27d6"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_fire_along/frame.json",
+      "path": "shot_skin_vulcan_standard_fire_along/frame.json",
+      "bytes": 62,
+      "sha256": "de1f465a676742e581a5279ecd7c558e9cf70faa8861e01f7d544552fc8afe14"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_fire_along/image.png",
+      "path": "shot_skin_vulcan_standard_fire_along/image.png",
+      "bytes": 259244,
+      "sha256": "84754f8505d6d7eb6267724c03a7b2947babc7640a327694a61332ca3fbed978"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_fire_across/frame.json",
+      "path": "shot_skin_vulcan_standard_fire_across/frame.json",
+      "bytes": 62,
+      "sha256": "de1f465a676742e581a5279ecd7c558e9cf70faa8861e01f7d544552fc8afe14"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_fire_across/image.png",
+      "path": "shot_skin_vulcan_standard_fire_across/image.png",
+      "bytes": 283368,
+      "sha256": "57fe82e0ef53f855f8c207c1ac720b54a9dc055a9dd70b8bccf17813a2e3010b"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_smoke/frame.json",
+      "path": "shot_skin_vulcan_standard_smoke/frame.json",
+      "bytes": 62,
+      "sha256": "4c6bf2c56e6ce2d04127a987a7e1925073272bbb02406631337abdb5774b2e5c"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_smoke/image.png",
+      "path": "shot_skin_vulcan_standard_smoke/image.png",
+      "bytes": 87966,
+      "sha256": "dd5f386c04d30a6edadf6e8dd85dc7ca8aab5f36f67c1c0ca08f74ee87d1339f"
+    },
+    {
+      "source": "textures/shot_skin_vulcan_standard_tracer/image.png",
+      "path": "shot_skin_vulcan_standard_tracer/image.png",
+      "bytes": 4640,
+      "sha256": "fa447e425b43b8e4c12cb37dca9a0ca0a61a3fc539094c05bd66837051a7e376"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_dust/frame.json",
+      "path": "shot_skin_vulcan_standard_dust/frame.json",
+      "bytes": 60,
+      "sha256": "7140349278babf2a8d7787a72f10a82f4005c18460d21122fa9ea3c9f1e8c3c8"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_dust/image.png",
+      "path": "shot_skin_vulcan_standard_dust/image.png",
+      "bytes": 67637,
+      "sha256": "2edd8ed3bb811eca5fd2fea4320eff49cff5a860bc9ebe0e260c439d243f68f9"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_sparkles/frame.json",
+      "path": "shot_skin_vulcan_standard_sparkles/frame.json",
+      "bytes": 62,
+      "sha256": "de1f465a676742e581a5279ecd7c558e9cf70faa8861e01f7d544552fc8afe14"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_sparkles/image.png",
+      "path": "shot_skin_vulcan_standard_sparkles/image.png",
+      "bytes": 193869,
+      "sha256": "d482f92ddf32a6752c1750f603110ad8c96682052844beb9c5047eb3e274f928"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_tank_sparkles/frame.json",
+      "path": "shot_skin_vulcan_standard_tank_sparkles/frame.json",
+      "bytes": 62,
+      "sha256": "de1f465a676742e581a5279ecd7c558e9cf70faa8861e01f7d544552fc8afe14"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_vulcan_standard_tank_sparkles/image.png",
+      "path": "shot_skin_vulcan_standard_tank_sparkles/image.png",
+      "bytes": 246565,
+      "sha256": "feddf9856ce7fd76ca2774703b35d877fab42d2df7fede95decf2ca838f72fd0"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_standard_explosion/frame.json",
+      "path": "shot_skin_striker_standard_explosion/frame.json",
+      "bytes": 99,
+      "sha256": "98f38f8580eae36a4ac62d528c6a67a88f4bebf741c367c548f2b065c3f37b06"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_standard_explosion/image.png",
+      "path": "shot_skin_striker_standard_explosion/image.png",
+      "bytes": 2009407,
+      "sha256": "f2adb5354d112783d28bd67b479794cd4e25cde46301823bdafb08defe0e8f43"
+    },
+    {
+      "source": "textures/shot_skin_striker_standard_smoke/image.png",
+      "path": "shot_skin_striker_standard_smoke/image.png",
+      "bytes": 10074,
+      "sha256": "e5c66845917d23f8e077bfedc18bae319564a823b17d6a3b2958c23adee33aea"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_toxic_explosion/frame.json",
+      "path": "shot_skin_striker_toxic_explosion/frame.json",
+      "bytes": 99,
+      "sha256": "98f38f8580eae36a4ac62d528c6a67a88f4bebf741c367c548f2b065c3f37b06"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_toxic_explosion/image.png",
+      "path": "shot_skin_striker_toxic_explosion/image.png",
+      "bytes": 2020990,
+      "sha256": "9e41850f6d59bf5c03ea13ada57837930adac91c54c3dfcaecb8e6294dd06f6b"
+    },
+    {
+      "source": "textures/shot_skin_striker_toxic_smoke/image.png",
+      "path": "shot_skin_striker_toxic_smoke/image.png",
+      "bytes": 10203,
+      "sha256": "3c50ef86aba6f74faf49f62946f3e3637408c42de39858ae04faf74973aebdb5"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_crimson_explosion/frame.json",
+      "path": "shot_skin_striker_crimson_explosion/frame.json",
+      "bytes": 99,
+      "sha256": "98f38f8580eae36a4ac62d528c6a67a88f4bebf741c367c548f2b065c3f37b06"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_crimson_explosion/image.png",
+      "path": "shot_skin_striker_crimson_explosion/image.png",
+      "bytes": 1648929,
+      "sha256": "d2789c394e693fac70361d0ed1cbb378493a3d8a09735c16ac468403d0e54ab0"
+    },
+    {
+      "source": "textures/shot_skin_striker_crimson_smoke/image.png",
+      "path": "shot_skin_striker_crimson_smoke/image.png",
+      "bytes": 10059,
+      "sha256": "41fbe2251347bf5a337315d2665cc7848f45240c555161091c5e40b651724518"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_blue_explosion/frame.json",
+      "path": "shot_skin_striker_blue_explosion/frame.json",
+      "bytes": 99,
+      "sha256": "98f38f8580eae36a4ac62d528c6a67a88f4bebf741c367c548f2b065c3f37b06"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_blue_explosion/image.png",
+      "path": "shot_skin_striker_blue_explosion/image.png",
+      "bytes": 1987403,
+      "sha256": "a2bb5d2a1544386c9bc60ac35d1191de731d806625b6b1318438fa0503e47184"
+    },
+    {
+      "source": "textures/shot_skin_striker_blue_smoke/image.png",
+      "path": "shot_skin_striker_blue_smoke/image.png",
+      "bytes": 10225,
+      "sha256": "cec111d3f2f224aaa610d3e6e1b93db2ddd6fba111aa57f92f1b27cbbc85ca30"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_violet_explosion/frame.json",
+      "path": "shot_skin_striker_violet_explosion/frame.json",
+      "bytes": 99,
+      "sha256": "98f38f8580eae36a4ac62d528c6a67a88f4bebf741c367c548f2b065c3f37b06"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_striker_violet_explosion/image.png",
+      "path": "shot_skin_striker_violet_explosion/image.png",
+      "bytes": 1951188,
+      "sha256": "fe6bf9474cf34759b2cbff45d3d2d2d83f789b8331c7621d44c5685ceee4b85b"
+    },
+    {
+      "source": "textures/shot_skin_striker_violet_smoke/image.png",
+      "path": "shot_skin_striker_violet_smoke/image.png",
+      "bytes": 10200,
+      "sha256": "ef0db3cb6db54f5b5985b9903b947c7465adbf68bc39470ea256070e42fc291c"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_critical_hit/frame.json",
+      "path": "shot_skin_smoky_standard_critical_hit/frame.json",
+      "bytes": 61,
+      "sha256": "14185a62f7434996dbb8f7112512760b7f2a9876b08e4c185ae0329b4ed38858"
+    },
+    {
+      "source": "multiframe_textures/shot_skin_smoky_standard_critical_hit/image.png",
+      "path": "shot_skin_smoky_standard_critical_hit/image.png",
+      "bytes": 927798,
+      "sha256": "3ab22e605f7313a039e7249d766d9aa4cb4f782dde820728e66c8880ce327c80"
+    },
+    {
+      "source": "LICENCE.md",
+      "path": "LICENCE.md",
+      "bytes": 19761,
+      "sha256": "d7f29117503fc51ef5fb8440431c6763dce152a3d9043941162cec105e64c07b"
+    }
+  ]
+}

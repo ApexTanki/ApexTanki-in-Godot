@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/battle/hud/suicide_indicator.gd" id="1_suicide"]
+
+[node name="SuicideIndicator" type="Control"]
+mouse_filter = 2
+script = ExtResource("1_suicide")

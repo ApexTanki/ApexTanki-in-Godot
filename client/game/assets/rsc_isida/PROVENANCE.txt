@@ -1,0 +1,6 @@
+RSC isida art, converted by tools/import_rsc_isida.gd
+
+damage_ray.png  <- static/original/454272/1/  image.jpg sha256 e67a28fa16d40ad60ff3af6020f7aead356e8b82a92e111464ef77081d5c53a2, alpha.jpg sha256 2f1f44da3f9d744132e91e9d760fc2ee686201afdd5577c3aa1110b91ab22650  128x512
+heal_ray.png  <- static/original/294478/1/  image.jpg sha256 0f0da02faf6afee81874419a35adf9c386d251131a5a9faac7ea4a89f86bd43d, alpha.jpg sha256 d0ee2388b672583fa8e307cdd928260a54b9c5961d738ebe41ef66c194df14fe  128x512
+damage_ball.png  <- static/original/95981/1/  image.tara sha256 aed1953651cc5d5b59146996219b0e6bee915a0d8c7c9d1c5b4dd42f55ee7a5e  1024x512
+heal_ball.png  <- static/original/416395/1/  image.tara sha256 470511825fa81c4b1e95570d575f438c6e1acdb14b8ed5dd7c2566c5ce1899b9  1024x512

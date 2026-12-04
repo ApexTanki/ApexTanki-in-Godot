@@ -1,0 +1,174 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/main_menu/main_menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/custom_launcher_background.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/icons/social/discord.svg" id="3_discord"]
+[ext_resource type="Texture2D" path="res://assets/icons/social/tiktok.svg" id="4_tiktok"]
+[ext_resource type="Texture2D" path="res://assets/icons/ltlogo_mark.png" id="5_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/website_logo.svg" id="6_website_logo"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Background" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" type="TextureRect" parent="."]
+unique_name_in_owner = true
+texture_filter = 4
+layout_mode = 1
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 20
+offset_top = -92
+offset_right = 102
+offset_bottom = -14
+mouse_filter = 2
+texture = ExtResource("5_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VersionLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200
+offset_top = -34
+offset_right = 200
+offset_bottom = -12
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_top = 0
+offset_bottom = 50
+grow_horizontal = 2
+theme_type_variation = &"PanelContainer"
+
+[node name="Margin" type="MarginContainer" parent="MenuBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 11
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 11
+theme_override_constants/margin_bottom = 0
+
+[node name="Row" type="HBoxContainer" parent="MenuBar/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="WebsiteLogo" type="TextureButton" parent="MenuBar/Margin/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "MENU_WEBSITE_TOOLTIP"
+texture_normal = ExtResource("6_website_logo")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Spacer1" type="Control" parent="MenuBar/Margin/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="LanguageButton" type="OptionButton" parent="MenuBar/Margin/Row"]
+unique_name_in_owner = true
+auto_translate_mode = 2
+custom_minimum_size = Vector2(104, 30)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="AccountButton" type="Button" parent="MenuBar/Margin/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 30)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Spacer2" type="Control" parent="MenuBar/Margin/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="DiscordButton" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -60
+offset_top = -30
+offset_right = -20
+offset_bottom = 10
+custom_minimum_size = Vector2(24, 24)
+size_flags_vertical = 4
+tooltip_text = "MENU_DISCORD_TOOLTIP"
+texture_normal = ExtResource("3_discord")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TikTokButton" type="TextureButton" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -100
+offset_top = -30
+offset_right = -60
+offset_bottom = 10
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "MENU_TIKTOK_TOOLTIP"
+texture_normal = ExtResource("4_tiktok")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PlayButton" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 50)
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.6
+anchor_right = 0.5
+anchor_bottom = 0.6
+offset_left = -65
+offset_top = -25
+offset_right = 65
+offset_bottom = 25
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"BigButton"
+theme_override_font_sizes/font_size = 14
+text = "MENU_PLAY"

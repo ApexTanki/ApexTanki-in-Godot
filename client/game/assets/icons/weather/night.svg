@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="64" height="64" viewBox="0 0 64 64">
+  <!-- battle-list badge: night mode (crescent moon + two stars) -->
+  <path fill="#ffffff" d="M 46 40 A 21 21 0 1 1 27 12 A 17 17 0 0 0 46 40 Z"/>
+  <g fill="#ffffff">
+    <polygon points="49,10 51.4,15.6 57,18 51.4,20.4 49,26 46.6,20.4 41,18 46.6,15.6"/>
+    <polygon points="55,32 56.5,35.5 60,37 56.5,38.5 55,42 53.5,38.5 50,37 53.5,35.5"/>
+  </g>
+</svg>

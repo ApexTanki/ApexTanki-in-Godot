@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/lobby/dialogs/placeholder_dialog.gd" id="1_placeholder"]
+
+[node name="PlaceholderDialog" type="Window"]
+visible = false
+size = Vector2i(420, 160)
+unresizable = true
+borderless = true
+transient = true
+exclusive = true
+transparent_bg = true
+script = ExtResource("1_placeholder")
+
+[node name="Frame" type="Panel" parent="."]
+offset_right = 420.0
+offset_bottom = 160.0
+
+[node name="TitleLabel" type="Label" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 400.0
+offset_bottom = 40.0
+
+[node name="BodyLabel" type="Label" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 20.0
+offset_top = 52.0
+offset_right = 400.0
+offset_bottom = 95.0
+text = "COMING_SOON"
+autowrap_mode = 3
+
+[node name="CloseButton" type="Button" parent="Frame"]
+unique_name_in_owner = true
+offset_left = 296.0
+offset_top = 115.0
+offset_right = 400.0
+offset_bottom = 148.0
+text = "COMMON_OK"
