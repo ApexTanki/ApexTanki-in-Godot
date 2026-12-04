@@ -1,0 +1,2919 @@
+{
+	"converted_variants": 72,
+	"entries": [
+		{
+			"bytes": 471640,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/wasp/m0/object.glb",
+			"part": "hulls/wasp/m0",
+			"sha256": "f4b4c0916f7fbd0d055270b856918d23f1020824f9779414c5db4b18b729a85c",
+			"source": "<local>/protlvk-bin-main/data/hulls/wasp/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 98011,
+					"sha256": "d8cb9613d339599852efe295335b83c4ded41542835c07f0b744d490b00f0208"
+				},
+				"lightmap.jpg": {
+					"bytes": 89907,
+					"sha256": "0cf1b9bd43157fde8a8c4ebba98b8285b1da7d4def291825c320ce49ad270ada"
+				},
+				"object.a3d": {
+					"bytes": 8720,
+					"sha256": "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf"
+				}
+			},
+			"triangles": 120,
+			"vertices": 174
+		},
+		{
+			"bytes": 473184,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/wasp/m1/object.glb",
+			"part": "hulls/wasp/m1",
+			"sha256": "e84c5cec9747c37e6fb4a1d2a434db9811836a929bf98d8d4793d2c1f913655f",
+			"source": "<local>/protlvk-bin-main/data/hulls/wasp/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 100815,
+					"sha256": "1c0f645c436b7f9a3e818a2ab3a32770afc16dbf6c26522e6cf8386c5277d714"
+				},
+				"lightmap.jpg": {
+					"bytes": 89133,
+					"sha256": "d6787f39b14ed9c6b7ad175ee804c6b95788b7bc78bf14e38fe02821234e2fc5"
+				},
+				"object.a3d": {
+					"bytes": 8720,
+					"sha256": "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf"
+				}
+			},
+			"triangles": 120,
+			"vertices": 174
+		},
+		{
+			"bytes": 475284,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/wasp/m2/object.glb",
+			"part": "hulls/wasp/m2",
+			"sha256": "5f28b125a5196d7a9e1cd494a3b0e97820e1973ec78b3afa8a8204c380c657d4",
+			"source": "<local>/protlvk-bin-main/data/hulls/wasp/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 102946,
+					"sha256": "605d1b7ccd9580eff732772b7ff9392b02cb9c649d55a2207fd99ba42c2a9de9"
+				},
+				"lightmap.jpg": {
+					"bytes": 89745,
+					"sha256": "056a6b9b4ead4496845271b19191c246dc59c5e7fcd76a2c3dad6b3eedf20ce6"
+				},
+				"object.a3d": {
+					"bytes": 8720,
+					"sha256": "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf"
+				}
+			},
+			"triangles": 120,
+			"vertices": 174
+		},
+		{
+			"bytes": 539956,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/wasp/m3/object.glb",
+			"part": "hulls/wasp/m3",
+			"sha256": "9cd414920aec4e0b7788a5bcb57e754f7b2505af0e9a333a81a6522b73c6707b",
+			"source": "<local>/protlvk-bin-main/data/hulls/wasp/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 143718,
+					"sha256": "39b53ad9c59cd07965f9f777c327e8e72fca73723025b0c473200b3860598ede"
+				},
+				"lightmap.jpg": {
+					"bytes": 71344,
+					"sha256": "03056d995ed76e15b88073c75253407b28119bdf5b6d84ccea758909724e34a5"
+				},
+				"object.a3d": {
+					"bytes": 8720,
+					"sha256": "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf"
+				}
+			},
+			"triangles": 120,
+			"vertices": 174
+		},
+		{
+			"bytes": 473988,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hornet/m0/object.glb",
+			"part": "hulls/hornet/m0",
+			"sha256": "69fc5ec07c04ef68a7e8de2891aa753e73ba609c4235badf36e34503b1146fd4",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 88338,
+					"sha256": "670f6da4af3629024791b2db9615d1561f9b4502490d276ef3c9eef23a3ac8b7"
+				},
+				"lightmap.jpg": {
+					"bytes": 95880,
+					"sha256": "908dc2ff8eb713eca9eddefd473c643c249a5e85492a0f5613f728d2ad81b7e6"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 518508,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hornet/m1/object.glb",
+			"part": "hulls/hornet/m1",
+			"sha256": "eab0b23f88940f61e237b53edeb88d4b379527262390f08c7c7b1ab38fbb6ff5",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 107892,
+					"sha256": "8dbfc8adebcf62e9602eac3deac660e31539057a085fc5b7a1cd2c784d2b89d9"
+				},
+				"lightmap.jpg": {
+					"bytes": 100182,
+					"sha256": "e8cdb3b26505f68a45031c3f2fc209b6272a8b57ba33b83a0808833a0a90c6de"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 555248,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hornet/m2/object.glb",
+			"part": "hulls/hornet/m2",
+			"sha256": "1996ff2dece52fdddc04608712097356b15ce679a74363fe5fbc96d4499c83e9",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 132707,
+					"sha256": "4b924e96f82b48b53c54ada1d4f6aafe54c96ec77bfc6dd57cda4b28e2826295"
+				},
+				"lightmap.jpg": {
+					"bytes": 99498,
+					"sha256": "d30be71e9fd531c9428ee9a9fc9d49e5fd3c9389a94456d058124794a7ece59d"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 516936,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hornet/m3/object.glb",
+			"part": "hulls/hornet/m3",
+			"sha256": "131af06426e3942081e4a1cba184ca98d59caf9672358ad725f0838d05365497",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 113723,
+					"sha256": "f01f4679d85a15a44db44a5b0b463a4a5490a426b18d679e8587d3495ea5c234"
+				},
+				"lightmap.jpg": {
+					"bytes": 96388,
+					"sha256": "691e0ad76d5daa0b3f8156155f7e550c0c3e44811b3794f9187989b032df0845"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 435020,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hunter/m0/object.glb",
+			"part": "hulls/hunter/m0",
+			"sha256": "c3a22cebe8aa37c218e371f65fc456794ac055c0307ecd034b9e76924735b50c",
+			"source": "<local>/protlvk-bin-main/data/hulls/hunter/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 87121,
+					"sha256": "792e1b92871f61c67e1b6103cd636a14469d20fea4bbcc9be571225684934879"
+				},
+				"lightmap.jpg": {
+					"bytes": 59016,
+					"sha256": "c5f0347bd1a00a59c20051460f73508be636f2ea159e8385d51310a1df198c14"
+				},
+				"object.a3d": {
+					"bytes": 7952,
+					"sha256": "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40"
+				}
+			},
+			"triangles": 108,
+			"vertices": 158
+		},
+		{
+			"bytes": 506876,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hunter/m1/object.glb",
+			"part": "hulls/hunter/m1",
+			"sha256": "891c54d36b5cf68fa3c178c0dbce6797fcfbcbe54b3e4b96f89797eb042d079b",
+			"source": "<local>/protlvk-bin-main/data/hulls/hunter/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 103005,
+					"sha256": "bc397f728d2b51e3291e30a1b8bd5594ec51ecd67b5cabeb43b55f5e3ae2aa67"
+				},
+				"lightmap.jpg": {
+					"bytes": 101135,
+					"sha256": "201c9833bff8cdb0c00b54952b0649f8ae6c0bee070b9d9b4aca3ccceb6595a6"
+				},
+				"object.a3d": {
+					"bytes": 7952,
+					"sha256": "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40"
+				}
+			},
+			"triangles": 108,
+			"vertices": 158
+		},
+		{
+			"bytes": 555556,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hunter/m2/object.glb",
+			"part": "hulls/hunter/m2",
+			"sha256": "c3fc45fb47de450d9159e2c53dfb3a34cfac55f471dc94f8b43ddacd07700fde",
+			"source": "<local>/protlvk-bin-main/data/hulls/hunter/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 129908,
+					"sha256": "a0755388af1c090524c8955c40eaa5270c02073be1fc4418bf30d3cde0c3f449"
+				},
+				"lightmap.jpg": {
+					"bytes": 103490,
+					"sha256": "18581979bf5cc86cad12a985750e559694f9bde210bf222ee9a6279c378f5183"
+				},
+				"object.a3d": {
+					"bytes": 7952,
+					"sha256": "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40"
+				}
+			},
+			"triangles": 108,
+			"vertices": 158
+		},
+		{
+			"bytes": 563376,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/hunter/m3/object.glb",
+			"part": "hulls/hunter/m3",
+			"sha256": "bbca502012f59a3704ffbda7512a63f96b9d91466f35579807e16c04570fd999",
+			"source": "<local>/protlvk-bin-main/data/hulls/hunter/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 135324,
+					"sha256": "dc861ecd8ec6ea66e6f9ceae221d9c5acd5e496038674be58ceed415bb43276e"
+				},
+				"lightmap.jpg": {
+					"bytes": 100681,
+					"sha256": "d3db538969af63131cf161ffefa335f0c363d06b78697d18a991de96dafd2593"
+				},
+				"object.a3d": {
+					"bytes": 7952,
+					"sha256": "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40"
+				}
+			},
+			"triangles": 108,
+			"vertices": 158
+		},
+		{
+			"bytes": 353936,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/viking/m0/object.glb",
+			"part": "hulls/viking/m0",
+			"sha256": "347a1b4fad80757d8b07a232415ca596c64ed2efe0cf60c00ad644e1b91c8c48",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 57534,
+					"sha256": "ef3c4eb3bf3596a5376f5fd5792c6b49cf379010289865ca726eb9ac50038dbb"
+				},
+				"lightmap.jpg": {
+					"bytes": 76274,
+					"sha256": "39d9f179e25f54ff05471677aa81838abe49eb640b8d95a5c3a2e945a882bebd"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 393620,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/viking/m1/object.glb",
+			"part": "hulls/viking/m1",
+			"sha256": "8af22d9739c05b385944d672ca0c7d4fc9c1c0e53fe9328b3b9b0f4a4db113ed",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 76152,
+					"sha256": "1d19289c8119c64bd372850589448c12ac1a66683aee9ff59e8605fb46124c96"
+				},
+				"lightmap.jpg": {
+					"bytes": 78989,
+					"sha256": "c614b9f49c6824aea6b5fc48d8d8756784ab1483f272b1c2cdd4217ffc68d678"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 442096,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/viking/m2/object.glb",
+			"part": "hulls/viking/m2",
+			"sha256": "22595a7fade0eed36a0fa0380a96e30fe539a350508ea943d4114159192f1764",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 102219,
+					"sha256": "f09db7570272c30194d28514d66d0383ee78e41f0ab5fa510fb6609742a7572d"
+				},
+				"lightmap.jpg": {
+					"bytes": 78342,
+					"sha256": "27dc1e9db947c0ddd5240565fa90afad2caa3f694706a5bec9b5f5ec42f27dc4"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 444028,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/viking/m3/object.glb",
+			"part": "hulls/viking/m3",
+			"sha256": "96541bb9d8c877d6cffe4becf6f6faa3564377c9c63e00be552d05a466919118",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 98782,
+					"sha256": "30c51e04206f5536fa2d466fff0202213a2641e6ac7a25f5b764cf73808617a1"
+				},
+				"lightmap.jpg": {
+					"bytes": 82461,
+					"sha256": "52333b5c3568767cdaa7814ff9ae635864334e40942709e17de7fcfb16abb828"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 521452,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/dictator/m0/object.glb",
+			"part": "hulls/dictator/m0",
+			"sha256": "d461f7feaef42989f7be86217dd6dbb8929f3a1f430be06e60a1ace1e183e371",
+			"source": "<local>/protlvk-bin-main/data/hulls/dictator/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 82442,
+					"sha256": "a8c8ff4f5d16753a4c0366431e613bcb87cd93dbcddb2b2f8c60a89e8526108f"
+				},
+				"lightmap.jpg": {
+					"bytes": 115429,
+					"sha256": "8f60b604258f213f75380ea1b43e9c99720410b2df54f525b30869e9037b648b"
+				},
+				"object.a3d": {
+					"bytes": 10176,
+					"sha256": "e8036129f50f50e0fb39307775adefcc710f897bf31ac254233a671d119962ec"
+				}
+			},
+			"triangles": 112,
+			"vertices": 208
+		},
+		{
+			"bytes": 642680,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/dictator/m1/object.glb",
+			"part": "hulls/dictator/m1",
+			"sha256": "83d88bff7330c95ec02ed5068baa13c220aed83fde0157b62ae6bfbee1515aab",
+			"source": "<local>/protlvk-bin-main/data/hulls/dictator/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 149346,
+					"sha256": "9a4a9eb297bed8ae379e0670d3cea13331e0efb1af15130be77b89e82179d0fa"
+				},
+				"lightmap.jpg": {
+					"bytes": 115061,
+					"sha256": "e8f123b85c9b1a0011913cc46d106075fd483280a150d8b6a89926672a9d08be"
+				},
+				"object.a3d": {
+					"bytes": 10088,
+					"sha256": "147048a3f92bf18c6b10678155baefa8255e6551757dbfbd03894f6f7f966ff8"
+				}
+			},
+			"triangles": 112,
+			"vertices": 206
+		},
+		{
+			"bytes": 661012,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/dictator/m2/object.glb",
+			"part": "hulls/dictator/m2",
+			"sha256": "6315cebc6ef9975150392ed8a29d83bd8c04a2f20d18bf030712199e8a921826",
+			"source": "<local>/protlvk-bin-main/data/hulls/dictator/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 157091,
+					"sha256": "e6c99a7229bebe1666fb2f0a1c604534462430a938eb2630a5fa2e41d24f0f93"
+				},
+				"lightmap.jpg": {
+					"bytes": 116301,
+					"sha256": "b6955cd3b6e2a010ba0359b5fb71472dcab42eb70798beb8895951a8bf51a7ae"
+				},
+				"object.a3d": {
+					"bytes": 10088,
+					"sha256": "147048a3f92bf18c6b10678155baefa8255e6551757dbfbd03894f6f7f966ff8"
+				}
+			},
+			"triangles": 112,
+			"vertices": 206
+		},
+		{
+			"bytes": 573836,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/dictator/m3/object.glb",
+			"part": "hulls/dictator/m3",
+			"sha256": "50dadfc75cbcc4c8fea1772441b8695f8b795af19c0d89d73c21a12ca0014b0b",
+			"source": "<local>/protlvk-bin-main/data/hulls/dictator/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 139145,
+					"sha256": "a33cf339666516579157d99e7b58a9d8ef8e8c66aaf50422cc4538ef5d124a24"
+				},
+				"lightmap.jpg": {
+					"bytes": 87535,
+					"sha256": "a24a35182cf80bcf5ce4a253438da44d1ca5df50d9d15c086a0592101270da18"
+				},
+				"object.a3d": {
+					"bytes": 11024,
+					"sha256": "21d759bf5d5ae3223624e51126ca0d966e1d51efe6e4155565c04bb04fcba1c9"
+				}
+			},
+			"triangles": 136,
+			"vertices": 224
+		},
+		{
+			"bytes": 425088,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/titan/m0/object.glb",
+			"part": "hulls/titan/m0",
+			"sha256": "df1a3741b3442fc1b245fd3f54052872c3d5d7a11612bbcc5b012ed0f1a864ea",
+			"source": "<local>/protlvk-bin-main/data/hulls/titan/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 76622,
+					"sha256": "2467b08166ea62d04925d17d7dc16deb774d10749c2191ea2ab63e462c090b1b"
+				},
+				"lightmap.jpg": {
+					"bytes": 89977,
+					"sha256": "520e68ccdfd39ae38c6da6eccd7d0b376a0aa0c7581c8422ab451871539b3790"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 466984,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/titan/m1/object.glb",
+			"part": "hulls/titan/m1",
+			"sha256": "dc1fd3039abf058238eff027cf07229424140ed1e8e429585420d03584829058",
+			"source": "<local>/protlvk-bin-main/data/hulls/titan/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 101545,
+					"sha256": "92d590319da951d4dd5ddb5d34a136232f7c3dfb7373876cd3042442f4428168"
+				},
+				"lightmap.jpg": {
+					"bytes": 89716,
+					"sha256": "48301daedf2c32438c19dc79f115edff09e0882ff35c6d392f2cb45a6cc1d4d5"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 503072,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/titan/m2/object.glb",
+			"part": "hulls/titan/m2",
+			"sha256": "04b81a27dc1c5b51a79e9c1eb0f51ee1d0eb00e412b4946155f293b5645cc5bd",
+			"source": "<local>/protlvk-bin-main/data/hulls/titan/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 118110,
+					"sha256": "0e1c20f1c0669fa4958b9ea58739019ba2c78120c903020e53811c3be0a118cc"
+				},
+				"lightmap.jpg": {
+					"bytes": 91690,
+					"sha256": "beef23453f7733f83f4f71a1b48e5fbfbde2fbf0459935a7767fe8a78971dbb0"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 506176,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/titan/m3/object.glb",
+			"part": "hulls/titan/m3",
+			"sha256": "c8c2296814301c51549523416d93b00cbba32a0ae28e7bc5c2737221174b779b",
+			"source": "<local>/protlvk-bin-main/data/hulls/titan/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 116822,
+					"sha256": "a4af74f4607c19e325fbe3250a3d32c9045e678eb768a64eb0530a3493c0297f"
+				},
+				"lightmap.jpg": {
+					"bytes": 92502,
+					"sha256": "510203f129434859bad6cde692023297dc0200a54c93358cf09616ee8abed1ee"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 574028,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/mammoth/m0/object.glb",
+			"part": "hulls/mammoth/m0",
+			"sha256": "2b41b4837b2f8c450f5e2ed2abf4778a3cc2fa94b347f441c30353078046ea5e",
+			"source": "<local>/protlvk-bin-main/data/hulls/mammoth/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 96823,
+					"sha256": "e9eb5b6b2de003ce775f6099d23e328bd66d889df768f1ba96661ca5864ff4f1"
+				},
+				"lightmap.jpg": {
+					"bytes": 120143,
+					"sha256": "048cfe8b54cea74dbfca551869349e4ad1292db5cbd4217b2bd701628d67ef47"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 699848,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/mammoth/m1/object.glb",
+			"part": "hulls/mammoth/m1",
+			"sha256": "a3de833f61c187d6fa3e5185e6737e9e770225b480bf36528c9a6b8425af5f27",
+			"source": "<local>/protlvk-bin-main/data/hulls/mammoth/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 157800,
+					"sha256": "4ae9db1fb1c7a52162b1fc78f0fbf9fc40fd92dcfbca4108f7337c7f4587cd97"
+				},
+				"lightmap.jpg": {
+					"bytes": 127661,
+					"sha256": "e9ae04ff4c5c2f2a8c8876859c39f01a954b1b9e5ba2abe7d768e804b72a0c04"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 702128,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/mammoth/m2/object.glb",
+			"part": "hulls/mammoth/m2",
+			"sha256": "d96430a5b8192707e986a88c23f60d3d29915e0b954bef0f245295c4a3e7febe",
+			"source": "<local>/protlvk-bin-main/data/hulls/mammoth/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 155404,
+					"sha256": "775dd47b6a70dfcdefa183bc5c3035417863456357fe8453335d3701a4f01e4d"
+				},
+				"lightmap.jpg": {
+					"bytes": 128144,
+					"sha256": "21046b8d2bc86e4f0b980486563eaf2f4b25689528f113263d7a30d62578d624"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 725504,
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/hulls/mammoth/m3/object.glb",
+			"part": "hulls/mammoth/m3",
+			"sha256": "fbae5e039d8009212dc836f08c947eddf9c53bfe6faab74a701f59209a97af5e",
+			"source": "<local>/protlvk-bin-main/data/hulls/mammoth/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 166382,
+					"sha256": "a2609257c5d76fba573a8e84379c01d8023e6c5453aead7bc3cdd1989b153883"
+				},
+				"lightmap.jpg": {
+					"bytes": 130659,
+					"sha256": "7378d833849bd17e9d983f9a7daab33e57e182521527dcfc539bd6d61b55f47b"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 79972,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/smoky/m0/object.glb",
+			"part": "turrets/smoky/m0",
+			"sha256": "716ef0011a8a297805641b6ab8c7dedd1739ec99e6350fbb461e35fd9b0695c6",
+			"source": "<local>/protlvk-bin-main/data/turrets/smoky/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 5067,
+					"sha256": "f7e2f70baa614ac69de69f03f1aab107a3d3faf757326348ec8340fb660b35c4"
+				},
+				"lightmap.jpg": {
+					"bytes": 21101,
+					"sha256": "066b0e624e23593d07850bd7a8cc2151ae0f2bb9f48eebd5546f48482735377c"
+				},
+				"object.a3d": {
+					"bytes": 6892,
+					"sha256": "db565519b5414460f0c9a465f599aa27fbbde74dd27d1117b7562845ab45810e"
+				}
+			},
+			"triangles": 60,
+			"vertices": 82
+		},
+		{
+			"bytes": 99800,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/smoky/m1/object.glb",
+			"part": "turrets/smoky/m1",
+			"sha256": "01ea6df93567eae75d35e8daec6728a517c8ba0bf38cbcac7c6be70fb0a17217",
+			"source": "<local>/protlvk-bin-main/data/turrets/smoky/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 22854,
+					"sha256": "979bdfb8395308e63f9e36a08e12fb461afb470044d70874e7d434f766992b6c"
+				},
+				"lightmap.jpg": {
+					"bytes": 21105,
+					"sha256": "e49c5f057b54a77fa6364f092e0d954712ba45860ecad035ea8fbecc488d8d7e"
+				},
+				"object.a3d": {
+					"bytes": 6892,
+					"sha256": "db565519b5414460f0c9a465f599aa27fbbde74dd27d1117b7562845ab45810e"
+				}
+			},
+			"triangles": 60,
+			"vertices": 82
+		},
+		{
+			"bytes": 111728,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/smoky/m2/object.glb",
+			"part": "turrets/smoky/m2",
+			"sha256": "0dde15b85a3242df903bd3cc0bdab44f5e7c973ddd3120420032bb2095acde49",
+			"source": "<local>/protlvk-bin-main/data/turrets/smoky/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 28320,
+					"sha256": "c89f5a15a0a32ac80711c9cf27b8bdd11b96ad1e7c9e4d9ed05ee697d32af4bc"
+				},
+				"lightmap.jpg": {
+					"bytes": 23730,
+					"sha256": "e2847335e806dbf90e61c80c447fe4945e454019f41e3e797f25e573a56cd297"
+				},
+				"object.a3d": {
+					"bytes": 9600,
+					"sha256": "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0"
+				}
+			},
+			"triangles": 80,
+			"vertices": 112
+		},
+		{
+			"bytes": 109008,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/smoky/m3/object.glb",
+			"part": "turrets/smoky/m3",
+			"sha256": "22143fe1b3907e28976c86c785ca2fb863b615c6c9c9101d2ac4d29bd52db923",
+			"source": "<local>/protlvk-bin-main/data/turrets/smoky/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 27206,
+					"sha256": "624270a893fce62fdd3aa7612bb776354858c4cb6bedbeac00ca691e14f224f1"
+				},
+				"lightmap.jpg": {
+					"bytes": 23144,
+					"sha256": "d9c9c86aa58db08f6bb6f14db8cc34c17f21b007849e101a4e3b8b2a50636bb0"
+				},
+				"object.a3d": {
+					"bytes": 9600,
+					"sha256": "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0"
+				}
+			},
+			"triangles": 80,
+			"vertices": 112
+		},
+		{
+			"bytes": 121980,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/flamethrower/m0/object.glb",
+			"part": "turrets/flamethrower/m0",
+			"sha256": "7a2d8884fd28c897f7c085708c7e1f01aeb83c3ef9af77d158505e24210f3ce8",
+			"source": "<local>/protlvk-bin-main/data/turrets/flamethrower/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 11590,
+					"sha256": "6dfb44b76b24554391e877db3984f7e9658ef86654329b4996838dc05c8e3c86"
+				},
+				"lightmap.jpg": {
+					"bytes": 31444,
+					"sha256": "7479c66a5073f599975bfb70ee481670e082efe32e736c513e88af5bba0efdf6"
+				},
+				"object.a3d": {
+					"bytes": 8576,
+					"sha256": "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78"
+				}
+			},
+			"triangles": 70,
+			"vertices": 119
+		},
+		{
+			"bytes": 152572,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/flamethrower/m1/object.glb",
+			"part": "turrets/flamethrower/m1",
+			"sha256": "360fd830ebb5b1c77ca81c7522bb8c67fe20e0c8f0c3852a711c7239fbfc6e8a",
+			"source": "<local>/protlvk-bin-main/data/turrets/flamethrower/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 41089,
+					"sha256": "26f6503a13d1179c9359268d02def7c6ab401a1bb7871ee8487f946eeef38b5e"
+				},
+				"lightmap.jpg": {
+					"bytes": 30563,
+					"sha256": "d1e333a2c70f9ed0b45af0a7a9e497158549986bae31e562a4d62675df340d8a"
+				},
+				"object.a3d": {
+					"bytes": 8576,
+					"sha256": "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78"
+				}
+			},
+			"triangles": 70,
+			"vertices": 119
+		},
+		{
+			"bytes": 148944,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/flamethrower/m2/object.glb",
+			"part": "turrets/flamethrower/m2",
+			"sha256": "73550254b5d4c22e4517e20eb4dfecb5895584f532ce8a7814f88b8e6b6d3286",
+			"source": "<local>/protlvk-bin-main/data/turrets/flamethrower/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 36600,
+					"sha256": "213875a52dbee3ad5dfeaadb3c225290df84ea0d65f22a2695e69229dcb037e0"
+				},
+				"lightmap.jpg": {
+					"bytes": 31415,
+					"sha256": "b4ede15514cc2ee2ec29b06089a7a7b845cdb71c4eff51409cfde1436585ff83"
+				},
+				"object.a3d": {
+					"bytes": 8576,
+					"sha256": "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78"
+				}
+			},
+			"triangles": 70,
+			"vertices": 119
+		},
+		{
+			"bytes": 165888,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/flamethrower/m3/object.glb",
+			"part": "turrets/flamethrower/m3",
+			"sha256": "0887bee86548b9ee394a5d59a027bd422ff7e8b9d4149337dbb02fc241238e80",
+			"source": "<local>/protlvk-bin-main/data/turrets/flamethrower/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 39230,
+					"sha256": "7a467510d6541ec2b3ec0d000e504bacdf7a8b580961661f9e2fa23bac29d38d"
+				},
+				"lightmap.jpg": {
+					"bytes": 35596,
+					"sha256": "359803beaf7df56574259d0d73ef1b3eb8cc2eb1adf828969ba9b9120cf38b09"
+				},
+				"object.a3d": {
+					"bytes": 10476,
+					"sha256": "169a0810b1e6762c4f1b0ac83e007be5bc42e1662a78f4681c02eafeca9f61ca"
+				}
+			},
+			"triangles": 86,
+			"vertices": 160
+		},
+		{
+			"bytes": 149316,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/twins/m0/object.glb",
+			"part": "turrets/twins/m0",
+			"sha256": "3dc42d7576a23eea703752c301b1f782ee6698271fb62e7c0109fc92e9ec6a6d",
+			"source": "<local>/protlvk-bin-main/data/turrets/twins/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 13618,
+					"sha256": "ef0647b5eab7bf4a4b6ad8f16c74ee8715930362e3782402b8f25d7557057006"
+				},
+				"lightmap.jpg": {
+					"bytes": 39027,
+					"sha256": "cc7d4acb250d2c47e7a65470f70f43cbb655a447a34fd8ae2c355083fb4b2f92"
+				},
+				"object.a3d": {
+					"bytes": 10876,
+					"sha256": "24437da8aca4fa3ed1eac8e39a096ec0972b84a274e7f3d672e87a59dffd6f2a"
+				}
+			},
+			"triangles": 108,
+			"vertices": 136
+		},
+		{
+			"bytes": 174608,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/twins/m1/object.glb",
+			"part": "turrets/twins/m1",
+			"sha256": "172095c43f1adbe4582f7df965d4f5245a1116c7a006c561f188e112cc39a937",
+			"source": "<local>/protlvk-bin-main/data/turrets/twins/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 38241,
+					"sha256": "e8b885c9a5cc19561696b23850621027c72b95c040d1e74ccc08cb4e4f0211bb"
+				},
+				"lightmap.jpg": {
+					"bytes": 38577,
+					"sha256": "09bf8b7946200356992b6ec7a4b1f041e846d40f744aa3af2c35b9235132b9fd"
+				},
+				"object.a3d": {
+					"bytes": 10876,
+					"sha256": "24437da8aca4fa3ed1eac8e39a096ec0972b84a274e7f3d672e87a59dffd6f2a"
+				}
+			},
+			"triangles": 108,
+			"vertices": 136
+		},
+		{
+			"bytes": 171160,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/twins/m2/object.glb",
+			"part": "turrets/twins/m2",
+			"sha256": "8e81f96471abf9f9d463aad1143f9b922846cd84726ef69769f5b4baf8688734",
+			"source": "<local>/protlvk-bin-main/data/turrets/twins/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 42501,
+					"sha256": "b32f3c59a6af4d4c3b5ae5ae407c390bdab2fa6adb07a048dca57226527de7f7"
+				},
+				"lightmap.jpg": {
+					"bytes": 36889,
+					"sha256": "525a8b5ae53cf62082f25e4242945db19c60daca2b9ea9f9995cf912b5d9e1b1"
+				},
+				"object.a3d": {
+					"bytes": 11740,
+					"sha256": "bc3ed16cd747665bf46f8f53ba62c31aa3ee5c5595301c70ba57d2b389728735"
+				}
+			},
+			"triangles": 120,
+			"vertices": 154
+		},
+		{
+			"bytes": 189456,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/twins/m3/object.glb",
+			"part": "turrets/twins/m3",
+			"sha256": "22aab1a85f7df06e85927c2c714080c1db819daab5027816b8547bbe54175a87",
+			"source": "<local>/protlvk-bin-main/data/turrets/twins/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 48318,
+					"sha256": "6758f1e6df04c9b5ce1ffdf5cc7f7974c5cddf80b8a21fb36f9b31a5c873e91a"
+				},
+				"lightmap.jpg": {
+					"bytes": 40315,
+					"sha256": "1bb3a4bad69a78d28b136e0a8966b3b9b903f9812a5929f367a21bea892cdf40"
+				},
+				"object.a3d": {
+					"bytes": 13832,
+					"sha256": "fb86f672ab6f9dde15c21a80c44bd09d54fe04919a6d80bc5faf27a5130669ea"
+				}
+			},
+			"triangles": 144,
+			"vertices": 198
+		},
+		{
+			"bytes": 117932,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/railgun/m0/object.glb",
+			"part": "turrets/railgun/m0",
+			"sha256": "4bf67d935bfd63216a208bf59c41032e84ad8ba9d4b7b5d66af5c91fb0de60f6",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 5072,
+					"sha256": "08d5a26a82dd3c3374af3539e476d4c3e3fe649ac506e00ea9820a53e53de26d"
+				},
+				"lightmap.jpg": {
+					"bytes": 33027,
+					"sha256": "767ce9500d3bfd82c3ad27026f698a84f5e33ebd33d0ffd69272dd1bbca97137"
+				},
+				"object.a3d": {
+					"bytes": 9860,
+					"sha256": "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff"
+				}
+			},
+			"triangles": 80,
+			"vertices": 118
+		},
+		{
+			"bytes": 146980,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/railgun/m1/object.glb",
+			"part": "turrets/railgun/m1",
+			"sha256": "67317f0ec455d8b7e4fc14952070db2cbdbd6a0f87dfc7fbcde49b26d5165045",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 33303,
+					"sha256": "88288d0a8eb2141bc316bf698a542e05329a1e387f48d406920d35f6c1aa789d"
+				},
+				"lightmap.jpg": {
+					"bytes": 32455,
+					"sha256": "a9d14681528faaaeb8e34d6149651aae3e0e1ec86e22fa2eb0f34995cb79aa89"
+				},
+				"object.a3d": {
+					"bytes": 9860,
+					"sha256": "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff"
+				}
+			},
+			"triangles": 80,
+			"vertices": 118
+		},
+		{
+			"bytes": 145916,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/railgun/m2/object.glb",
+			"part": "turrets/railgun/m2",
+			"sha256": "c8f0418a5282b14c52fe8be1d7c62e8bbc7ce85b8176fd39500a61652e0e20f4",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 32986,
+					"sha256": "e078b9c799b812c95c2e189c3f257fc61a9f076eba7bd7344f4e9638f37f9b5f"
+				},
+				"lightmap.jpg": {
+					"bytes": 33145,
+					"sha256": "e251cb01b824dd4d61cd1b8f273e1d36930ad8340144852ff7abded1ecd8b6bf"
+				},
+				"object.a3d": {
+					"bytes": 9860,
+					"sha256": "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff"
+				}
+			},
+			"triangles": 80,
+			"vertices": 118
+		},
+		{
+			"bytes": 147608,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/railgun/m3/object.glb",
+			"part": "turrets/railgun/m3",
+			"sha256": "d67015d517222de542bcd5f8f433409004d34550339b036c9455406ed477bfa3",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 30863,
+					"sha256": "7c29e599ee681d3b77a78a8eccfaaf4856a99c46b84442934add22364839a9f5"
+				},
+				"lightmap.jpg": {
+					"bytes": 32848,
+					"sha256": "e3fd82ee5b69617a49b6628949611d417c22212ea33b61870e019da8d779bff3"
+				},
+				"object.a3d": {
+					"bytes": 12116,
+					"sha256": "3908e920e3e84097a5afe6efc1daa1c152847a1dfcb886a8999e8ce12a782509"
+				}
+			},
+			"triangles": 104,
+			"vertices": 166
+		},
+		{
+			"bytes": 102848,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/isida/m0/object.glb",
+			"part": "turrets/isida/m0",
+			"sha256": "b59618ed8a027a6e3673479d13a08235586ed40fa2c27006889682d68586d817",
+			"source": "<local>/protlvk-bin-main/data/turrets/isida/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 10368,
+					"sha256": "82d7de7bff7a3e6276d2db6dc6e2672430388be711264d620ab78741e6812df6"
+				},
+				"lightmap.jpg": {
+					"bytes": 25095,
+					"sha256": "5bf3811d254cdf6c984308a63e9d8c6e0c07f9a680bfd97443847ffc1628b8f8"
+				},
+				"object.a3d": {
+					"bytes": 11556,
+					"sha256": "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce"
+				}
+			},
+			"triangles": 84,
+			"vertices": 128
+		},
+		{
+			"bytes": 134528,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/isida/m1/object.glb",
+			"part": "turrets/isida/m1",
+			"sha256": "d28fd50975df8563959f3e4f180e7ff4eb7da2d321cad9789c654b72f772e5e4",
+			"source": "<local>/protlvk-bin-main/data/turrets/isida/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 39100,
+					"sha256": "e2e4b098f924971f567989d24ca995c6e88de3cd1dbc23703a5b7b6230044de8"
+				},
+				"lightmap.jpg": {
+					"bytes": 25224,
+					"sha256": "b82c64b25e923fdb28be782cc0b69d3d3fb4d95ef6179ffa5ef903222e67e0a8"
+				},
+				"object.a3d": {
+					"bytes": 11556,
+					"sha256": "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce"
+				}
+			},
+			"triangles": 84,
+			"vertices": 128
+		},
+		{
+			"bytes": 139616,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/isida/m2/object.glb",
+			"part": "turrets/isida/m2",
+			"sha256": "49998dffdba038c19bd7084a289160e072a79fa83165decce84874d7f47882ff",
+			"source": "<local>/protlvk-bin-main/data/turrets/isida/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 41216,
+					"sha256": "7aaace16f0e52e9c6de9410a4fd71bc935e73aa4a8f63eabeaaebfe1e59bc6e2"
+				},
+				"lightmap.jpg": {
+					"bytes": 25941,
+					"sha256": "16f81df3c9b5a5d0db8bcc6bff8e9f43260f3234ba6d584d5ac1f97d87c9ab65"
+				},
+				"object.a3d": {
+					"bytes": 11556,
+					"sha256": "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce"
+				}
+			},
+			"triangles": 84,
+			"vertices": 128
+		},
+		{
+			"bytes": 138412,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/isida/m3/object.glb",
+			"part": "turrets/isida/m3",
+			"sha256": "b7579e316ed04504c7cb25ab0626b1891564168c204dd6fda563c95368845939",
+			"source": "<local>/protlvk-bin-main/data/turrets/isida/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 37946,
+					"sha256": "9b0b5504ca49cf6e87e76b883cc4425176a1886e845cacdde91c070d01165ab9"
+				},
+				"lightmap.jpg": {
+					"bytes": 27300,
+					"sha256": "155b57b685bb17792356de16c51ea20d70658317c33d81887fa5fc561326b7eb"
+				},
+				"object.a3d": {
+					"bytes": 11556,
+					"sha256": "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce"
+				}
+			},
+			"triangles": 84,
+			"vertices": 128
+		},
+		{
+			"bytes": 99700,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/thunder/m0/object.glb",
+			"part": "turrets/thunder/m0",
+			"sha256": "7a7c7fc7754d2d266be942c3de00991491c4fcbb73769c916bc96c93cd620943",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 3601,
+					"sha256": "58758eb0b6f5028b38ad5680b4c04254394dc052138164b562891439e9b4ebd8"
+				},
+				"lightmap.jpg": {
+					"bytes": 26680,
+					"sha256": "cd020904104cdc9974d27bc22a57fe6d248a96ad6d5e3f617c4527467b50de56"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 115808,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/thunder/m1/object.glb",
+			"part": "turrets/thunder/m1",
+			"sha256": "19a2da098f7de0abc3153e90834ab3a44158f6d22138339af7589edace6c3668",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 19678,
+					"sha256": "c092114ba59f56f0d446b4d9c0f0d169ad3da01e54b6621d76ba3d6befceaa31"
+				},
+				"lightmap.jpg": {
+					"bytes": 26407,
+					"sha256": "1a2be82b96089416d4e9f68f98dde8040b1137776fa70c94c6404aca05ba4f6a"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 117348,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/thunder/m2/object.glb",
+			"part": "turrets/thunder/m2",
+			"sha256": "820b65bf16e8b62d9d8739427edb26f62850dbb340c35a184da5d448ae1ee709",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 21794,
+					"sha256": "dcb3f0e77d3b98279e4b79f5e9421623fddedb3be7047f29cf8d5331e36a4165"
+				},
+				"lightmap.jpg": {
+					"bytes": 26284,
+					"sha256": "0bb998a27ead9138e3a6c67f195f08837173b6a7cf0d8c0fa306003bccdc8ad7"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 116696,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/thunder/m3/object.glb",
+			"part": "turrets/thunder/m3",
+			"sha256": "139a4c5595a516272c18cb4936b2c61014a9b0c5d386f7356f17b261ca61c2a1",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 22707,
+					"sha256": "f2a7551a5a87c3e982c355af0288788fbf676cd8008a8fcf3909558202ee30ee"
+				},
+				"lightmap.jpg": {
+					"bytes": 26012,
+					"sha256": "ac98a7f7b6fefc530800fe571556eae94227d9037ef3316eec86a700791d46a6"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 180524,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/hammer/m0/object.glb",
+			"part": "turrets/hammer/m0",
+			"sha256": "b044466336259b1d286a8238e55bce9605c2367bfe55be0a8a142aec04bc49e2",
+			"source": "<local>/protlvk-bin-main/data/turrets/hammer/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 25380,
+					"sha256": "d9ced59385d6924543a1f5476c04e96b161be84f0ca572203df60ecacd8e3567"
+				},
+				"lightmap.jpg": {
+					"bytes": 47703,
+					"sha256": "aec47eb0be09a2d29bbd579530503902ec0770bf7296d7de227e9c6c46f975ac"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 201504,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/hammer/m1/object.glb",
+			"part": "turrets/hammer/m1",
+			"sha256": "d1b843a01e1a1824d5a97e15992fadad6171f05ce6338ef322421ee42cc09fc4",
+			"source": "<local>/protlvk-bin-main/data/turrets/hammer/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 45904,
+					"sha256": "13cd735a548f695e9b89c0d0ae319de3145c9c0fd8cc04abacac760a632b651a"
+				},
+				"lightmap.jpg": {
+					"bytes": 48853,
+					"sha256": "5e7aebafc1b5c6382a69592a7a6011b63942417d14e96e01b7995720f65b17d0"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 204748,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/hammer/m2/object.glb",
+			"part": "turrets/hammer/m2",
+			"sha256": "94fc139c023fed5e6798df72570104549df1be9deda01aaea484efe0f189250b",
+			"source": "<local>/protlvk-bin-main/data/turrets/hammer/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 46259,
+					"sha256": "ff6424fd1a45ee3e2a793aa1eccc411255f02d3de6bf481aeba66ef07d67ee02"
+				},
+				"lightmap.jpg": {
+					"bytes": 48134,
+					"sha256": "5ecf9a9d328f67a6335b1e5f338ec37bff2c34c13033ebc583519ab2d5bde2be"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 209772,
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/hammer/m3/object.glb",
+			"part": "turrets/hammer/m3",
+			"sha256": "bffd0c3970e958232bbfc95271021bf51c5d6e7460f4a42fca9cce1789744929",
+			"source": "<local>/protlvk-bin-main/data/turrets/hammer/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 55266,
+					"sha256": "36f78057766d406e9005390636135b1386c1f4e81f643050e5f1298c5b93eb8f"
+				},
+				"lightmap.jpg": {
+					"bytes": 45153,
+					"sha256": "3e361474c27097a86252862735c486d29377edb1853114fcfef2ce5b3c76d472"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 98596,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/freeze/m0/object.glb",
+			"part": "turrets/freeze/m0",
+			"sha256": "f28b18417893288e0986e4394fdccbf9d9221ee6b902adcf089a6ab0da5695f0",
+			"source": "<local>/protlvk-bin-main/data/turrets/freeze/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 3307,
+					"sha256": "85cc784c48419cd8f8b183d007c374aa7a2ec991b340f16854f4ff89899e6dd7"
+				},
+				"lightmap.jpg": {
+					"bytes": 25451,
+					"sha256": "d030e4b9a4b50314ce3c31958ff33757466ee25fb340c41bf1dd6ef7ce24d78f"
+				},
+				"object.a3d": {
+					"bytes": 13712,
+					"sha256": "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c"
+				}
+			},
+			"triangles": 102,
+			"vertices": 173
+		},
+		{
+			"bytes": 134620,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/freeze/m1/object.glb",
+			"part": "turrets/freeze/m1",
+			"sha256": "c77bc4cd13defb0f5f0aae56e46280388768464ac708a6a406a9722399256a3d",
+			"source": "<local>/protlvk-bin-main/data/turrets/freeze/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 38624,
+					"sha256": "6bd36cdf27c9a0c5d5eb32dd81c4c59741d8b826aab6d2002b35a6750226f436"
+				},
+				"lightmap.jpg": {
+					"bytes": 25612,
+					"sha256": "84467e60ea1e5f42769ffa5cfb6042eb8b9c1ea6097537977453763e310fe24b"
+				},
+				"object.a3d": {
+					"bytes": 13712,
+					"sha256": "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c"
+				}
+			},
+			"triangles": 102,
+			"vertices": 173
+		},
+		{
+			"bytes": 128440,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/freeze/m2/object.glb",
+			"part": "turrets/freeze/m2",
+			"sha256": "9b2c219dc35e52c3af6d4a3eb8d0c575f64fc813f18edadf27b942c55e8433e7",
+			"source": "<local>/protlvk-bin-main/data/turrets/freeze/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 33346,
+					"sha256": "bfae6c19e3fe0c0e0fbc55589d56f3536b4a498a72867e190d9108f9ffbe7329"
+				},
+				"lightmap.jpg": {
+					"bytes": 25324,
+					"sha256": "d52e955ef4d6c7f76566e9235d093ad59342e82ebb4c3ef5965820a7c501c548"
+				},
+				"object.a3d": {
+					"bytes": 13712,
+					"sha256": "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c"
+				}
+			},
+			"triangles": 102,
+			"vertices": 173
+		},
+		{
+			"bytes": 127704,
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/freeze/m3/object.glb",
+			"part": "turrets/freeze/m3",
+			"sha256": "0959090fd28e770bc6578c5eb0a07d03be1984fbea18fd9b5db27333cda4802a",
+			"source": "<local>/protlvk-bin-main/data/turrets/freeze/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 32440,
+					"sha256": "e4ed135df97f162853bf28c8340fada8c8d6009a5a6ffc26f347421bd211da96"
+				},
+				"lightmap.jpg": {
+					"bytes": 25443,
+					"sha256": "9de17582d35fee40fee8d4fc003c76bae6d11a3d2a4de3d753052d4c81deebd9"
+				},
+				"object.a3d": {
+					"bytes": 13712,
+					"sha256": "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c"
+				}
+			},
+			"triangles": 102,
+			"vertices": 173
+		},
+		{
+			"bytes": 130828,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/ricochet/m0/object.glb",
+			"part": "turrets/ricochet/m0",
+			"sha256": "61c7b36e06004f905ecc2c95c21005ad1bf89e753353f0811f83ed40c8436067",
+			"source": "<local>/protlvk-bin-main/data/turrets/ricochet/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 17031,
+					"sha256": "c9ba97ddf4a5d709b8b64b2969dbe3d127f7c776de0c290638ede7eaa83b7e8d"
+				},
+				"lightmap.jpg": {
+					"bytes": 32578,
+					"sha256": "3f4c98706e8661f8500c9be582ef942c292a90b99b32a959a6b87824dd98f803"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 143612,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/ricochet/m1/object.glb",
+			"part": "turrets/ricochet/m1",
+			"sha256": "342a24346fffcbee6d50f51fdb3cd408f6d863ddd4483d7edcb8e1453c84c8af",
+			"source": "<local>/protlvk-bin-main/data/turrets/ricochet/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 28505,
+					"sha256": "32432c27890faea4997be007079d51c0e0b52ca4e4073fc4239f10f37052af70"
+				},
+				"lightmap.jpg": {
+					"bytes": 32564,
+					"sha256": "44b7375d356e34b1717f47877f3004f1e591adf5c2486a46a6c6be984b6e03a6"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 155596,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/ricochet/m2/object.glb",
+			"part": "turrets/ricochet/m2",
+			"sha256": "74a264edf7d9cb600f536d24dd6b7871c4499b87c93c5409e8b6da7d61c68938",
+			"source": "<local>/protlvk-bin-main/data/turrets/ricochet/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 40375,
+					"sha256": "e64357fd99e4401b737e0c7e401da72300fc2018b21691b9056ffc03c0ddd1a3"
+				},
+				"lightmap.jpg": {
+					"bytes": 33174,
+					"sha256": "60432d3d4c651670298c0cc2814d54389a1cb95c0b9839ae16513002ca2a64d4"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 148912,
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/ricochet/m3/object.glb",
+			"part": "turrets/ricochet/m3",
+			"sha256": "1fa6f6caf7618eb4beb92ad7d97c0746e4d5304145b230a33eb61e51d78679ce",
+			"source": "<local>/protlvk-bin-main/data/turrets/ricochet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 38692,
+					"sha256": "6d1adfe36bfbe606b6c4a71a5cc7968639f8466481b1d3a13c26e94f61f3d3f9"
+				},
+				"lightmap.jpg": {
+					"bytes": 31599,
+					"sha256": "1d1e20fc835516c6cc4bc4993d0768a8b2d3a0599170f8b54f6d0cf8d9321820"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 296188,
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/shaft/m0/object.glb",
+			"part": "turrets/shaft/m0",
+			"sha256": "e94527d397a6c0dcc61e41b8c4161922d7913c489e3fa1cbb47266d27e19a8de",
+			"source": "<local>/protlvk-bin-main/data/turrets/shaft/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 30825,
+					"sha256": "5521f0e2139a8eabc412ebf042943869b9ca18d68830d99016d14f083ce16b42"
+				},
+				"lightmap.jpg": {
+					"bytes": 74039,
+					"sha256": "9985aa7688ce34294d3c7202e23b17c765d9476aa8a82390093404d77d6881be"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		},
+		{
+			"bytes": 308760,
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/shaft/m1/object.glb",
+			"part": "turrets/shaft/m1",
+			"sha256": "af4faea7e37ee943b455d19ed6470d416535934dd719aed99a049d06c0fbe1d5",
+			"source": "<local>/protlvk-bin-main/data/turrets/shaft/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 47153,
+					"sha256": "b6baf715ae31f7bbbc12f12eeb350c1f513676e6309a8c4704b706e8de435b40"
+				},
+				"lightmap.jpg": {
+					"bytes": 72881,
+					"sha256": "a7203babb6bb0d1d801a911fe29f5775f96031c7edcda637eba929acd6645a03"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		},
+		{
+			"bytes": 353804,
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/shaft/m2/object.glb",
+			"part": "turrets/shaft/m2",
+			"sha256": "9d2a290ffbd88d17d5df3d375f0dfc806c6e347f3583999a362042419bc66f30",
+			"source": "<local>/protlvk-bin-main/data/turrets/shaft/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 83344,
+					"sha256": "824f54e311346841a8425c4be9274114008e3b72aa71e4f79f2618e1b36c91e2"
+				},
+				"lightmap.jpg": {
+					"bytes": 74879,
+					"sha256": "72f2ae0d10a6e4e0d8c5bf54f0a9d683ea8a48e9de02bf12f3fd65b4b23a525d"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		},
+		{
+			"bytes": 357440,
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/shaft/m3/object.glb",
+			"part": "turrets/shaft/m3",
+			"sha256": "9e1b549f783e60d251332255c2bb6f248cc906c4cb79cfdc7599a65c2752191d",
+			"source": "<local>/protlvk-bin-main/data/turrets/shaft/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 91160,
+					"sha256": "3b2b0366b2bf3abfd9b78b6968f8b2369b1272f8ec0070c61893b86165465d3d"
+				},
+				"lightmap.jpg": {
+					"bytes": 73378,
+					"sha256": "c86ea8532f00dc115dbaaa8d2d65227af5d36c81ce2ec568cd2b71a9ecff7a92"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		},
+		{
+			"bytes": 202740,
+			"markers": 4,
+			"meshes": 2,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/vulcan/m0/object.glb",
+			"part": "turrets/vulcan/m0",
+			"sha256": "52fced1622e3bc55406aecf40a1deffa5056dbe46edfe634e635fddcaa690b25",
+			"source": "<local>/protlvk-bin-main/data/turrets/vulcan/m0/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 31668,
+					"sha256": "038a3055211353128812e1fac474fa88ee3e92f408cb7ec2602536ed1168930c"
+				},
+				"lightmap.jpg": {
+					"bytes": 49439,
+					"sha256": "1825fc9a2d4730989e9ad57af3335d1df5548a604381188c998506dd9800c53c"
+				},
+				"object.a3d": {
+					"bytes": 29364,
+					"sha256": "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d"
+				}
+			},
+			"triangles": 328,
+			"vertices": 551
+		},
+		{
+			"bytes": 231572,
+			"markers": 4,
+			"meshes": 2,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/vulcan/m1/object.glb",
+			"part": "turrets/vulcan/m1",
+			"sha256": "eb9b05cc365e443e891293a3c01407dcd1c0eafb4a1ce7b6141c35410986fe51",
+			"source": "<local>/protlvk-bin-main/data/turrets/vulcan/m1/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 65672,
+					"sha256": "487ec8a992a3a91b4f84a295879538e2be67595b95d9cf11991044d199c02fd8"
+				},
+				"lightmap.jpg": {
+					"bytes": 45912,
+					"sha256": "bd62d1f17f4eb5f878b785874f8fcc6ac8962ef7750f984b287e811792ea893f"
+				},
+				"object.a3d": {
+					"bytes": 29364,
+					"sha256": "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d"
+				}
+			},
+			"triangles": 328,
+			"vertices": 551
+		},
+		{
+			"bytes": 219888,
+			"markers": 4,
+			"meshes": 2,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/vulcan/m2/object.glb",
+			"part": "turrets/vulcan/m2",
+			"sha256": "a0a32c47a72079cc35e04e7d20d4b1de70a9b1e7442f273f45fb95e848798a2f",
+			"source": "<local>/protlvk-bin-main/data/turrets/vulcan/m2/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 61399,
+					"sha256": "3b15fc074f965c3025cbb494802f8980888716c40d5c2c08741bcae20833e31b"
+				},
+				"lightmap.jpg": {
+					"bytes": 44515,
+					"sha256": "cf4af03e3adac3d6014c0ac427327e45de223c38b80f6bc7e558186444ecb350"
+				},
+				"object.a3d": {
+					"bytes": 29364,
+					"sha256": "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d"
+				}
+			},
+			"triangles": 328,
+			"vertices": 551
+		},
+		{
+			"bytes": 223164,
+			"markers": 4,
+			"meshes": 2,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/turrets/vulcan/m3/object.glb",
+			"part": "turrets/vulcan/m3",
+			"sha256": "6d0d65578d58b8d7638569e3604459da9b261cb06527fd2edeed75a97a3fe5a1",
+			"source": "<local>/protlvk-bin-main/data/turrets/vulcan/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 54005,
+					"sha256": "01b34763ce31529b01d93eae940d7bc19132f70ff6da8c43c82959964482c539"
+				},
+				"lightmap.jpg": {
+					"bytes": 61484,
+					"sha256": "7a11acf05504df189b4193af096a8e238c89b07fa56684a12ee652735e62de51"
+				},
+				"object.a3d": {
+					"bytes": 29364,
+					"sha256": "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d"
+				}
+			},
+			"triangles": 328,
+			"vertices": 551
+		},
+		{
+			"bytes": 688104,
+			"details_source": "TV/resourceserver-main/hull/waspxt/m0/details.png",
+			"geometry": "hulls/wasp/m3",
+			"item": "wasp",
+			"lightmap_source": "TV/resourceserver-main/hull/waspxt/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/wasp/wasp_xt/object.glb",
+			"part": "skins/hulls/wasp/wasp_xt",
+			"sha256": "d6b26529e56072d65de1483822d8075a913e37196953afc7a1d486f8afb0ad98",
+			"skin": "wasp_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/wasp/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 206591,
+					"sha256": "a3dede644677ba625358c496796c6fc1fb45e8878b359233de1d4e911a64a7ef"
+				},
+				"lightmap.jpg": {
+					"bytes": 107406,
+					"sha256": "2e64f2a2df1866b86bbc3a21b87859771de34674d40e1926a015540df7ae5f50"
+				},
+				"object.a3d": {
+					"bytes": 8720,
+					"sha256": "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf"
+				}
+			},
+			"triangles": 120,
+			"vertices": 174
+		},
+		{
+			"bytes": 655336,
+			"details_source": "RSCRES/static/original/1000018/1/details.png",
+			"geometry": "hulls/hornet/m3",
+			"item": "hornet",
+			"lightmap_source": "RSCRES/static/original/1000018/1/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/hornet/hornet_xt/object.glb",
+			"part": "skins/hulls/hornet/hornet_xt",
+			"sha256": "461639466b7882bcfe6ffe99db8ac35c965dd2781a4994df152d60a7fb0d5e7f",
+			"skin": "hornet_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 137882,
+					"sha256": "91e487be16cb36974ffcb0a926320767ddc3c03b5e2a97b94598bd7027cfcdb9"
+				},
+				"lightmap.jpg": {
+					"bytes": 106739,
+					"sha256": "49b4eb4191f15cbaa3370e29641e2c53256b0f3f1acd7c428dc862bec4aa323e"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 743916,
+			"details_source": "TL/models/hull_hunter_xt/hull.png",
+			"geometry": "hulls/hunter/m3",
+			"item": "hunter",
+			"lightmap_source": "TL/models/hull_hunter_xt/hull.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/hunter/hunter_xt/object.glb",
+			"part": "skins/hulls/hunter/hunter_xt",
+			"sha256": "16266fecb8dda08bbd3b4be0b9704381c75663b376a1088b6fb7a318c98c47dc",
+			"skin": "hunter_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/hunter/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 219814,
+					"sha256": "8a25d675fe53cf8c31f9a30c6685489263d40ed818e2a7b3d9c51450882ccbc5"
+				},
+				"lightmap.jpg": {
+					"bytes": 128216,
+					"sha256": "93a545196efc6eb571ea9674dda47e9bd7330b19218cc7548b73ffae52600004"
+				},
+				"object.a3d": {
+					"bytes": 7952,
+					"sha256": "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40"
+				}
+			},
+			"triangles": 108,
+			"vertices": 158
+		},
+		{
+			"bytes": 858156,
+			"details_source": "TV/resourceserver-main/hull/vikingxt/m0/details.png",
+			"geometry": "hulls/viking/m3",
+			"item": "viking",
+			"lightmap_source": "TV/resourceserver-main/hull/vikingxt/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/viking/viking_xt/object.glb",
+			"part": "skins/hulls/viking/viking_xt",
+			"sha256": "e24575e5b1a4023d8c7561c8b9e22480048129ab51e699157e261ae4685c7a07",
+			"skin": "viking_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 172957,
+					"sha256": "195044085d946f752653839c60469a43a7f17763906f83ae5a8a8310b8ebcd72"
+				},
+				"lightmap.jpg": {
+					"bytes": 332846,
+					"sha256": "349a96993a203caf596f5aadf41398e7a1a27824e5da3f94a298a32474dc1845"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 846648,
+			"details_source": "TV/resourceserver-main/hull/dictatorxt/m0/details.png",
+			"geometry": "hulls/dictator/m3",
+			"item": "dictator",
+			"lightmap_source": "TV/resourceserver-main/hull/dictatorxt/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/dictator/dictator_xt/object.glb",
+			"part": "skins/hulls/dictator/dictator_xt",
+			"sha256": "8a33f374cf000b3386ce5551c38a5f509d48ca845d31f0b80a577069d513fa5e",
+			"skin": "dictator_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/dictator/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 232915,
+					"sha256": "8e15cb7726f1e6e058e8a38ac774498cbde93940288f75cfd983b8f1ff4a81c8"
+				},
+				"lightmap.jpg": {
+					"bytes": 122353,
+					"sha256": "dd6dfd99d087b1788d872d8d133d942bd009daa353a734410853db45a64b58f2"
+				},
+				"object.a3d": {
+					"bytes": 11024,
+					"sha256": "21d759bf5d5ae3223624e51126ca0d966e1d51efe6e4155565c04bb04fcba1c9"
+				}
+			},
+			"triangles": 136,
+			"vertices": 224
+		},
+		{
+			"bytes": 647936,
+			"details_source": "TV/resourceserver-main/hull/titanxt/m0/details.png",
+			"geometry": "hulls/titan/m3",
+			"item": "titan",
+			"lightmap_source": "TV/resourceserver-main/hull/titanxt/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/titan/titan_xt/object.glb",
+			"part": "skins/hulls/titan/titan_xt",
+			"sha256": "90da7194bae7fba5e2ae155f885a7f655521ec0302033658c11bf1fe02fa0776",
+			"skin": "titan_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/titan/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 162202,
+					"sha256": "40b9df0cafd976c6e1a1743b0aae6d0a1ab2e5e6301461ea03741e2517be6d7b"
+				},
+				"lightmap.jpg": {
+					"bytes": 110785,
+					"sha256": "68571f5631b3d05cfe41e0c7720718edfa421316efc4a7e2bf144971b1a18fc3"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 724196,
+			"details_source": "TV/resourceserver-main/hull/mamontxt/m0/details.png",
+			"geometry": "hulls/mammoth/m3",
+			"item": "mammoth",
+			"lightmap_source": "TV/resourceserver-main/hull/mamontxt/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/mammoth/mammoth_xt/object.glb",
+			"part": "skins/hulls/mammoth/mammoth_xt",
+			"sha256": "599a4436dc6e3f8062c0ae41d4ddcfa92e7eb3d1eb002d1704ba8d0bb84a4ef9",
+			"skin": "mammoth_xt",
+			"source": "<local>/protlvk-bin-main/data/hulls/mammoth/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 222314,
+					"sha256": "f8f33e4c12dc1f631e15371998ca027c722365a4121afba49356651146111ae0"
+				},
+				"lightmap.jpg": {
+					"bytes": 38676,
+					"sha256": "d86065f79dbfb464002eb4a0aadb9c8ad46cba0b7ce8246ee64e3fdaa98ab55f"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 136112,
+			"details_source": "TV/resourceserver-main/turret/smokyxt/m3/details.png",
+			"geometry": "turrets/smoky/m3",
+			"item": "smoky",
+			"lightmap_source": "TV/resourceserver-main/turret/smokyxt/m3/lightmap.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/smoky/smoky_xt/object.glb",
+			"part": "skins/turrets/smoky/smoky_xt",
+			"sha256": "e6ecf8cbba0eca1c6e1042f629d83e6f57d8163dd4e62869af50be842aee4935",
+			"skin": "smoky_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/smoky/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 46080,
+					"sha256": "4aab3b3ca28531a61153cf7b6b4f50a907cb9e7d11064d706be89c6758570d94"
+				},
+				"lightmap.jpg": {
+					"bytes": 33184,
+					"sha256": "4bff9bb7cc5bd7570f1754645bf0a6065ab8fb28ad521f30f086c893496b4293"
+				},
+				"object.a3d": {
+					"bytes": 9600,
+					"sha256": "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0"
+				}
+			},
+			"triangles": 80,
+			"vertices": 112
+		},
+		{
+			"bytes": 271524,
+			"details_source": "TV/resourceserver-main/turret/flamethrowerxt/m0/details.png",
+			"geometry": "turrets/flamethrower/m3",
+			"item": "firebird",
+			"lightmap_source": "TV/resourceserver-main/turret/flamethrowerxt/m0/lightmap.jpg",
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/flamethrower/firebird_xt/object.glb",
+			"part": "skins/turrets/flamethrower/firebird_xt",
+			"sha256": "983268eb5dc4ea83217a28702e569f863fb91c24548be5b34db46c326e02898b",
+			"skin": "firebird_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/flamethrower/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 99181,
+					"sha256": "c86f39aa22be4df87f037abd52241caffc5507c446771839305c7e103fd81a5a"
+				},
+				"lightmap.jpg": {
+					"bytes": 78987,
+					"sha256": "f88be4773c4069948efef25a3ffff322295088aa062f1263229036decea32655"
+				},
+				"object.a3d": {
+					"bytes": 10476,
+					"sha256": "169a0810b1e6762c4f1b0ac83e007be5bc42e1662a78f4681c02eafeca9f61ca"
+				}
+			},
+			"triangles": 86,
+			"vertices": 160
+		},
+		{
+			"bytes": 230544,
+			"details_source": "TV/resourceserver-main/turret/twins_xt/m0/details.png",
+			"geometry": "turrets/twins/m3",
+			"item": "twins",
+			"lightmap_source": "TV/resourceserver-main/turret/twins_xt/m0/lightmap.jpg",
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/twins/twins_xt/object.glb",
+			"part": "skins/turrets/twins/twins_xt",
+			"sha256": "487a535a2f1ca671c1c39bceb9638084664f0a33b4fe52d573b12ac0e19a4ecf",
+			"skin": "twins_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/twins/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 84247,
+					"sha256": "6a28197957e419c4e87b0498cc28fc2c43186118b96e09ca3f041dc06b4c0dd6"
+				},
+				"lightmap.jpg": {
+					"bytes": 50135,
+					"sha256": "bf2ac8b8b2ff369f5fb545a2a280ceafb5ecf4aaee07b548ba6111196cd95fcb"
+				},
+				"object.a3d": {
+					"bytes": 13832,
+					"sha256": "fb86f672ab6f9dde15c21a80c44bd09d54fe04919a6d80bc5faf27a5130669ea"
+				}
+			},
+			"triangles": 144,
+			"vertices": 198
+		},
+		{
+			"bytes": 186968,
+			"details_source": "TL/models/turret_railgun_xt_m3/turret.png",
+			"geometry": "turrets/railgun/m3",
+			"item": "railgun",
+			"lightmap_source": "TL/models/turret_railgun_xt_m3/turret.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/railgun/railgun_xt/object.glb",
+			"part": "skins/turrets/railgun/railgun_xt",
+			"sha256": "7b784cfe2ba1f7e6323494012568777fa0e0178a15e577ef539cc9f33646e14d",
+			"skin": "railgun_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 64449,
+					"sha256": "56cb5d1cbd9109ceaf0877545d800806cb5477c6d870741e0d0ea94392d97c2b"
+				},
+				"lightmap.jpg": {
+					"bytes": 41333,
+					"sha256": "9787239e5e54fc197645dd4d8fbeea32be2111eeca98a0dc1b9efac3771b687f"
+				},
+				"object.a3d": {
+					"bytes": 12116,
+					"sha256": "3908e920e3e84097a5afe6efc1daa1c152847a1dfcb886a8999e8ce12a782509"
+				}
+			},
+			"triangles": 104,
+			"vertices": 166
+		},
+		{
+			"bytes": 167756,
+			"details_source": "TV/resourceserver-main/turret/isida/XT/details.png",
+			"geometry": "turrets/isida/m3",
+			"item": "isida",
+			"lightmap_source": "TV/resourceserver-main/turret/isida/XT/lightmap.jpg",
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/isida/isida_xt/object.glb",
+			"part": "skins/turrets/isida/isida_xt",
+			"sha256": "1d6e359baac49ad0635c31619701dabbd9aeec6a824cfad6f714eaa3ee08cec8",
+			"skin": "isida_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/isida/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 63602,
+					"sha256": "17b0df53ce195ac76dbed2b964545b6c39028268ed3fa5d1115a71081a0b2c93"
+				},
+				"lightmap.jpg": {
+					"bytes": 35516,
+					"sha256": "d9191c4949aeae9f7cb68951c27317db4359283cd6a2be4a4ce84571603ba2df"
+				},
+				"object.a3d": {
+					"bytes": 11556,
+					"sha256": "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce"
+				}
+			},
+			"triangles": 84,
+			"vertices": 128
+		},
+		{
+			"bytes": 519560,
+			"details_source": "TV/resourceserver-main/turret/thunder_xt/m0/details.png",
+			"geometry": "turrets/thunder/m3",
+			"item": "thunder",
+			"lightmap_source": "TV/resourceserver-main/turret/thunder_xt/m0/lightmap.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/thunder/thunder_xt/object.glb",
+			"part": "skins/turrets/thunder/thunder_xt",
+			"sha256": "abece5d37de8c677af1720efffc6c7d41d4df5464a8163a3b94847793f3343ec",
+			"skin": "thunder_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 62783,
+					"sha256": "b77f2dbcb1a6784f963e61d6e8b44a220d7d97874087bceb7906bc99c1045451"
+				},
+				"lightmap.jpg": {
+					"bytes": 392495,
+					"sha256": "adb699c9df3122ee6ed41c50ff0fd5fa7259ff7cb025b4e3566fb6b0902c074a"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 222896,
+			"details_source": "TL/models/turret_hammer_xt/turret.png",
+			"geometry": "turrets/hammer/m3",
+			"item": "hammer",
+			"lightmap_source": "TL/models/turret_hammer_xt/turret.jpg",
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/hammer/hammer_xt/object.glb",
+			"part": "skins/turrets/hammer/hammer_xt",
+			"sha256": "bf47f67427635601ee13629048d900feba90e5d0ebce50e5a1f1e009e13a5b7b",
+			"skin": "hammer_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/hammer/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 82871,
+					"sha256": "1bfb3512d95caeb430f673163bdf1de88f98a9a9de4a3bee6d4c0297681c5b38"
+				},
+				"lightmap.jpg": {
+					"bytes": 52189,
+					"sha256": "4e154a30b7be7ef8e01d4a5c7cb75764af551f84040823120b948c39dfec683d"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 144664,
+			"details_source": "TV/resourceserver-main/turret/frezee/XT/details.png",
+			"geometry": "turrets/freeze/m3",
+			"item": "freeze",
+			"lightmap_source": "TV/resourceserver-main/turret/frezee/XT/lightmap.jpg",
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/freeze/freeze_xt/object.glb",
+			"part": "skins/turrets/freeze/freeze_xt",
+			"sha256": "455006d3f4b54e52839b0211c3af4795691551628ff6752b6abc3034b7aa4818",
+			"skin": "freeze_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/freeze/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 48719,
+					"sha256": "e01e39a792d3aea2eda5a7fe8ad596ca744488bed2a268c52eceaf54f9f52e0c"
+				},
+				"lightmap.jpg": {
+					"bytes": 34088,
+					"sha256": "43d437d77e3d1e5ad430194a0339aafb96d0192ebb1f95fa597fb4d13d540b56"
+				},
+				"object.a3d": {
+					"bytes": 13712,
+					"sha256": "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c"
+				}
+			},
+			"triangles": 102,
+			"vertices": 173
+		},
+		{
+			"bytes": 163208,
+			"details_source": "TV/resourceserver-main/turret/ricochet/XT/details.png",
+			"geometry": "turrets/ricochet/m3",
+			"item": "ricochet",
+			"lightmap_source": "TV/resourceserver-main/turret/ricochet/XT/lightmap.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/ricochet/ricochet_xt/object.glb",
+			"part": "skins/turrets/ricochet/ricochet_xt",
+			"sha256": "e48a1f6ca930f5cbe42ec53412252a65f1b8899279eef5ebb54b6e6580f4bf3b",
+			"skin": "ricochet_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/ricochet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 53455,
+					"sha256": "9d9481d49aad7094ad34b2521a7e1f9832a9ba6cee378f15e95d6c2e3c2e30a4"
+				},
+				"lightmap.jpg": {
+					"bytes": 38633,
+					"sha256": "938658683ad4261601a7118d21e42141f619b8444989a0609692d0b97f9e4f9d"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 420804,
+			"details_source": "TV/resourceserver-main/turret/shaft/XT/details.png",
+			"geometry": "turrets/shaft/m3",
+			"item": "shaft",
+			"lightmap_source": "TV/resourceserver-main/turret/shaft/XT/lightmap.jpg",
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/shaft/shaft_xt/object.glb",
+			"part": "skins/turrets/shaft/shaft_xt",
+			"sha256": "061f2a4d8c2bbf0fc97c76ff90cadcf1f4114ddc1949b6349cbd4ac00a4aa330",
+			"skin": "shaft_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/shaft/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 169745,
+					"sha256": "d410d6310aa3db1f708c11a127e566f63dd90d2a78abd0a12c3522d3b85cba74"
+				},
+				"lightmap.jpg": {
+					"bytes": 82316,
+					"sha256": "c9b366b68254c1f3a6f3223dc71b2fd10cd49db6ab5eb0c589077081a309f0a8"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		},
+		{
+			"bytes": 210396,
+			"details_source": "TL/models/turret_vulcan_xt/turret.png",
+			"geometry": "turrets/vulcan/m3",
+			"item": "vulcan",
+			"lightmap_source": "TL/models/turret_vulcan_xt/turret.jpg",
+			"markers": 4,
+			"meshes": 2,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/vulcan/vulcan_xt/object.glb",
+			"part": "skins/turrets/vulcan/vulcan_xt",
+			"sha256": "d185da904b4281c39eaab01ad620a478f203d04760fe5207af24219f8c6203bb",
+			"skin": "vulcan_xt",
+			"source": "<local>/protlvk-bin-main/data/turrets/vulcan/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 101410,
+					"sha256": "6f62facea0841288d1f528e8e2747171fae59cab467de33d0e3567f3637d1ba8"
+				},
+				"lightmap.jpg": {
+					"bytes": 10906,
+					"sha256": "5531033e72ae383debb74ef84cf36301af6ddb6f0349a86c57d618be1d56ee13"
+				},
+				"object.a3d": {
+					"bytes": 29364,
+					"sha256": "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d"
+				}
+			},
+			"triangles": 328,
+			"vertices": 551
+		},
+		{
+			"bytes": 410736,
+			"details_source": "TV/resourceserver-main/hull/hornetlc/m0/details.png",
+			"geometry": "hulls/hornet/m3",
+			"item": "hornet",
+			"lightmap_source": "TV/resourceserver-main/hull/hornetlc/m0/lightmap.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/hornet/hornet_lc/object.glb",
+			"part": "skins/hulls/hornet/hornet_lc",
+			"sha256": "52135985d013a28b6383213769f1df8f1d7ea513244f9eedae41e6563970749e",
+			"skin": "hornet_lc",
+			"source": "<local>/protlvk-bin-main/data/hulls/hornet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 55709,
+					"sha256": "dd6b49c5c3d1412316132f7803ed5ec2b365c92360607c8eb506d9be1db490c7"
+				},
+				"lightmap.jpg": {
+					"bytes": 56755,
+					"sha256": "e0f3cf5d84ba2c750e105f7b20d8113ad41b9b0398d1d929577c5909102502c1"
+				},
+				"object.a3d": {
+					"bytes": 10772,
+					"sha256": "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551"
+				}
+			},
+			"triangles": 116,
+			"vertices": 221
+		},
+		{
+			"bytes": 370440,
+			"details_source": "TL/models/hull_viking_lc/hull.png",
+			"geometry": "hulls/viking/m3",
+			"item": "viking",
+			"lightmap_source": "TL/models/hull_viking_lc/hull.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/hulls/viking/viking_lc/object.glb",
+			"part": "skins/hulls/viking/viking_lc",
+			"sha256": "30f8932b8a3fc3a5401d9452051bde6ce14724d40f0e6a3af73aef083696242e",
+			"skin": "viking_lc",
+			"source": "<local>/protlvk-bin-main/data/hulls/viking/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 44814,
+					"sha256": "b23a67dbb9409a4fb6110e970568d81048661080bda673d47720f672324cd7bf"
+				},
+				"lightmap.jpg": {
+					"bytes": 98647,
+					"sha256": "5025017a94be80dbb1623f9c3c5e8688f755225bb7c3183896a8af0498f405d6"
+				},
+				"object.a3d": {
+					"bytes": 10456,
+					"sha256": "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f"
+				}
+			},
+			"triangles": 144,
+			"vertices": 210
+		},
+		{
+			"bytes": 148020,
+			"details_source": "TV/resourceserver-main/turret/railgun_lc/m0/details.png",
+			"geometry": "turrets/railgun/m3",
+			"item": "railgun",
+			"lightmap_source": "TV/resourceserver-main/turret/railgun_lc/m0/lightmap.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/railgun/railgun_lc/object.glb",
+			"part": "skins/turrets/railgun/railgun_lc",
+			"sha256": "54f804181dec4ec00c7bb09bc7d131e718b088248dc3f070a7c1eaddadd61777",
+			"skin": "railgun_lc",
+			"source": "<local>/protlvk-bin-main/data/turrets/railgun/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 47430,
+					"sha256": "d0b30e4d238d80c1ab805ef7a234c8e2cd4271bffa23cb949bfb55c6f178a2e0"
+				},
+				"lightmap.jpg": {
+					"bytes": 43742,
+					"sha256": "df7be608cc8fc2fcce1499dc23efc980019635b4bb680f5846bc2e7f43fc0112"
+				},
+				"object.a3d": {
+					"bytes": 12116,
+					"sha256": "3908e920e3e84097a5afe6efc1daa1c152847a1dfcb886a8999e8ce12a782509"
+				}
+			},
+			"triangles": 104,
+			"vertices": 166
+		},
+		{
+			"bytes": 131288,
+			"details_source": "TL/models/turret_thunder_lc/turret.png",
+			"geometry": "turrets/thunder/m3",
+			"item": "thunder",
+			"lightmap_source": "TL/models/turret_thunder_lc/turret.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/GODOT PROJECT/game_assets/tanks_gltf/skins/turrets/thunder/thunder_lc/object.glb",
+			"part": "skins/turrets/thunder/thunder_lc",
+			"sha256": "22c9079ea962ba88b815857a45771d1012613cc5c4d389fe255e05b08db7c020",
+			"skin": "thunder_lc",
+			"source": "<local>/protlvk-bin-main/data/turrets/thunder/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 45033,
+					"sha256": "5c7e764f58221fd58b0b11f3edd4dbaaee08380ae7746516e86979ae3068910f"
+				},
+				"lightmap.jpg": {
+					"bytes": 33038,
+					"sha256": "b0e39507e661d4cc674659b7f0e8e58e0f39e0ba8a291954370c7ea6aa4df8eb"
+				},
+				"object.a3d": {
+					"bytes": 11980,
+					"sha256": "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49"
+				}
+			},
+			"triangles": 96,
+			"vertices": 164
+		},
+		{
+			"bytes": 811496,
+			"details_source": "TL/models/hull_dictator_lc/hull.png",
+			"geometry": "hulls/dictator/m3",
+			"item": "dictator",
+			"lightmap_source": "TL/models/hull_dictator_lc/hull.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/hulls/dictator/dictator_lc/object.glb",
+			"part": "skins/hulls/dictator/dictator_lc",
+			"sha256": "1c73864dfab426b9a71339e585643b5f38b4d235a4fd733e1c8d719120187a68",
+			"skin": "dictator_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/hulls/dictator/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 237948,
+					"sha256": "4af7a00108fd4739943f1c128d3c113da84b888dc1af2c7789f356e9c11e0801"
+				},
+				"lightmap.jpg": {
+					"bytes": 127782,
+					"sha256": "eef03eb21aa73f988d4c34d5f475a67d9f55f7e752f377b37c37de04d206110e"
+				},
+				"object.a3d": {
+					"bytes": 11024,
+					"sha256": "21d759bf5d5ae3223624e51126ca0d966e1d51efe6e4155565c04bb04fcba1c9"
+				}
+			},
+			"triangles": 136,
+			"vertices": 224
+		},
+		{
+			"bytes": 487564,
+			"details_source": "TL/models/hull_titan_lc/hull.png",
+			"geometry": "hulls/titan/m3",
+			"item": "titan",
+			"lightmap_source": "TL/models/hull_titan_lc/hull.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/hulls/titan/titan_lc/object.glb",
+			"part": "skins/hulls/titan/titan_lc",
+			"sha256": "ecd2c77293c75fd454836beff9d3761a9bc36873d7529a38f997f4663d6b0667",
+			"skin": "titan_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/hulls/titan/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 108574,
+					"sha256": "3ef19e7c3ac9d9b733fb6cb9739ca1fc81a6324bc7b935c133cc44ab6e521e68"
+				},
+				"lightmap.jpg": {
+					"bytes": 111095,
+					"sha256": "eda98ad1a925bfa7342801399995484d5a0e16f642683d52300e808f41429fdd"
+				},
+				"object.a3d": {
+					"bytes": 7712,
+					"sha256": "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9"
+				}
+			},
+			"triangles": 112,
+			"vertices": 152
+		},
+		{
+			"bytes": 703156,
+			"details_source": "TL/models/hull_mammoth_lc/hull.png",
+			"geometry": "hulls/mammoth/m3",
+			"item": "mammoth",
+			"lightmap_source": "TL/models/hull_mammoth_lc/hull.jpg",
+			"markers": 1,
+			"meshes": 3,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/hulls/mammoth/mammoth_lc/object.glb",
+			"part": "skins/hulls/mammoth/mammoth_lc",
+			"sha256": "19bee6f4feb7a6156151a03ec4573bb3b350502509a3e618bc872e11973c5c81",
+			"skin": "mammoth_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/hulls/mammoth/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 177605,
+					"sha256": "d02d116862b3ee1917f847974d197e452e926f9177bb2543d628f6f40cc335b9"
+				},
+				"lightmap.jpg": {
+					"bytes": 116248,
+					"sha256": "76b68fc0bd1a5821caae3085a6c2b6759637c7c8e605a254a1abbc881c59e821"
+				},
+				"object.a3d": {
+					"bytes": 11968,
+					"sha256": "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457"
+				}
+			},
+			"triangles": 132,
+			"vertices": 246
+		},
+		{
+			"bytes": 86072,
+			"details_source": "TL/models/turret_smoky_lc/turret.png",
+			"geometry": "turrets/smoky/m3",
+			"item": "smoky",
+			"lightmap_source": "TL/models/turret_smoky_lc/turret.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/turrets/smoky/smoky_lc/object.glb",
+			"part": "skins/turrets/smoky/smoky_lc",
+			"sha256": "865f488ee03af71204e86d31bf955c1f59b78809d59fd5a976d8641f691468df",
+			"skin": "smoky_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/turrets/smoky/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 6633,
+					"sha256": "8ef458df10a5044bea8d43b1d5e8bd9b714401319801b7647e581f45c5f466f6"
+				},
+				"lightmap.jpg": {
+					"bytes": 16699,
+					"sha256": "68372957a59641e6ce81bfc4850a43ebac667f48a430b8c9ad4b346eb07d58dd"
+				},
+				"object.a3d": {
+					"bytes": 9600,
+					"sha256": "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0"
+				}
+			},
+			"triangles": 80,
+			"vertices": 112
+		},
+		{
+			"bytes": 210160,
+			"details_source": "TL/models/turret_twins_lc/turret.png",
+			"geometry": "turrets/twins/m3",
+			"item": "twins",
+			"lightmap_source": "TL/models/turret_twins_lc/turret.jpg",
+			"markers": 6,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/turrets/twins/twins_lc/object.glb",
+			"part": "skins/turrets/twins/twins_lc",
+			"sha256": "b5f2536e72b6b0af7c3e3e633c40104cb14bac1c227fe123ac48c7d06f357eae",
+			"skin": "twins_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/turrets/twins/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 61853,
+					"sha256": "402c3ab164781d1030926593742bf27b4571a59ee4ae48fb462e177fb9e4ffc3"
+				},
+				"lightmap.jpg": {
+					"bytes": 50005,
+					"sha256": "72bae19c7c1c0a2bb82345a1c6a02e6480b2edd54222f3d76b8bab356c9e36c0"
+				},
+				"object.a3d": {
+					"bytes": 13832,
+					"sha256": "fb86f672ab6f9dde15c21a80c44bd09d54fe04919a6d80bc5faf27a5130669ea"
+				}
+			},
+			"triangles": 144,
+			"vertices": 198
+		},
+		{
+			"bytes": 190212,
+			"details_source": "TL/models/turret_hammer_lc/turret.png",
+			"geometry": "turrets/hammer/m3",
+			"item": "hammer",
+			"lightmap_source": "TL/models/turret_hammer_lc/turret.jpg",
+			"markers": 4,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/turrets/hammer/hammer_lc/object.glb",
+			"part": "skins/turrets/hammer/hammer_lc",
+			"sha256": "92cc81f9fb0b61879642f3c1fac604beccce523352dcacbe923b3490ce835d28",
+			"skin": "hammer_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/turrets/hammer/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 56892,
+					"sha256": "03e60f790d955aea34a96630fa6ef2a080b9879cb4581d3badb51bc90276c427"
+				},
+				"lightmap.jpg": {
+					"bytes": 43763,
+					"sha256": "9386ccb2464dab76e24aac9cfa6e38a567b5a5209507b524161686ba5587dda7"
+				},
+				"object.a3d": {
+					"bytes": 15464,
+					"sha256": "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9"
+				}
+			},
+			"triangles": 168,
+			"vertices": 262
+		},
+		{
+			"bytes": 198764,
+			"details_source": "TL/models/turret_ricochet_lc/turret.png",
+			"geometry": "turrets/ricochet/m3",
+			"item": "ricochet",
+			"lightmap_source": "TL/models/turret_ricochet_lc/turret.jpg",
+			"markers": 5,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/turrets/ricochet/ricochet_lc/object.glb",
+			"part": "skins/turrets/ricochet/ricochet_lc",
+			"sha256": "0255aed09273b8b1e194a9bef1f5692f7364acba508e68e791dab145b8450728",
+			"skin": "ricochet_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/turrets/ricochet/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 65640,
+					"sha256": "6c62f81397b141747ac884660ea5575062540292fb0fbe801f8e943f4459009a"
+				},
+				"lightmap.jpg": {
+					"bytes": 37632,
+					"sha256": "3d6d4a9a789ffe2c494d0b02a9e22aea7a2a04f7625c1c975562e5fd724c2a9d"
+				},
+				"object.a3d": {
+					"bytes": 13800,
+					"sha256": "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c"
+				}
+			},
+			"triangles": 108,
+			"vertices": 203
+		},
+		{
+			"bytes": 366440,
+			"details_source": "TL/models/turret_shaft_lc/turret.png",
+			"geometry": "turrets/shaft/m3",
+			"item": "shaft",
+			"lightmap_source": "TL/models/turret_shaft_lc/turret.jpg",
+			"markers": 7,
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/skins/turrets/shaft/shaft_lc/object.glb",
+			"part": "skins/turrets/shaft/shaft_lc",
+			"sha256": "079235dea43efdea0fad1f63787624dc78486495b50580d222a66d2f6dba6853",
+			"skin": "shaft_lc",
+			"source": "<local>/MY PROJECT/client/gamedata/protlvk_data/turrets/shaft/m3/object.a3d",
+			"sources": {
+				"details.png": {
+					"bytes": 108616,
+					"sha256": "7ad3ee78f86799ccd764913ef99dd98eccb1874747b55ca9d65b2126150d79c1"
+				},
+				"lightmap.jpg": {
+					"bytes": 106919,
+					"sha256": "fe45dac5b6979db32eec4d1f893fff36a5b2f432ec6e16ebc2e3c2f30dc2dfa5"
+				},
+				"object.a3d": {
+					"bytes": 19796,
+					"sha256": "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf"
+				}
+			},
+			"triangles": 178,
+			"vertices": 300
+		}
+	],
+	"expected_variants": 72,
+	"failures": [],
+	"format": "glTF 2.0 binary",
+	"output_root": "<local>/GODOT PROJECT/game_assets/tanks_gltf",
+	"schema": "arena_tank_gltf_manifest",
+	"skin_variants": 30,
+	"skins_source_root": "<local>/MY PROJECT/client/gamedata/tanks_skins_src",
+	"skins_table": "<local>/MY PROJECT/server/tools/garage/skins.json",
+	"source_root": "<local>/protlvk-bin-main/data",
+	"version": 1
+}

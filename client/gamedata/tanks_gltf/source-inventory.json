@@ -1,0 +1,2465 @@
+{
+    "sourceRoot":  "<local>/protlvk-bin-main/data",
+    "expectedCount":  72,
+    "hullVariants":  28,
+    "turretVariants":  44,
+    "fileBytes":  {
+                      "object.a3d":  892592,
+                      "details.png":  4719350,
+                      "object.3ds":  762002,
+                      "lightmap.jpg":  4348722
+                  },
+    "problems":  [
+
+                 ],
+    "entries":  [
+                    {
+                        "part":  "hulls/dictator/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "dictator",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10176,
+                                                         "sha256":  "e8036129f50f50e0fb39307775adefcc710f897bf31ac254233a671d119962ec",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7986,
+                                                         "sha256":  "b599ef0ee1428c1f3091f5ccc9b567fb2036cc951bc413f2954be266389d7065"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  82442,
+                                                          "sha256":  "a8c8ff4f5d16753a4c0366431e613bcb87cd93dbcddb2b2f8c60a89e8526108f",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  115429,
+                                                           "sha256":  "8f60b604258f213f75380ea1b43e9c99720410b2df54f525b30869e9037b648b",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/dictator/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "dictator",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10088,
+                                                         "sha256":  "147048a3f92bf18c6b10678155baefa8255e6551757dbfbd03894f6f7f966ff8",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7986,
+                                                         "sha256":  "20db843e45312a05628dd831e85cc4545cdab8d4f16cb7dd3874eeeb4100699f"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  149346,
+                                                          "sha256":  "9a4a9eb297bed8ae379e0670d3cea13331e0efb1af15130be77b89e82179d0fa",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  115061,
+                                                           "sha256":  "e8f123b85c9b1a0011913cc46d106075fd483280a150d8b6a89926672a9d08be",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/dictator/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "dictator",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10088,
+                                                         "sha256":  "147048a3f92bf18c6b10678155baefa8255e6551757dbfbd03894f6f7f966ff8",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7986,
+                                                         "sha256":  "20db843e45312a05628dd831e85cc4545cdab8d4f16cb7dd3874eeeb4100699f"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  157091,
+                                                          "sha256":  "e6c99a7229bebe1666fb2f0a1c604534462430a938eb2630a5fa2e41d24f0f93",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  116301,
+                                                           "sha256":  "b6955cd3b6e2a010ba0359b5fb71472dcab42eb70798beb8895951a8bf51a7ae",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/dictator/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "dictator",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11024,
+                                                         "sha256":  "21d759bf5d5ae3223624e51126ca0d966e1d51efe6e4155565c04bb04fcba1c9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9002,
+                                                         "sha256":  "491aa023e0e43ab01e9f65bba2f7720d285fa7df5b9f54900deaab07235c2c1c"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  139145,
+                                                          "sha256":  "a33cf339666516579157d99e7b58a9d8ef8e8c66aaf50422cc4538ef5d124a24",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  87535,
+                                                           "sha256":  "a24a35182cf80bcf5ce4a253438da44d1ca5df50d9d15c086a0592101270da18",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hornet/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "hornet",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10772,
+                                                         "sha256":  "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7862,
+                                                         "sha256":  "4a6ffe654d5f408294539f5982e69479aef833e5437f195be2fb5c971f5d94ed"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  88338,
+                                                          "sha256":  "670f6da4af3629024791b2db9615d1561f9b4502490d276ef3c9eef23a3ac8b7",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  95880,
+                                                           "sha256":  "908dc2ff8eb713eca9eddefd473c643c249a5e85492a0f5613f728d2ad81b7e6",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hornet/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "hornet",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10772,
+                                                         "sha256":  "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7862,
+                                                         "sha256":  "4a6ffe654d5f408294539f5982e69479aef833e5437f195be2fb5c971f5d94ed"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  107892,
+                                                          "sha256":  "8dbfc8adebcf62e9602eac3deac660e31539057a085fc5b7a1cd2c784d2b89d9",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  100182,
+                                                           "sha256":  "e8cdb3b26505f68a45031c3f2fc209b6272a8b57ba33b83a0808833a0a90c6de",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hornet/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "hornet",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10772,
+                                                         "sha256":  "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7862,
+                                                         "sha256":  "4a6ffe654d5f408294539f5982e69479aef833e5437f195be2fb5c971f5d94ed"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  132707,
+                                                          "sha256":  "4b924e96f82b48b53c54ada1d4f6aafe54c96ec77bfc6dd57cda4b28e2826295",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  99498,
+                                                           "sha256":  "d30be71e9fd531c9428ee9a9fc9d49e5fd3c9389a94456d058124794a7ece59d",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hornet/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "hornet",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10772,
+                                                         "sha256":  "b8c18baa6f769e8fd48d7a9ba1cfa4dc20ca8edf51d98284ecc1a10d4d503551",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7862,
+                                                         "sha256":  "4a6ffe654d5f408294539f5982e69479aef833e5437f195be2fb5c971f5d94ed"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  113723,
+                                                          "sha256":  "f01f4679d85a15a44db44a5b0b463a4a5490a426b18d679e8587d3495ea5c234",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  96388,
+                                                           "sha256":  "691e0ad76d5daa0b3f8156155f7e550c0c3e44811b3794f9187989b032df0845",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hunter/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "hunter",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7952,
+                                                         "sha256":  "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7366,
+                                                         "sha256":  "63ebb3a8a619e0944b4fb9212485079c8095ea71f77dab9a220627741ed27f95"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  87121,
+                                                          "sha256":  "792e1b92871f61c67e1b6103cd636a14469d20fea4bbcc9be571225684934879",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  59016,
+                                                           "sha256":  "c5f0347bd1a00a59c20051460f73508be636f2ea159e8385d51310a1df198c14",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hunter/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "hunter",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7952,
+                                                         "sha256":  "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7366,
+                                                         "sha256":  "63ebb3a8a619e0944b4fb9212485079c8095ea71f77dab9a220627741ed27f95"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  103005,
+                                                          "sha256":  "bc397f728d2b51e3291e30a1b8bd5594ec51ecd67b5cabeb43b55f5e3ae2aa67",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  101135,
+                                                           "sha256":  "201c9833bff8cdb0c00b54952b0649f8ae6c0bee070b9d9b4aca3ccceb6595a6",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hunter/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "hunter",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7952,
+                                                         "sha256":  "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7366,
+                                                         "sha256":  "63ebb3a8a619e0944b4fb9212485079c8095ea71f77dab9a220627741ed27f95"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  129908,
+                                                          "sha256":  "a0755388af1c090524c8955c40eaa5270c02073be1fc4418bf30d3cde0c3f449",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  103490,
+                                                           "sha256":  "18581979bf5cc86cad12a985750e559694f9bde210bf222ee9a6279c378f5183",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/hunter/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "hunter",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7952,
+                                                         "sha256":  "6cea2d25dab41c2715bc02ef7166ab13f3a02edfab6b4bbe5a132559fcf92e40",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7366,
+                                                         "sha256":  "63ebb3a8a619e0944b4fb9212485079c8095ea71f77dab9a220627741ed27f95"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  135324,
+                                                          "sha256":  "dc861ecd8ec6ea66e6f9ceae221d9c5acd5e496038674be58ceed415bb43276e",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  100681,
+                                                           "sha256":  "d3db538969af63131cf161ffefa335f0c363d06b78697d18a991de96dafd2593",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/mammoth/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "mammoth",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11968,
+                                                         "sha256":  "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8482,
+                                                         "sha256":  "dfd7c854f79d070a85167e6a97448e018308a84ab57a400e5585848046e745b3"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  96823,
+                                                          "sha256":  "e9eb5b6b2de003ce775f6099d23e328bd66d889df768f1ba96661ca5864ff4f1",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  120143,
+                                                           "sha256":  "048cfe8b54cea74dbfca551869349e4ad1292db5cbd4217b2bd701628d67ef47",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/mammoth/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "mammoth",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11968,
+                                                         "sha256":  "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8482,
+                                                         "sha256":  "dfd7c854f79d070a85167e6a97448e018308a84ab57a400e5585848046e745b3"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  157800,
+                                                          "sha256":  "4ae9db1fb1c7a52162b1fc78f0fbf9fc40fd92dcfbca4108f7337c7f4587cd97",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  127661,
+                                                           "sha256":  "e9ae04ff4c5c2f2a8c8876859c39f01a954b1b9e5ba2abe7d768e804b72a0c04",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/mammoth/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "mammoth",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11968,
+                                                         "sha256":  "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8482,
+                                                         "sha256":  "dfd7c854f79d070a85167e6a97448e018308a84ab57a400e5585848046e745b3"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  155404,
+                                                          "sha256":  "775dd47b6a70dfcdefa183bc5c3035417863456357fe8453335d3701a4f01e4d",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  128144,
+                                                           "sha256":  "21046b8d2bc86e4f0b980486563eaf2f4b25689528f113263d7a30d62578d624",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/mammoth/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "mammoth",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11968,
+                                                         "sha256":  "5a818cfd8c6fc040e832eba9249309ad732923349fd9da2e3947e591c0daa457",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8482,
+                                                         "sha256":  "dfd7c854f79d070a85167e6a97448e018308a84ab57a400e5585848046e745b3"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  166382,
+                                                          "sha256":  "a2609257c5d76fba573a8e84379c01d8023e6c5453aead7bc3cdd1989b153883",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  130659,
+                                                           "sha256":  "7378d833849bd17e9d983f9a7daab33e57e182521527dcfc539bd6d61b55f47b",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/titan/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "titan",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7712,
+                                                         "sha256":  "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7622,
+                                                         "sha256":  "67376b3287900188d3e67b7b394057bd882b31f3e0f8793950eb75fab15f84a4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  76622,
+                                                          "sha256":  "2467b08166ea62d04925d17d7dc16deb774d10749c2191ea2ab63e462c090b1b",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  89977,
+                                                           "sha256":  "520e68ccdfd39ae38c6da6eccd7d0b376a0aa0c7581c8422ab451871539b3790",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/titan/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "titan",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7712,
+                                                         "sha256":  "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7622,
+                                                         "sha256":  "67376b3287900188d3e67b7b394057bd882b31f3e0f8793950eb75fab15f84a4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  101545,
+                                                          "sha256":  "92d590319da951d4dd5ddb5d34a136232f7c3dfb7373876cd3042442f4428168",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  89716,
+                                                           "sha256":  "48301daedf2c32438c19dc79f115edff09e0882ff35c6d392f2cb45a6cc1d4d5",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/titan/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "titan",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7712,
+                                                         "sha256":  "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7622,
+                                                         "sha256":  "67376b3287900188d3e67b7b394057bd882b31f3e0f8793950eb75fab15f84a4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  118110,
+                                                          "sha256":  "0e1c20f1c0669fa4958b9ea58739019ba2c78120c903020e53811c3be0a118cc",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  91690,
+                                                           "sha256":  "beef23453f7733f83f4f71a1b48e5fbfbde2fbf0459935a7767fe8a78971dbb0",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/titan/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "titan",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  7712,
+                                                         "sha256":  "6372f93ced509b5477facff36f80c848661e6dd15a9c82d4caf3c6be8f73a4a9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7622,
+                                                         "sha256":  "67376b3287900188d3e67b7b394057bd882b31f3e0f8793950eb75fab15f84a4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  116822,
+                                                          "sha256":  "a4af74f4607c19e325fbe3250a3d32c9045e678eb768a64eb0530a3493c0297f",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  92502,
+                                                           "sha256":  "510203f129434859bad6cde692023297dc0200a54c93358cf09616ee8abed1ee",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/viking/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "viking",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10456,
+                                                         "sha256":  "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9050,
+                                                         "sha256":  "94d8277d3209aae4cd216c7cb973d195cdcec65ec8382bcb1808720030206e85"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  57534,
+                                                          "sha256":  "ef3c4eb3bf3596a5376f5fd5792c6b49cf379010289865ca726eb9ac50038dbb",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  76274,
+                                                           "sha256":  "39d9f179e25f54ff05471677aa81838abe49eb640b8d95a5c3a2e945a882bebd",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/viking/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "viking",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10456,
+                                                         "sha256":  "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9050,
+                                                         "sha256":  "94d8277d3209aae4cd216c7cb973d195cdcec65ec8382bcb1808720030206e85"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  76152,
+                                                          "sha256":  "1d19289c8119c64bd372850589448c12ac1a66683aee9ff59e8605fb46124c96",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  78989,
+                                                           "sha256":  "c614b9f49c6824aea6b5fc48d8d8756784ab1483f272b1c2cdd4217ffc68d678",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/viking/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "viking",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10456,
+                                                         "sha256":  "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9050,
+                                                         "sha256":  "94d8277d3209aae4cd216c7cb973d195cdcec65ec8382bcb1808720030206e85"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  102219,
+                                                          "sha256":  "f09db7570272c30194d28514d66d0383ee78e41f0ab5fa510fb6609742a7572d",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  78342,
+                                                           "sha256":  "27dc1e9db947c0ddd5240565fa90afad2caa3f694706a5bec9b5f5ec42f27dc4",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/viking/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "viking",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10456,
+                                                         "sha256":  "7ffb5b957b5f9c505071f2362a1d51317493e985e25e80cb57165f494acbaa9f",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9050,
+                                                         "sha256":  "94d8277d3209aae4cd216c7cb973d195cdcec65ec8382bcb1808720030206e85"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  98782,
+                                                          "sha256":  "30c51e04206f5536fa2d466fff0202213a2641e6ac7a25f5b764cf73808617a1",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  82461,
+                                                           "sha256":  "52333b5c3568767cdaa7814ff9ae635864334e40942709e17de7fcfb16abb828",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/wasp/m0",
+                        "kind":  "hulls",
+                        "catalogId":  "wasp",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8720,
+                                                         "sha256":  "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8058,
+                                                         "sha256":  "453e42365e707465352abadd5a12356b646d8ed1f2d7d1bc0fd0955c3ca29367"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  98011,
+                                                          "sha256":  "d8cb9613d339599852efe295335b83c4ded41542835c07f0b744d490b00f0208",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  89907,
+                                                           "sha256":  "0cf1b9bd43157fde8a8c4ebba98b8285b1da7d4def291825c320ce49ad270ada",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/wasp/m1",
+                        "kind":  "hulls",
+                        "catalogId":  "wasp",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8720,
+                                                         "sha256":  "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8058,
+                                                         "sha256":  "453e42365e707465352abadd5a12356b646d8ed1f2d7d1bc0fd0955c3ca29367"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  100815,
+                                                          "sha256":  "1c0f645c436b7f9a3e818a2ab3a32770afc16dbf6c26522e6cf8386c5277d714",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  89133,
+                                                           "sha256":  "d6787f39b14ed9c6b7ad175ee804c6b95788b7bc78bf14e38fe02821234e2fc5",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/wasp/m2",
+                        "kind":  "hulls",
+                        "catalogId":  "wasp",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8720,
+                                                         "sha256":  "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8058,
+                                                         "sha256":  "453e42365e707465352abadd5a12356b646d8ed1f2d7d1bc0fd0955c3ca29367"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  102946,
+                                                          "sha256":  "605d1b7ccd9580eff732772b7ff9392b02cb9c649d55a2207fd99ba42c2a9de9",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  89745,
+                                                           "sha256":  "056a6b9b4ead4496845271b19191c246dc59c5e7fcd76a2c3dad6b3eedf20ce6",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "hulls/wasp/m3",
+                        "kind":  "hulls",
+                        "catalogId":  "wasp",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8720,
+                                                         "sha256":  "5f1d37a84cddf55588ad3ab3875e4486492873696060783d0bdc4dc6993daeaf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8058,
+                                                         "sha256":  "453e42365e707465352abadd5a12356b646d8ed1f2d7d1bc0fd0955c3ca29367"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  143718,
+                                                          "sha256":  "39b53ad9c59cd07965f9f777c327e8e72fca73723025b0c473200b3860598ede",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  71344,
+                                                           "sha256":  "03056d995ed76e15b88073c75253407b28119bdf5b6d84ccea758909724e34a5",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/flamethrower/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "firebird",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8576,
+                                                         "sha256":  "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7916,
+                                                         "sha256":  "d12203dd3be63fb24b0e750bc91a91d8e6cffe19760b379787a4d50878e0f505"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  11590,
+                                                          "sha256":  "6dfb44b76b24554391e877db3984f7e9658ef86654329b4996838dc05c8e3c86",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  31444,
+                                                           "sha256":  "7479c66a5073f599975bfb70ee481670e082efe32e736c513e88af5bba0efdf6",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/flamethrower/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "firebird",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8576,
+                                                         "sha256":  "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7916,
+                                                         "sha256":  "d12203dd3be63fb24b0e750bc91a91d8e6cffe19760b379787a4d50878e0f505"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  41089,
+                                                          "sha256":  "26f6503a13d1179c9359268d02def7c6ab401a1bb7871ee8487f946eeef38b5e",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  30563,
+                                                           "sha256":  "d1e333a2c70f9ed0b45af0a7a9e497158549986bae31e562a4d62675df340d8a",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/flamethrower/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "firebird",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  8576,
+                                                         "sha256":  "dec06000e4ec2993af500377f7d860283de41f1843deec0606ff599563c6bf78",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7916,
+                                                         "sha256":  "d12203dd3be63fb24b0e750bc91a91d8e6cffe19760b379787a4d50878e0f505"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  36600,
+                                                          "sha256":  "213875a52dbee3ad5dfeaadb3c225290df84ea0d65f22a2695e69229dcb037e0",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  31415,
+                                                           "sha256":  "b4ede15514cc2ee2ec29b06089a7a7b845cdb71c4eff51409cfde1436585ff83",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/flamethrower/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "firebird",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10476,
+                                                         "sha256":  "169a0810b1e6762c4f1b0ac83e007be5bc42e1662a78f4681c02eafeca9f61ca",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  8860,
+                                                         "sha256":  "9fc901a0b4541df1db615f4942a59efecc9659cd27d55a755346117849b79c39"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  39230,
+                                                          "sha256":  "7a467510d6541ec2b3ec0d000e504bacdf7a8b580961661f9e2fa23bac29d38d",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  35596,
+                                                           "sha256":  "359803beaf7df56574259d0d73ef1b3eb8cc2eb1adf828969ba9b9120cf38b09",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/freeze/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "freeze",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13712,
+                                                         "sha256":  "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11235,
+                                                         "sha256":  "efc13e89061223fe24716034bb81f37e0312a5e30643cc83147714327d2b0be4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  3307,
+                                                          "sha256":  "85cc784c48419cd8f8b183d007c374aa7a2ec991b340f16854f4ff89899e6dd7",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25451,
+                                                           "sha256":  "d030e4b9a4b50314ce3c31958ff33757466ee25fb340c41bf1dd6ef7ce24d78f",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/freeze/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "freeze",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13712,
+                                                         "sha256":  "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11235,
+                                                         "sha256":  "efc13e89061223fe24716034bb81f37e0312a5e30643cc83147714327d2b0be4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  38624,
+                                                          "sha256":  "6bd36cdf27c9a0c5d5eb32dd81c4c59741d8b826aab6d2002b35a6750226f436",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25612,
+                                                           "sha256":  "84467e60ea1e5f42769ffa5cfb6042eb8b9c1ea6097537977453763e310fe24b",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/freeze/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "freeze",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13712,
+                                                         "sha256":  "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11235,
+                                                         "sha256":  "efc13e89061223fe24716034bb81f37e0312a5e30643cc83147714327d2b0be4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  33346,
+                                                          "sha256":  "bfae6c19e3fe0c0e0fbc55589d56f3536b4a498a72867e190d9108f9ffbe7329",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25324,
+                                                           "sha256":  "d52e955ef4d6c7f76566e9235d093ad59342e82ebb4c3ef5965820a7c501c548",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/freeze/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "freeze",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13712,
+                                                         "sha256":  "9b0fc9a1a094f002c96a9ef51c9fe23e893dc9f73f95dd1a140482d3181e627c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11235,
+                                                         "sha256":  "efc13e89061223fe24716034bb81f37e0312a5e30643cc83147714327d2b0be4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  32440,
+                                                          "sha256":  "e4ed135df97f162853bf28c8340fada8c8d6009a5a6ffc26f347421bd211da96",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25443,
+                                                           "sha256":  "9de17582d35fee40fee8d4fc003c76bae6d11a3d2a4de3d753052d4c81deebd9",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/hammer/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "hammer",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  15464,
+                                                         "sha256":  "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  13635,
+                                                         "sha256":  "9207df4c4eb20c96f1e4e23e6e3ac0b4ad2a67d940c7fb13a904bdab837e4f21"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  25380,
+                                                          "sha256":  "d9ced59385d6924543a1f5476c04e96b161be84f0ca572203df60ecacd8e3567",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  47703,
+                                                           "sha256":  "aec47eb0be09a2d29bbd579530503902ec0770bf7296d7de227e9c6c46f975ac",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/hammer/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "hammer",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  15464,
+                                                         "sha256":  "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  13635,
+                                                         "sha256":  "9207df4c4eb20c96f1e4e23e6e3ac0b4ad2a67d940c7fb13a904bdab837e4f21"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  45904,
+                                                          "sha256":  "13cd735a548f695e9b89c0d0ae319de3145c9c0fd8cc04abacac760a632b651a",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  48853,
+                                                           "sha256":  "5e7aebafc1b5c6382a69592a7a6011b63942417d14e96e01b7995720f65b17d0",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/hammer/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "hammer",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  15464,
+                                                         "sha256":  "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  13635,
+                                                         "sha256":  "9207df4c4eb20c96f1e4e23e6e3ac0b4ad2a67d940c7fb13a904bdab837e4f21"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  46259,
+                                                          "sha256":  "ff6424fd1a45ee3e2a793aa1eccc411255f02d3de6bf481aeba66ef07d67ee02",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  48134,
+                                                           "sha256":  "5ecf9a9d328f67a6335b1e5f338ec37bff2c34c13033ebc583519ab2d5bde2be",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/hammer/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "hammer",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  15464,
+                                                         "sha256":  "2b29a13e4311321d00a49b0cffd227a4e077eff93e045b4453ed6908b9dbe9d9",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  13635,
+                                                         "sha256":  "9207df4c4eb20c96f1e4e23e6e3ac0b4ad2a67d940c7fb13a904bdab837e4f21"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  55266,
+                                                          "sha256":  "36f78057766d406e9005390636135b1386c1f4e81f643050e5f1298c5b93eb8f",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  45153,
+                                                           "sha256":  "3e361474c27097a86252862735c486d29377edb1853114fcfef2ce5b3c76d472",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/isida/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "isida",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11556,
+                                                         "sha256":  "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10010,
+                                                         "sha256":  "80f5d519535a713c1fab7f85151368b923466a19d4db6a2ae8f578b61be29ee4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  10368,
+                                                          "sha256":  "82d7de7bff7a3e6276d2db6dc6e2672430388be711264d620ab78741e6812df6",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25095,
+                                                           "sha256":  "5bf3811d254cdf6c984308a63e9d8c6e0c07f9a680bfd97443847ffc1628b8f8",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/isida/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "isida",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11556,
+                                                         "sha256":  "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10010,
+                                                         "sha256":  "80f5d519535a713c1fab7f85151368b923466a19d4db6a2ae8f578b61be29ee4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  39100,
+                                                          "sha256":  "e2e4b098f924971f567989d24ca995c6e88de3cd1dbc23703a5b7b6230044de8",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25224,
+                                                           "sha256":  "b82c64b25e923fdb28be782cc0b69d3d3fb4d95ef6179ffa5ef903222e67e0a8",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/isida/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "isida",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11556,
+                                                         "sha256":  "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10010,
+                                                         "sha256":  "80f5d519535a713c1fab7f85151368b923466a19d4db6a2ae8f578b61be29ee4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  41216,
+                                                          "sha256":  "7aaace16f0e52e9c6de9410a4fd71bc935e73aa4a8f63eabeaaebfe1e59bc6e2",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  25941,
+                                                           "sha256":  "16f81df3c9b5a5d0db8bcc6bff8e9f43260f3234ba6d584d5ac1f97d87c9ab65",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/isida/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "isida",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11556,
+                                                         "sha256":  "5b634aef5310ec75f6f12f920c28fae459a87b31884abecee6a8bf3ab5ed59ce",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10010,
+                                                         "sha256":  "80f5d519535a713c1fab7f85151368b923466a19d4db6a2ae8f578b61be29ee4"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  37946,
+                                                          "sha256":  "9b0b5504ca49cf6e87e76b883cc4425176a1886e845cacdde91c070d01165ab9",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  27300,
+                                                           "sha256":  "155b57b685bb17792356de16c51ea20d70658317c33d81887fa5fc561326b7eb",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/railgun/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "railgun",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  9860,
+                                                         "sha256":  "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9150,
+                                                         "sha256":  "2a2dcdd1bfa020d80b072955180c51ca56f4fcd44bbe9e2643fc5a85b23955ff"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  5072,
+                                                          "sha256":  "08d5a26a82dd3c3374af3539e476d4c3e3fe649ac506e00ea9820a53e53de26d",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  33027,
+                                                           "sha256":  "767ce9500d3bfd82c3ad27026f698a84f5e33ebd33d0ffd69272dd1bbca97137",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/railgun/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "railgun",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  9860,
+                                                         "sha256":  "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9150,
+                                                         "sha256":  "2a2dcdd1bfa020d80b072955180c51ca56f4fcd44bbe9e2643fc5a85b23955ff"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  33303,
+                                                          "sha256":  "88288d0a8eb2141bc316bf698a542e05329a1e387f48d406920d35f6c1aa789d",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  32455,
+                                                           "sha256":  "a9d14681528faaaeb8e34d6149651aae3e0e1ec86e22fa2eb0f34995cb79aa89",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/railgun/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "railgun",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  9860,
+                                                         "sha256":  "c758448afe54a2b92e962402dfa7dddc35468721267610a5e68ef39a19c62dff",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9150,
+                                                         "sha256":  "2a2dcdd1bfa020d80b072955180c51ca56f4fcd44bbe9e2643fc5a85b23955ff"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  32986,
+                                                          "sha256":  "e078b9c799b812c95c2e189c3f257fc61a9f076eba7bd7344f4e9638f37f9b5f",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  33145,
+                                                           "sha256":  "e251cb01b824dd4d61cd1b8f273e1d36930ad8340144852ff7abded1ecd8b6bf",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/railgun/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "railgun",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  12116,
+                                                         "sha256":  "3908e920e3e84097a5afe6efc1daa1c152847a1dfcb886a8999e8ce12a782509",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9726,
+                                                         "sha256":  "3574db9fe129cc0714094e85a4342b75e7cc860920340d6531dc73a075e587f1"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  30863,
+                                                          "sha256":  "7c29e599ee681d3b77a78a8eccfaaf4856a99c46b84442934add22364839a9f5",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  32848,
+                                                           "sha256":  "e3fd82ee5b69617a49b6628949611d417c22212ea33b61870e019da8d779bff3",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/ricochet/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "ricochet",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13800,
+                                                         "sha256":  "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11165,
+                                                         "sha256":  "5310b0cf63c799da87b1ae16dfb9062c9da373fac4f34c5a643cbb4de37b1389"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  17031,
+                                                          "sha256":  "c9ba97ddf4a5d709b8b64b2969dbe3d127f7c776de0c290638ede7eaa83b7e8d",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  32578,
+                                                           "sha256":  "3f4c98706e8661f8500c9be582ef942c292a90b99b32a959a6b87824dd98f803",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/ricochet/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "ricochet",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13800,
+                                                         "sha256":  "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11165,
+                                                         "sha256":  "5310b0cf63c799da87b1ae16dfb9062c9da373fac4f34c5a643cbb4de37b1389"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  28505,
+                                                          "sha256":  "32432c27890faea4997be007079d51c0e0b52ca4e4073fc4239f10f37052af70",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  32564,
+                                                           "sha256":  "44b7375d356e34b1717f47877f3004f1e591adf5c2486a46a6c6be984b6e03a6",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/ricochet/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "ricochet",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13800,
+                                                         "sha256":  "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11165,
+                                                         "sha256":  "5310b0cf63c799da87b1ae16dfb9062c9da373fac4f34c5a643cbb4de37b1389"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  40375,
+                                                          "sha256":  "e64357fd99e4401b737e0c7e401da72300fc2018b21691b9056ffc03c0ddd1a3",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  33174,
+                                                           "sha256":  "60432d3d4c651670298c0cc2814d54389a1cb95c0b9839ae16513002ca2a64d4",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/ricochet/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "ricochet",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13800,
+                                                         "sha256":  "9d576038ead1217a3e117e5eab2f9518b65d9fa55a73040e155b72c61539df8c",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11165,
+                                                         "sha256":  "5310b0cf63c799da87b1ae16dfb9062c9da373fac4f34c5a643cbb4de37b1389"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  38692,
+                                                          "sha256":  "6d1adfe36bfbe606b6c4a71a5cc7968639f8466481b1d3a13c26e94f61f3d3f9",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  31599,
+                                                           "sha256":  "1d1e20fc835516c6cc4bc4993d0768a8b2d3a0599170f8b54f6d0cf8d9321820",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/shaft/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "shaft",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  19796,
+                                                         "sha256":  "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  16624,
+                                                         "sha256":  "0494f65dae4ad67268bff340cacd74ab82582c39408fa58823b10ab09b9ae7df"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  30825,
+                                                          "sha256":  "5521f0e2139a8eabc412ebf042943869b9ca18d68830d99016d14f083ce16b42",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  74039,
+                                                           "sha256":  "9985aa7688ce34294d3c7202e23b17c765d9476aa8a82390093404d77d6881be",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/shaft/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "shaft",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  19796,
+                                                         "sha256":  "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  16624,
+                                                         "sha256":  "0494f65dae4ad67268bff340cacd74ab82582c39408fa58823b10ab09b9ae7df"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  47153,
+                                                          "sha256":  "b6baf715ae31f7bbbc12f12eeb350c1f513676e6309a8c4704b706e8de435b40",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  72881,
+                                                           "sha256":  "a7203babb6bb0d1d801a911fe29f5775f96031c7edcda637eba929acd6645a03",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/shaft/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "shaft",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  19796,
+                                                         "sha256":  "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  16624,
+                                                         "sha256":  "0494f65dae4ad67268bff340cacd74ab82582c39408fa58823b10ab09b9ae7df"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  83344,
+                                                          "sha256":  "824f54e311346841a8425c4be9274114008e3b72aa71e4f79f2618e1b36c91e2",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  74879,
+                                                           "sha256":  "72f2ae0d10a6e4e0d8c5bf54f0a9d683ea8a48e9de02bf12f3fd65b4b23a525d",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/shaft/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "shaft",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  19796,
+                                                         "sha256":  "3c76b296f08bf5897e803a133b1f9c10b2d6f8d5acbc70ff2b98cb73dd536ddf",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  16624,
+                                                         "sha256":  "0494f65dae4ad67268bff340cacd74ab82582c39408fa58823b10ab09b9ae7df"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  91160,
+                                                          "sha256":  "3b2b0366b2bf3abfd9b78b6968f8b2369b1272f8ec0070c61893b86165465d3d",
+                                                          "width":  512,
+                                                          "height":  512,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  73378,
+                                                           "sha256":  "c86ea8532f00dc115dbaaa8d2d65227af5d36c81ce2ec568cd2b71a9ecff7a92",
+                                                           "width":  512,
+                                                           "height":  512,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/smoky/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "smoky",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  6892,
+                                                         "sha256":  "db565519b5414460f0c9a465f599aa27fbbde74dd27d1117b7562845ab45810e",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7311,
+                                                         "sha256":  "969210128d4bab01d47f7d0b98a612d4be8ffccc21ffe9c49c0bb8a83e380926"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  5067,
+                                                          "sha256":  "f7e2f70baa614ac69de69f03f1aab107a3d3faf757326348ec8340fb660b35c4",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  21101,
+                                                           "sha256":  "066b0e624e23593d07850bd7a8cc2151ae0f2bb9f48eebd5546f48482735377c",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/smoky/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "smoky",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  6892,
+                                                         "sha256":  "db565519b5414460f0c9a465f599aa27fbbde74dd27d1117b7562845ab45810e",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  7311,
+                                                         "sha256":  "969210128d4bab01d47f7d0b98a612d4be8ffccc21ffe9c49c0bb8a83e380926"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  22854,
+                                                          "sha256":  "979bdfb8395308e63f9e36a08e12fb461afb470044d70874e7d434f766992b6c",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  21105,
+                                                           "sha256":  "e49c5f057b54a77fa6364f092e0d954712ba45860ecad035ea8fbecc488d8d7e",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/smoky/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "smoky",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  9600,
+                                                         "sha256":  "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9265,
+                                                         "sha256":  "69f0b1f5805045ed63d243e47595f37fea3c91b0d50f3dcc0d0c2de2af8df333"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  28320,
+                                                          "sha256":  "c89f5a15a0a32ac80711c9cf27b8bdd11b96ad1e7c9e4d9ed05ee697d32af4bc",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  23730,
+                                                           "sha256":  "e2847335e806dbf90e61c80c447fe4945e454019f41e3e797f25e573a56cd297",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/smoky/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "smoky",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  9600,
+                                                         "sha256":  "c09e789b952c8b114c37e2247795ba930c0713cf00e1f0569ad2350de7a5aac0",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  9265,
+                                                         "sha256":  "69f0b1f5805045ed63d243e47595f37fea3c91b0d50f3dcc0d0c2de2af8df333"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  27206,
+                                                          "sha256":  "624270a893fce62fdd3aa7612bb776354858c4cb6bedbeac00ca691e14f224f1",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  23144,
+                                                           "sha256":  "d9c9c86aa58db08f6bb6f14db8cc34c17f21b007849e101a4e3b8b2a50636bb0",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/thunder/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "thunder",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11980,
+                                                         "sha256":  "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10254,
+                                                         "sha256":  "2248a999f58342c4f8ed546534b2baee54f7a7207431a7dfe302bb02d6d4eea0"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  3601,
+                                                          "sha256":  "58758eb0b6f5028b38ad5680b4c04254394dc052138164b562891439e9b4ebd8",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  26680,
+                                                           "sha256":  "cd020904104cdc9974d27bc22a57fe6d248a96ad6d5e3f617c4527467b50de56",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/thunder/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "thunder",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11980,
+                                                         "sha256":  "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10254,
+                                                         "sha256":  "2248a999f58342c4f8ed546534b2baee54f7a7207431a7dfe302bb02d6d4eea0"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  19678,
+                                                          "sha256":  "c092114ba59f56f0d446b4d9c0f0d169ad3da01e54b6621d76ba3d6befceaa31",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  26407,
+                                                           "sha256":  "1a2be82b96089416d4e9f68f98dde8040b1137776fa70c94c6404aca05ba4f6a",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/thunder/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "thunder",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11980,
+                                                         "sha256":  "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10254,
+                                                         "sha256":  "2248a999f58342c4f8ed546534b2baee54f7a7207431a7dfe302bb02d6d4eea0"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  21794,
+                                                          "sha256":  "dcb3f0e77d3b98279e4b79f5e9421623fddedb3be7047f29cf8d5331e36a4165",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  26284,
+                                                           "sha256":  "0bb998a27ead9138e3a6c67f195f08837173b6a7cf0d8c0fa306003bccdc8ad7",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/thunder/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "thunder",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11980,
+                                                         "sha256":  "8695444da23505fa55e83c43b4b3069f4446abcad8a2f809201352041d497e49",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  10254,
+                                                         "sha256":  "2248a999f58342c4f8ed546534b2baee54f7a7207431a7dfe302bb02d6d4eea0"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  22707,
+                                                          "sha256":  "f2a7551a5a87c3e982c355af0288788fbf676cd8008a8fcf3909558202ee30ee",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  26012,
+                                                           "sha256":  "ac98a7f7b6fefc530800fe571556eae94227d9037ef3316eec86a700791d46a6",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/twins/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "twins",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10876,
+                                                         "sha256":  "24437da8aca4fa3ed1eac8e39a096ec0972b84a274e7f3d672e87a59dffd6f2a",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11302,
+                                                         "sha256":  "a11a0c196849c1b9323aff0b588e3c5692df7ebf70f0ed53b3800cc9d017e0d8"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  13618,
+                                                          "sha256":  "ef0647b5eab7bf4a4b6ad8f16c74ee8715930362e3782402b8f25d7557057006",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  39027,
+                                                           "sha256":  "cc7d4acb250d2c47e7a65470f70f43cbb655a447a34fd8ae2c355083fb4b2f92",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/twins/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "twins",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  10876,
+                                                         "sha256":  "24437da8aca4fa3ed1eac8e39a096ec0972b84a274e7f3d672e87a59dffd6f2a",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11302,
+                                                         "sha256":  "a11a0c196849c1b9323aff0b588e3c5692df7ebf70f0ed53b3800cc9d017e0d8"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  38241,
+                                                          "sha256":  "e8b885c9a5cc19561696b23850621027c72b95c040d1e74ccc08cb4e4f0211bb",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  38577,
+                                                           "sha256":  "09bf8b7946200356992b6ec7a4b1f041e846d40f744aa3af2c35b9235132b9fd",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/twins/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "twins",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  11740,
+                                                         "sha256":  "bc3ed16cd747665bf46f8f53ba62c31aa3ee5c5595301c70ba57d2b389728735",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  11930,
+                                                         "sha256":  "668eb2d079ce10abdf0d838952dd2b6e6269ba984051035154d7349750cdd710"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  42501,
+                                                          "sha256":  "b32f3c59a6af4d4c3b5ae5ae407c390bdab2fa6adb07a048dca57226527de7f7",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  36889,
+                                                           "sha256":  "525a8b5ae53cf62082f25e4242945db19c60daca2b9ea9f9995cf912b5d9e1b1",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/twins/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "twins",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  13832,
+                                                         "sha256":  "fb86f672ab6f9dde15c21a80c44bd09d54fe04919a6d80bc5faf27a5130669ea",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  13360,
+                                                         "sha256":  "a94f9bd519f4f906e6b2d19d6a380f4d87577dfc9d3e3decd1023d1d3da7ce39"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  48318,
+                                                          "sha256":  "6758f1e6df04c9b5ce1ffdf5cc7f7974c5cddf80b8a21fb36f9b31a5c873e91a",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  40315,
+                                                           "sha256":  "1bb3a4bad69a78d28b136e0a8966b3b9b903f9812a5929f367a21bea892cdf40",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/vulcan/m0",
+                        "kind":  "turrets",
+                        "catalogId":  "vulcan",
+                        "modification":  0,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  29364,
+                                                         "sha256":  "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  23190,
+                                                         "sha256":  "d3f0e9d7c0c0c6b466113b63392fbbe813b26ed0e1d4838546e436d769bc8850"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  31668,
+                                                          "sha256":  "038a3055211353128812e1fac474fa88ee3e92f408cb7ec2602536ed1168930c",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  49439,
+                                                           "sha256":  "1825fc9a2d4730989e9ad57af3335d1df5548a604381188c998506dd9800c53c",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/vulcan/m1",
+                        "kind":  "turrets",
+                        "catalogId":  "vulcan",
+                        "modification":  1,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  29364,
+                                                         "sha256":  "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  23190,
+                                                         "sha256":  "d3f0e9d7c0c0c6b466113b63392fbbe813b26ed0e1d4838546e436d769bc8850"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  65672,
+                                                          "sha256":  "487ec8a992a3a91b4f84a295879538e2be67595b95d9cf11991044d199c02fd8",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  45912,
+                                                           "sha256":  "bd62d1f17f4eb5f878b785874f8fcc6ac8962ef7750f984b287e811792ea893f",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/vulcan/m2",
+                        "kind":  "turrets",
+                        "catalogId":  "vulcan",
+                        "modification":  2,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  29364,
+                                                         "sha256":  "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  23190,
+                                                         "sha256":  "d3f0e9d7c0c0c6b466113b63392fbbe813b26ed0e1d4838546e436d769bc8850"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  61399,
+                                                          "sha256":  "3b15fc074f965c3025cbb494802f8980888716c40d5c2c08741bcae20833e31b",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  44515,
+                                                           "sha256":  "cf4af03e3adac3d6014c0ac427327e45de223c38b80f6bc7e558186444ecb350",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    },
+                    {
+                        "part":  "turrets/vulcan/m3",
+                        "kind":  "turrets",
+                        "catalogId":  "vulcan",
+                        "modification":  3,
+                        "files":  {
+                                      "object.a3d":  {
+                                                         "bytes":  29364,
+                                                         "sha256":  "1496cdfdbc95b79ef8d265a43255a99926b35b568a42216a8e519c48b43ac29d",
+                                                         "signature":  "A3D",
+                                                         "version":  3,
+                                                         "rootLengthMatches":  true,
+                                                         "olderThan3ds":  false
+                                                     },
+                                      "object.3ds":  {
+                                                         "bytes":  23190,
+                                                         "sha256":  "d3f0e9d7c0c0c6b466113b63392fbbe813b26ed0e1d4838546e436d769bc8850"
+                                                     },
+                                      "details.png":  {
+                                                          "bytes":  54005,
+                                                          "sha256":  "01b34763ce31529b01d93eae940d7bc19132f70ff6da8c43c82959964482c539",
+                                                          "width":  256,
+                                                          "height":  256,
+                                                          "pixelFormat":  "Format32bppArgb"
+                                                      },
+                                      "lightmap.jpg":  {
+                                                           "bytes":  61484,
+                                                           "sha256":  "7a11acf05504df189b4193af096a8e238c89b07fa56684a12ee652735e62de51",
+                                                           "width":  256,
+                                                           "height":  256,
+                                                           "pixelFormat":  "Format24bppRgb"
+                                                       }
+                                  }
+                    }
+                ]
+}

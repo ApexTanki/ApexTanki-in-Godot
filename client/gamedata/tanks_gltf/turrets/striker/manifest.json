@@ -1,0 +1,183 @@
+{
+	"converted_variants": 4,
+	"entries": [
+		{
+			"bytes": 222320,
+			"drawn_objects": [
+				"turret"
+			],
+			"laser": [
+				-0.0016005897196009755,
+				0.864672064781189,
+				-0.03222797438502312
+			],
+			"markers": [
+				"turret",
+				"muzzle1",
+				"muzzle2",
+				"muzzle3",
+				"muzzle4",
+				"fmnt",
+				"laser"
+			],
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/turrets/striker/m0/object.glb",
+			"part": "turrets/striker/m0",
+			"sha256": "1f18f11d0451624e24606411a84abd0e461851adc3c5b0731f2f4f87a9c61e53",
+			"sources": {
+				"details.png": {
+					"bytes": 57959,
+					"sha256": "09245ff89f99a7110a739cb6ccdb3753c67d583b4cfcf81cc61f2659ebcdbcda"
+				},
+				"lightmap.jpg": {
+					"bytes": 59081,
+					"sha256": "c186bbb126c5a7bcbbb8722a4c9ae4e99c567e2cac93b4d74a8550624522cbe6"
+				},
+				"model.3ds": {
+					"bytes": 20351,
+					"sha256": "7e792e92c71dd40f7ac89c52ddd48ef4ddfa76eaad65037501a47d7a8c3be848"
+				}
+			},
+			"triangles": 232,
+			"vertices": 567
+		},
+		{
+			"bytes": 256316,
+			"drawn_objects": [
+				"turret"
+			],
+			"laser": [
+				-0.0016005897196009755,
+				0.864672064781189,
+				-0.03222797438502312
+			],
+			"markers": [
+				"turret",
+				"muzzle1",
+				"muzzle2",
+				"muzzle3",
+				"muzzle4",
+				"fmnt",
+				"laser"
+			],
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/turrets/striker/m1/object.glb",
+			"part": "turrets/striker/m1",
+			"sha256": "b8a9153971783c5d99d0f0d2059c90f1c34eb4b1d48b91acbbf3b1d59c5da0ba",
+			"sources": {
+				"details.png": {
+					"bytes": 99611,
+					"sha256": "8ce32fb4dcb03ff9bffa042a4f7a542fa85c6995130a7bd4a9ef39d2e9c635ff"
+				},
+				"lightmap.jpg": {
+					"bytes": 52589,
+					"sha256": "c9672728d9ba22c2ddb88b676351118507a6ac93ff8b921543a62f3d21d407aa"
+				},
+				"model.3ds": {
+					"bytes": 20351,
+					"sha256": "7e792e92c71dd40f7ac89c52ddd48ef4ddfa76eaad65037501a47d7a8c3be848"
+				}
+			},
+			"triangles": 232,
+			"vertices": 567
+		},
+		{
+			"bytes": 272648,
+			"drawn_objects": [
+				"turret"
+			],
+			"laser": [
+				-0.0016005897196009755,
+				0.864672064781189,
+				-0.03222797438502312
+			],
+			"markers": [
+				"turret",
+				"muzzle1",
+				"muzzle2",
+				"muzzle3",
+				"muzzle4",
+				"fmnt",
+				"laser"
+			],
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/turrets/striker/m2/object.glb",
+			"part": "turrets/striker/m2",
+			"sha256": "b75767312c9068b50752dc51417f30aec7139726bace30556f1dc25456c2c321",
+			"sources": {
+				"details.png": {
+					"bytes": 97695,
+					"sha256": "6ac17a07159bbdca1b6ea467760a35bc914b6ada7e7f889c2d1242d8109017b5"
+				},
+				"lightmap.jpg": {
+					"bytes": 64050,
+					"sha256": "e11949c856292066b281361b299641040eaf4e3bb3fcd3c5156d21674dd092da"
+				},
+				"model.3ds": {
+					"bytes": 20351,
+					"sha256": "7e792e92c71dd40f7ac89c52ddd48ef4ddfa76eaad65037501a47d7a8c3be848"
+				}
+			},
+			"triangles": 232,
+			"vertices": 567
+		},
+		{
+			"bytes": 238116,
+			"drawn_objects": [
+				"turret",
+				"barrel_r",
+				"barrel_l"
+			],
+			"laser": [
+				0.0,
+				0.7685383558273315,
+				-0.14478656649589539
+			],
+			"markers": [
+				"turret",
+				"muzzle1",
+				"muzzle2",
+				"muzzle3",
+				"muzzle4",
+				"fmnt",
+				"laser"
+			],
+			"meshes": 1,
+			"ok": true,
+			"original_images_embedded": 2,
+			"output": "<local>/MY PROJECT/client/gamedata/tanks_gltf/turrets/striker/m3/object.glb",
+			"part": "turrets/striker/m3",
+			"sha256": "6a1e0c385d38ccc94642577a171de2d11822e88af6c91673491ecc4e644d1917",
+			"sources": {
+				"details.png": {
+					"bytes": 67935,
+					"sha256": "4af523a82f1d351b8277d985ea57cae344830e58e10ef2218da480785062a384"
+				},
+				"lightmap.jpg": {
+					"bytes": 63960,
+					"sha256": "f79ab8aea2d1edac4aaf8472a3a556e9ee1d60793c980053dfc24e0f812cfc7c"
+				},
+				"model.3ds": {
+					"bytes": 27359,
+					"sha256": "d688ec33642e08e86fdfbcd6683a31752a5f9d07faa1dee2772c395890aef2b2"
+				}
+			},
+			"triangles": 232,
+			"vertices": 569
+		}
+	],
+	"expected_variants": 4,
+	"failures": [],
+	"format": "glTF 2.0 binary",
+	"item": "striker",
+	"output_root": "<local>/MY PROJECT/client/gamedata/tanks_gltf",
+	"schema": "arena_striker_models",
+	"staging": "<local>/MY PROJECT/client/gamedata/striker_src",
+	"version": 1
+}
