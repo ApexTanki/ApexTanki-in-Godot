@@ -1,0 +1,3341 @@
+{
+  "schema": "arena.m4_progression/1",
+  "generatedBy": "server/tools/progression/derive_m4.js",
+  "decision": "owner 2026-10-25: M4 for every turret and hull; M2/M3 pulled earlier; micro-upgrades stay removed (fully upgraded M4 = M4); M4 reuses the M3 art; bots follow the same gates",
+  "rankRule": "turrets: the owner table of 2026-11-05 (OWNER_TURRET_RANKS, M4 = legend for all). Hulls (feeds only their M4 row): RSC tier t = ladder number of M1; M0, M1 kept; M2 = t+6, M3 = t+12, M4 = t+17",
+  "priceRule": {
+    "text": "M4 = round100(M3 x factor); factor = M3+ cost of the 2017-2018 economy / mean M3 price of the category",
+    "turretFactor": 1.871383,
+    "hullFactor": 1.765,
+    "turretM3Mean": 243616.67,
+    "hullM3Mean": 220000,
+    "m3plusTurretCost": 455900,
+    "m3plusHullCost": 388300
+  },
+  "statRule": "M4 = M3 x (2018 M3+ / M3) per stat; constant stats stay; no step larger than the largest M0..M3 step or against the M0..M3 trend",
+  "items": {
+    "smoky": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 8,
+      "oldRanks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_5",
+        "brigadier"
+      ],
+      "ranks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_5",
+        "brigadier",
+        "legend"
+      ],
+      "prices": [
+        0,
+        7100,
+        61400,
+        200000,
+        374300
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_damage_hp",
+          "wikiM3": 370.59,
+          "wikiM3plus": 420,
+          "wikiRatio": 1.1333,
+          "m3": 370,
+          "m4": 419,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_damage_hp",
+          "wikiM3": 574.71,
+          "wikiM3plus": 650,
+          "wikiRatio": 1.131,
+          "m3": 574,
+          "m4": 649,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "reload_time_sec",
+          "wikiM3": 1.494,
+          "wikiM3plus": 1.4,
+          "wikiRatio": 0.9371,
+          "m3": 1300,
+          "m4": 1218,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force",
+          "wikiM3": 287.65,
+          "wikiM3plus": 330,
+          "wikiRatio": 1.1472,
+          "m3": 3.3,
+          "m4": 3.7859,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 176.47,
+          "wikiM3plus": 200,
+          "wikiRatio": 1.1333,
+          "m3": 2.5,
+          "m4": 2.8333,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.maxDamageRadiusM",
+          "wiki": "range_of_max_damage_m",
+          "wikiM3": 92.94,
+          "wikiM3plus": 100,
+          "wikiRatio": 1.076,
+          "m3": 60,
+          "m4": 64.56,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 138.24,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0851,
+          "m3": 180,
+          "m4": 195.31,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 108.24,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.1086,
+          "m3": 2.1399481958702475,
+          "m4": 2.3724481107208955,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 108.24,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.1086,
+          "m3": 3.4800119955514934,
+          "m4": 3.858106425223385,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "smoky_m3",
+        "rankId": "legend",
+        "price": 374300,
+        "shotsData": {
+          "reloadMs": 1218,
+          "autoAimingUpRad": 0.15707963267948966,
+          "autoAimingDownRad": 0.20943951023931956,
+          "numRaysUp": 72,
+          "numRaysDown": 96,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 64.56,
+          "minDamageRadiusM": 195.31,
+          "minDamagePercent": 10,
+          "specialEntity": {}
+        },
+        "damage": {
+          "rangeFrom": 419,
+          "rangeTo": 649,
+          "weakening": {
+            "fromM": 64.56,
+            "toM": 195.31,
+            "minFraction": 0.1
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.3724481107208955,
+          "turretTurnAccelerationRadS2": 3.858106425223385,
+          "impactForce": 3.7859,
+          "kickback": 2.8333
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "DAMAGE_FROM": 419,
+          "DAMAGE_TO": 649,
+          "IMPACT_FORCE": 379,
+          "TURRET_TURN_SPEED": 135.9,
+          "CRITICAL_HIT_CHANCE": 20,
+          "CRITICAL_HIT_DAMAGE": 100
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/smoky.json:341-350; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 419,
+            "to": 649
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/smoky.json:354-356; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 379
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/smoky.json:358-360; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 135.9
+          },
+          {
+            "property": "CRITICAL_HIT_CHANCE",
+            "sort": 23,
+            "cite": "W/smoky.json:362-364; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:80",
+            "value": 20
+          },
+          {
+            "property": "CRITICAL_HIT_DAMAGE",
+            "sort": 24,
+            "cite": "W/smoky.json:366-368; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:81",
+            "value": 100
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 6246.74,
+          "kickbackImpulseNs": 4674.95,
+          "turretRotationSpeedDegS": 135.93,
+          "critChancePercent": 20,
+          "critDamageBonusPercent": 100,
+          "critMultiplier": 2
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/smoky.json:338-339",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:26 (value 23) = docs/RANKS.md ladder #23",
+          "damage": "derive_m4.js from M3 W/smoky.json:371-380",
+          "physics": "derive_m4.js from M3 W/smoky.json:383-387",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:500-511",
+          "displayProperties": "derive_m4.js from M3 W/smoky.json:340-368"
+        }
+      }
+    },
+    "firebird": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 8,
+      "oldRanks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_5",
+        "brigadier"
+      ],
+      "ranks": [
+        "private",
+        "master_sergeant",
+        "third_lieutenant",
+        "general",
+        "legend"
+      ],
+      "prices": [
+        100,
+        7100,
+        61400,
+        210000,
+        393000
+      ],
+      "steps": [
+        {
+          "field": "damage.fixed",
+          "wiki": "damage_hp_sec",
+          "wikiM3": 582.35,
+          "wikiM3plus": 700,
+          "wikiRatio": 1.202,
+          "m3": 680,
+          "m4": 817,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 18.82,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0627,
+          "m3": 30,
+          "m4": 31.88,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.range",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 18.82,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0627,
+          "m3": 25,
+          "m4": 26.57,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 2.900737217,
+          "m4": 3.2875752364941446,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 1.3264502315156905,
+          "m4": 1.3264502315156905,
+          "note": "constant over M0..M3"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "flamethrower_m3",
+        "rankId": "legend",
+        "price": 393000,
+        "shotsData": {
+          "reloadMs": 0,
+          "autoAimingUpRad": 0,
+          "autoAimingDownRad": 0,
+          "numRaysUp": 0,
+          "numRaysDown": 0,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 5,
+          "minDamageRadiusM": 31.88,
+          "minDamagePercent": 50,
+          "specialEntity": {
+            "coneAngle": 0.3490658503988659,
+            "range": 26.57,
+            "energyCapacity": 10000,
+            "energyDischargeSpeed": 2000,
+            "energyRechargeSpeed": 909,
+            "tickIntervalMsec": 500
+          }
+        },
+        "damage": {
+          "fixed": 817,
+          "weakening": {
+            "fromM": 5,
+            "toM": 31.88,
+            "minFraction": 0.5
+          },
+          "streamGarage": {
+            "capacity": 10000,
+            "charge": 909,
+            "discharge": 2000,
+            "interval": 500,
+            "note": "parsed by the RSC server into WeaponDamage.Stream and read by nothing (K/garage/ServerEntities.kt:291-296)"
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 3.2875752364941446,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 1.75,
+          "kickback": 1.4043
+        },
+        "physicsSource": "NO garage physics block: policy missingPhysicsBlock (spec O-W16, A-9)",
+        "physicsWireFallback": {
+          "turretRotationSpeedRadS": 1.2473868164003472,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 1.75,
+          "kickback": 1.4043
+        },
+        "displayProperties": {
+          "DAMAGE_PER_PERIOD": 817,
+          "WEAPON_RELOAD_TIME": 11,
+          "TURRET_TURN_SPEED": 188.4,
+          "WEAPON_MIN_DAMAGE_RADIUS": 31.9,
+          "FLAME_TEMPERATURE_LIMIT": 20
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE_PER_SECOND",
+            "sort": 3,
+            "cite": "W/flamethrower.json:602-607; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:59",
+            "value": 817
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/flamethrower.json:611-616; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 11
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/flamethrower.json:620-622; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 188.4
+          },
+          {
+            "property": "SHOT_RANGE",
+            "sort": 9,
+            "cite": "W/flamethrower.json:624-629; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:66",
+            "value": 31.9
+          },
+          {
+            "property": "FIRE_DAMAGE",
+            "sort": 25,
+            "cite": "W/flamethrower.json:633-638; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:82",
+            "value": 20
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 2887.5,
+          "kickbackImpulseNs": 2317.095,
+          "turretRotationSpeedDegS": 188.4,
+          "fireTimeS": 5,
+          "fullRechargeS": 11.0011,
+          "ticksPerFullCharge": 10,
+          "coneHalfAngleRad": 0.174532925,
+          "rangeM": 26.57
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/flamethrower.json:599-600",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:26 (value 23) = docs/RANKS.md ladder #23",
+          "damage": "derive_m4.js from M3 W/flamethrower.json:643-656",
+          "physics": "derive_m4.js from M3 TURRET_TURN_SPEED W/flamethrower.json:622; K/garage/ServerEntities.kt:338-343",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:62-79",
+          "displayProperties": "derive_m4.js from M3 W/flamethrower.json:601-638"
+        },
+        "protlvkTurnAccelerationDeg": 263.7
+      }
+    },
+    "twins": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 9,
+      "oldRanks": [
+        "private",
+        "first_sergeant",
+        "third_lieutenant",
+        "major_general"
+      ],
+      "ranks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_5",
+        "brigadier",
+        "legend"
+      ],
+      "prices": [
+        350,
+        12350,
+        70300,
+        220000,
+        411700
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_damage_hp",
+          "wikiM3": 166.47,
+          "wikiM3plus": 190,
+          "wikiRatio": 1.1413,
+          "m3": 166,
+          "m4": 189,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_damage_hp",
+          "wikiM3": 196.47,
+          "wikiM3plus": 220,
+          "wikiRatio": 1.1198,
+          "m3": 196,
+          "m4": 219,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "reload_time_sec",
+          "wikiM3": 0.289,
+          "wikiM3plus": 0.265,
+          "wikiRatio": 0.917,
+          "m3": 250,
+          "m4": 250,
+          "note": "constant over M0..M3"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force",
+          "wikiM3": 138.82,
+          "wikiM3plus": 160,
+          "wikiRatio": 1.1526,
+          "m3": 1.6,
+          "m4": 1.8261,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 27.65,
+          "wikiM3plus": 30,
+          "wikiRatio": 1.085,
+          "m3": 0.5,
+          "m4": 0.5,
+          "note": "wiki step against the M0..M3 trend: kept M3"
+        },
+        {
+          "field": "shotsData.specialEntity.speed",
+          "wiki": "projectile_speed_m_sec",
+          "wikiM3": 75.29,
+          "wikiM3plus": 80,
+          "wikiRatio": 1.0626,
+          "m3": 80,
+          "m4": 85,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.distance",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 75.29,
+          "wikiM3plus": 80,
+          "wikiRatio": 1.0626,
+          "m3": 80,
+          "m4": 85,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 75.29,
+          "wikiM3plus": 80,
+          "wikiRatio": 1.0626,
+          "m3": 80,
+          "m4": 85,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 133.53,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.1233,
+          "m3": 2.3500858378103646,
+          "m4": 2.6359707692870358,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 133.53,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.1233,
+          "m3": 3.850021796974292,
+          "m4": 4.324895301027063,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "twins_m3",
+        "rankId": "legend",
+        "price": 411700,
+        "shotsData": {
+          "reloadMs": 250,
+          "autoAimingUpRad": 0.22689280275926285,
+          "autoAimingDownRad": 0.2792526803190927,
+          "numRaysUp": 104,
+          "numRaysDown": 128,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 15,
+          "minDamageRadiusM": 85,
+          "minDamagePercent": 20,
+          "specialEntity": {
+            "distance": 85,
+            "shellRadius": 0.5,
+            "speed": 85
+          }
+        },
+        "damage": {
+          "rangeFrom": 189,
+          "rangeTo": 219,
+          "weakening": {
+            "fromM": 15,
+            "toM": 85,
+            "minFraction": 0.2
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.6359707692870358,
+          "turretTurnAccelerationRadS2": 4.324895301027063,
+          "impactForce": 1.8261,
+          "kickback": 0.5
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "DAMAGE_FROM": 189,
+          "DAMAGE_TO": 219,
+          "IMPACT_FORCE": 183,
+          "TURRET_TURN_SPEED": 151.1,
+          "WEAPON_MIN_DAMAGE_RADIUS": 85,
+          "WEAPON_MIN_DAMAGE_PERCENT": 20
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/twins.json:443-452; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 189,
+            "to": 219
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/twins.json:456-458; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 183
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/twins.json:460-462; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 151.1
+          },
+          {
+            "property": "SHOT_RANGE",
+            "sort": 9,
+            "cite": "W/twins.json:464-469; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:66",
+            "value": 85
+          },
+          {
+            "property": "WEAPON_MIN_DAMAGE_PERCENT",
+            "sort": 30,
+            "cite": "W/twins.json:473-475; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:67",
+            "value": 20
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 3013.07,
+          "kickbackImpulseNs": 825,
+          "turretRotationSpeedDegS": 151.03,
+          "shellFlightLimitM": 85
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/twins.json:440-441",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:27 (value 24) = docs/RANKS.md ladder #24",
+          "damage": "derive_m4.js from M3 W/twins.json:478-487",
+          "physics": "derive_m4.js from M3 W/twins.json:490-494",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:532-546",
+          "displayProperties": "derive_m4.js from M3 W/twins.json:442-475"
+        }
+      }
+    },
+    "railgun": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 10,
+      "oldRanks": [
+        "gefreiter",
+        "sergeant_major",
+        "second_lieutenant",
+        "lieutenant_general"
+      ],
+      "ranks": [
+        "sergeant",
+        "warrant_officer_4",
+        "colonel",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        500,
+        17600,
+        79200,
+        230000,
+        430400
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_damage_hp",
+          "wikiM3": 703.53,
+          "wikiM3plus": 800,
+          "wikiRatio": 1.1371,
+          "m3": 752,
+          "m4": 855,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_damage_hp",
+          "wikiM3": 1414.12,
+          "wikiM3plus": 1600,
+          "wikiRatio": 1.1314,
+          "m3": 1414,
+          "m4": 1600,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "reload_sec",
+          "wikiM3": 4.124,
+          "wikiM3plus": 3.7,
+          "wikiRatio": 0.8972,
+          "m3": 4440,
+          "m4": 3984,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force",
+          "wikiM3": 548.82,
+          "wikiM3plus": 650,
+          "wikiRatio": 1.1844,
+          "m3": 7,
+          "m4": 8.1014,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 264.71,
+          "wikiM3plus": 300,
+          "wikiRatio": 1.1333,
+          "m3": 3,
+          "m4": 3.2874,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.chargingTimeMsec",
+          "wiki": "charge_time_sec",
+          "wikiM3": 3.024,
+          "wikiM3plus": 2.6,
+          "wikiRatio": 0.8598,
+          "m3": 1060,
+          "m4": 1026,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.weakeningCoeff",
+          "wiki": "penetrating_power",
+          "wikiM3": 88.24,
+          "wikiM3plus": 100,
+          "wikiRatio": 1.1333,
+          "m3": 1,
+          "m4": 1,
+          "note": "kept at its ceiling 1"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 82.94,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0851,
+          "m3": 1.6999506914424771,
+          "m4": 1.8446535113313594,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 82.94,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0851,
+          "m3": 1.7599900177110819,
+          "m4": 1.90980349160836,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "railgun_m3",
+        "rankId": "legend",
+        "price": 430400,
+        "shotsData": {
+          "reloadMs": 3984,
+          "autoAimingUpRad": 0.10471975511965978,
+          "autoAimingDownRad": 0.15707963267948966,
+          "numRaysUp": 48,
+          "numRaysDown": 72,
+          "hasWeakening": false,
+          "specialEntity": {
+            "chargingTimeMsec": 1026,
+            "weakeningCoeff": 1
+          }
+        },
+        "damage": {
+          "rangeFrom": 855,
+          "rangeTo": 1600
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 1.8446535113313594,
+          "turretTurnAccelerationRadS2": 1.90980349160836,
+          "impactForce": 8.1014,
+          "kickback": 3.2874
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "DAMAGE_FROM": 855,
+          "DAMAGE_TO": 1600,
+          "IMPACT_FORCE": 810,
+          "WEAPON_RELOAD_TIME": 3.98,
+          "TURRET_TURN_SPEED": 105.7,
+          "WEAPON_WEAKENING_COEFF": 100
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/railgun.json:506-515; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 855,
+            "to": 1600
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/railgun.json:519-521; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 810
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/railgun.json:523-528; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 3.98
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/railgun.json:532-534; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 105.7
+          },
+          {
+            "property": "WEAPON_WEAKENING_COEFF",
+            "sort": 28,
+            "cite": "W/railgun.json:536-538; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:79",
+            "value": 100
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 13367.31,
+          "kickbackImpulseNs": 5424.21,
+          "turretRotationSpeedDegS": 105.69,
+          "chargeMs": 1026,
+          "pierceCoeff": 1
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/railgun.json:503-504",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:28 (value 25) = docs/RANKS.md ladder #25",
+          "damage": "derive_m4.js from M3 W/railgun.json:541-545",
+          "physics": "derive_m4.js from M3 W/railgun.json:548-552",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:301-311",
+          "displayProperties": "derive_m4.js from M3 W/railgun.json:505-538"
+        }
+      }
+    },
+    "isida": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 11,
+      "oldRanks": [
+        "corporal",
+        "warrant_officer_1",
+        "first_lieutenant",
+        "general"
+      ],
+      "ranks": [
+        "sergeant",
+        "warrant_officer_1",
+        "captain",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        300,
+        22850,
+        88100,
+        250000,
+        467800
+      ],
+      "steps": [
+        {
+          "field": "damage.fixed",
+          "wiki": "damage_hp_sec",
+          "wikiM3": 882.35,
+          "wikiM3plus": 1000,
+          "wikiRatio": 1.1333,
+          "m3": 480,
+          "m4": 544,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.healFixed",
+          "wiki": "healing_hp_sec",
+          "wikiM3": 669.41,
+          "wikiM3plus": 760,
+          "wikiRatio": 1.1353,
+          "m3": 380,
+          "m4": 431,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.radius",
+          "wiki": "range_m",
+          "wikiM3": 18.82,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0627,
+          "m3": 22,
+          "m4": 23.38,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 2.3500858378103646,
+          "m4": 2.6127578902355113,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 3.850021796974292,
+          "m4": 4.363455002237581,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "isida_m3",
+        "rankId": "legend",
+        "price": 467800,
+        "shotsData": {
+          "reloadMs": 0,
+          "autoAimingUpRad": 0,
+          "autoAimingDownRad": 0,
+          "numRaysUp": 0,
+          "numRaysDown": 0,
+          "hasWeakening": false,
+          "specialEntity": {
+            "coneAngle": 0.3490658503988659,
+            "capacity": 10000,
+            "chargeRate": 1111,
+            "checkPeriodMsec": 500,
+            "dischargeIdleRate": 1420,
+            "dischargeDamageRate": 1420,
+            "dischargeHealingRate": 1420,
+            "radius": 23.38
+          }
+        },
+        "damage": {
+          "fixed": 544,
+          "healFixed": 431,
+          "streamGarage": {
+            "capacity": 10000,
+            "charge": 1111,
+            "discharge": 1420,
+            "interval": 500,
+            "note": "parsed by the RSC server into WeaponDamage.Stream and read by nothing (K/garage/ServerEntities.kt:291-296)"
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.6127578902355113,
+          "turretTurnAccelerationRadS2": 4.363455002237581,
+          "impactForce": 0,
+          "kickback": 0
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "ISIS_HEALING_PER_PERIOD": 431,
+          "DAMAGE_PER_PERIOD": 544,
+          "ISIS_SELF_HEALING_PERCENT": 50,
+          "WEAPON_RELOAD_TIME": 9,
+          "TURRET_TURN_SPEED": 149.8
+        },
+        "garageTable": [
+          {
+            "property": "ISIS_HEALING_PER_SECOND",
+            "sort": 1,
+            "cite": "W/isida.json:896-901; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:55",
+            "value": 431
+          },
+          {
+            "property": "ISIS_DAMAGE",
+            "sort": 2,
+            "cite": "W/isida.json:905-910; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:56",
+            "value": 544
+          },
+          {
+            "property": "ISIS_SELF_HEALING_PERCENT",
+            "sort": 3,
+            "cite": "W/isida.json:914-916; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:57",
+            "value": 50
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/isida.json:918-923; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 9
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/isida.json:927-929; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 149.8
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 0,
+          "kickbackImpulseNs": 0,
+          "turretRotationSpeedDegS": 149.7,
+          "beamTimeS": 7.0423,
+          "fullRechargeS": 9.0009,
+          "ticksPerFullCharge": 14,
+          "coneHalfAngleRad": 0.174532925,
+          "selfHealPercent": 50
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/isida.json:893-894",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:29 (value 26) = docs/RANKS.md ladder #26",
+          "damage": "derive_m4.js from M3 W/isida.json:932-944",
+          "physics": "derive_m4.js from M3 W/isida.json:948-952",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:619-635",
+          "displayProperties": "derive_m4.js from M3 W/isida.json:895-929"
+        }
+      }
+    },
+    "thunder": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 12,
+      "oldRanks": [
+        "master_corporal",
+        "warrant_officer_2",
+        "captain",
+        "marshal"
+      ],
+      "ranks": [
+        "sergeant",
+        "warrant_officer_4",
+        "colonel",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        1450,
+        28100,
+        97000,
+        270000,
+        505300
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_damage_hp",
+          "wikiM3": 650.59,
+          "wikiM3plus": 740,
+          "wikiRatio": 1.1374,
+          "m3": 650,
+          "m4": 739,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_damage_hp",
+          "wikiM3": 900,
+          "wikiM3plus": 1020,
+          "wikiRatio": 1.1333,
+          "m3": 900,
+          "m4": 1020,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "reload_sec",
+          "wikiM3": 2.465,
+          "wikiM3plus": 2.3,
+          "wikiRatio": 0.9331,
+          "m3": 2500,
+          "m4": 2333,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force",
+          "wikiM3": 287.65,
+          "wikiM3plus": 330,
+          "wikiRatio": 1.1472,
+          "m3": 3,
+          "m4": 3.4417,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 219.41,
+          "wikiM3plus": 250,
+          "wikiRatio": 1.1394,
+          "m3": 2.8043,
+          "m4": 3.1953,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.impactForce",
+          "wiki": "explosion_impact",
+          "wikiM3": 352.94,
+          "wikiM3plus": 400,
+          "wikiRatio": 1.1333,
+          "m3": 6,
+          "m4": 6.8,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.maxDamageRadiusM",
+          "wiki": "range_of_max_damage_m",
+          "wikiM3": 92.94,
+          "wikiM3plus": 100,
+          "wikiRatio": 1.076,
+          "m3": 70,
+          "m4": 74.82,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 138.24,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0851,
+          "m3": 140,
+          "m4": 149.64,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 108.24,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.1086,
+          "m3": 2.179916235740918,
+          "m4": 2.4167585762094435,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 108.24,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.1086,
+          "m3": 2.800031718974503,
+          "m4": 3.1042480254706244,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "thunder_m3",
+        "rankId": "legend",
+        "price": 505300,
+        "shotsData": {
+          "reloadMs": 2333,
+          "autoAimingUpRad": 0.15707963267948966,
+          "autoAimingDownRad": 0.20943951023931956,
+          "numRaysUp": 72,
+          "numRaysDown": 96,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 74.82,
+          "minDamageRadiusM": 149.64,
+          "minDamagePercent": 50,
+          "specialEntity": {
+            "impactForce": 6.8,
+            "radiusOfMaxSplashDamage": 0,
+            "minSplashDamagePercent": 25,
+            "splashDamageRadius": 12
+          }
+        },
+        "damage": {
+          "rangeFrom": 739,
+          "rangeTo": 1020,
+          "weakening": {
+            "fromM": 74.82,
+            "toM": 149.64,
+            "minFraction": 0.5
+          },
+          "splashGarage": {
+            "from": 0,
+            "to": 25,
+            "radiusM": 12,
+            "meaning": "{radiusOfMaxSplashDamage, minSplashDamagePercent, splashDamageRadius} (client reading, AS/obfuscation/buzoduhe/Lyfiqok.as:45)"
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.4167585762094435,
+          "turretTurnAccelerationRadS2": 3.1042480254706244,
+          "impactForce": 3.4417,
+          "kickback": 3.1953
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "DAMAGE_FROM": 739,
+          "DAMAGE_TO": 1020,
+          "IMPACT_FORCE": 344,
+          "WEAPON_RELOAD_TIME": 2.33,
+          "TURRET_TURN_SPEED": 138.5,
+          "WEAPON_MIN_DAMAGE_RADIUS": 74.8
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/thunder.json:286-295; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 739,
+            "to": 1020
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/thunder.json:299-301; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 344
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/thunder.json:303-308; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 2.33
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/thunder.json:312-314; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 138.5
+          },
+          {
+            "property": "SHOT_RANGE",
+            "sort": 9,
+            "cite": "W/thunder.json:316-321; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:66",
+            "value": 74.8
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 5678.81,
+          "kickbackImpulseNs": 5272.25,
+          "turretRotationSpeedDegS": 138.47,
+          "splashImpulseNs": 11220,
+          "splashFalloffAtEdge": 0.25
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/thunder.json:283-284",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:30 (value 27) = docs/RANKS.md ladder #27",
+          "damage": "derive_m4.js from M3 W/thunder.json:326-340",
+          "physics": "derive_m4.js from M3 W/thunder.json:343-347",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:688-703",
+          "displayProperties": "derive_m4.js from M3 W/thunder.json:285-321"
+        }
+      }
+    },
+    "hammer": {
+      "kind": "turret",
+      "source": "GarageCatalog.cs Turret(\"hammer\")",
+      "tier": 12,
+      "oldRanks": [
+        "private",
+        "corporal",
+        "sergeant",
+        "marshal"
+      ],
+      "ranks": [
+        "master_corporal",
+        "sergeant_major",
+        "first_lieutenant",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        1250,
+        19700,
+        78100,
+        223900,
+        419000
+      ]
+    },
+    "freeze": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 12,
+      "oldRanks": [
+        "master_corporal",
+        "warrant_officer_2",
+        "captain",
+        "marshal"
+      ],
+      "ranks": [
+        "private",
+        "master_sergeant",
+        "third_lieutenant",
+        "general",
+        "legend"
+      ],
+      "prices": [
+        200,
+        28100,
+        97000,
+        280000,
+        524000
+      ],
+      "steps": [
+        {
+          "field": "damage.fixed",
+          "wiki": "damage_hp_sec",
+          "wikiM3": 794.12,
+          "wikiM3plus": 900,
+          "wikiRatio": 1.1333,
+          "m3": 780,
+          "m4": 884,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 18.82,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0627,
+          "m3": 30,
+          "m4": 31.88,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.damageAreaRange",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 18.82,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0627,
+          "m3": 25,
+          "m4": 26.57,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 3.420845334,
+          "m4": 3.876376269,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 158.82,
+          "wikiM3plus": 180,
+          "wikiRatio": 1.1334,
+          "m3": 1.3264502315156905,
+          "m4": 1.3264502315156905,
+          "note": "constant over M0..M3"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "freeze_m3",
+        "rankId": "legend",
+        "price": 524000,
+        "shotsData": {
+          "reloadMs": 0,
+          "autoAimingUpRad": 0,
+          "autoAimingDownRad": 0,
+          "numRaysUp": 0,
+          "numRaysDown": 0,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 5,
+          "minDamageRadiusM": 31.88,
+          "minDamagePercent": 50,
+          "specialEntity": {
+            "damageAreaConeAngle": 0.3490658503988659,
+            "damageAreaRange": 26.57,
+            "energyCapacity": 1000,
+            "energyRechargeSpeed": 100,
+            "energyDischargeSpeed": 111,
+            "tickIntervalMsec": 500
+          }
+        },
+        "damage": {
+          "fixed": 884,
+          "weakening": {
+            "fromM": 5,
+            "toM": 31.88,
+            "minFraction": 0.5
+          },
+          "streamGarage": {
+            "capacity": 1000,
+            "charge": 100,
+            "discharge": 111,
+            "interval": 500,
+            "note": "parsed by the RSC server into WeaponDamage.Stream and read by nothing (K/garage/ServerEntities.kt:291-296)"
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 3.876376269,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 1.75,
+          "kickback": 1.4043
+        },
+        "physicsSource": "NO garage physics block: policy missingPhysicsBlock (spec O-W16, A-9)",
+        "physicsWireFallback": {
+          "turretRotationSpeedRadS": 1.2473868164003472,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 1.75,
+          "kickback": 1.4043
+        },
+        "displayProperties": {
+          "DAMAGE_PER_PERIOD": 884,
+          "WEAPON_RELOAD_TIME": 10,
+          "TURRET_TURN_SPEED": 222.1,
+          "WEAPON_MIN_DAMAGE_RADIUS": 31.9
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE_PER_SECOND",
+            "sort": 3,
+            "cite": "W/freeze.json:313-318; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:59",
+            "value": 884
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/freeze.json:322-327; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 10
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/freeze.json:331-333; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 222.1
+          },
+          {
+            "property": "SHOT_RANGE",
+            "sort": 9,
+            "cite": "W/freeze.json:335-340; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:66",
+            "value": 31.9
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 2887.5,
+          "kickbackImpulseNs": 2317.095,
+          "turretRotationSpeedDegS": 222.1,
+          "fireTimeS": 9.009,
+          "fullRechargeS": 10,
+          "ticksPerFullCharge": 18,
+          "coneHalfAngleRad": 0.174532925,
+          "rangeM": 26.57
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/freeze.json:310-311",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:30 (value 27) = docs/RANKS.md ladder #27",
+          "damage": "derive_m4.js from M3 W/freeze.json:345-358",
+          "physics": "derive_m4.js from M3 TURRET_TURN_SPEED W/freeze.json:333; K/garage/ServerEntities.kt:338-343",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:342-359",
+          "displayProperties": "derive_m4.js from M3 W/freeze.json:312-340"
+        },
+        "protlvkTurnAccelerationDeg": 275.1
+      }
+    },
+    "ricochet": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 13,
+      "oldRanks": [
+        "sergeant",
+        "warrant_officer_3",
+        "major",
+        "field_marshal"
+      ],
+      "ranks": [
+        "master_corporal",
+        "sergeant_major",
+        "first_lieutenant",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        400,
+        33350,
+        105900,
+        290000,
+        542700
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_damage_hp",
+          "wikiM3": 264.71,
+          "wikiM3plus": 300,
+          "wikiRatio": 1.1333,
+          "m3": 264,
+          "m4": 299,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_damage_hp",
+          "wikiM3": 355.29,
+          "wikiM3plus": 400,
+          "wikiRatio": 1.1258,
+          "m3": 355,
+          "m4": 400,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "recharge_time_eng_sec",
+          "wikiM3": 0.547,
+          "wikiM3plus": 0.5,
+          "wikiRatio": 0.9141,
+          "m3": 470,
+          "m4": 433,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.energyPerShot",
+          "wiki": "energy_per_shot_eng_shot",
+          "wikiM3": 69.41,
+          "wikiM3plus": 60,
+          "wikiRatio": 0.8644,
+          "m3": 128,
+          "m4": 111,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force",
+          "wikiM3": 176.47,
+          "wikiM3plus": 200,
+          "wikiRatio": 1.1333,
+          "m3": 2.4,
+          "m4": 2.6946,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 148.82,
+          "wikiM3plus": 170,
+          "wikiRatio": 1.1423,
+          "m3": 2,
+          "m4": 2.1881,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.shellSpeed",
+          "wiki": "projectile_speed_m_sec",
+          "wikiM3": 92.94,
+          "wikiM3plus": 100,
+          "wikiRatio": 1.076,
+          "m3": 120,
+          "m4": 129.12,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.shotDistance",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 65.29,
+          "wikiM3plus": 70,
+          "wikiRatio": 1.0721,
+          "m3": 100,
+          "m4": 107.21,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.maxDamageRadiusM",
+          "wiki": "range_of_max_damage_m",
+          "wikiM3": 55.29,
+          "wikiM3plus": 60,
+          "wikiRatio": 1.0852,
+          "m3": 80,
+          "m4": 84.91,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.minDamageRadiusM",
+          "wiki": "range_of_min_damage_m",
+          "wikiM3": 65.29,
+          "wikiM3plus": 70,
+          "wikiRatio": 1.0721,
+          "m3": 100,
+          "m4": 107.21,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 133.53,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.1233,
+          "m3": 2.4399702942880728,
+          "m4": 2.740923718589163,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 133.53,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.1233,
+          "m3": 2.3701571242083,
+          "m4": 2.662499577856998,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "ricochet_m3",
+        "rankId": "legend",
+        "price": 542700,
+        "shotsData": {
+          "reloadMs": 433,
+          "autoAimingUpRad": 0.2617993877991494,
+          "autoAimingDownRad": 0.3141592653589793,
+          "numRaysUp": 120,
+          "numRaysDown": 144,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 84.91,
+          "minDamageRadiusM": 107.21,
+          "minDamagePercent": 0,
+          "specialEntity": {
+            "energyCapacity": 1000,
+            "energyPerShot": 111,
+            "energyRechargeSpeed": 100,
+            "maxRicochetCount": 20,
+            "shotDistance": 107.21,
+            "shellRadius": 0.5,
+            "shellSpeed": 129.12
+          }
+        },
+        "damage": {
+          "rangeFrom": 299,
+          "rangeTo": 400,
+          "weakening": {
+            "fromM": 84.91,
+            "toM": 107.21,
+            "minFraction": 0
+          },
+          "streamGarage": {
+            "capacity": 1000,
+            "charge": 100,
+            "discharge": 128,
+            "interval": 470,
+            "note": "parsed by the RSC server into WeaponDamage.Stream and read by nothing (K/garage/ServerEntities.kt:291-296)"
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.740923718589163,
+          "turretTurnAccelerationRadS2": 2.662499577856998,
+          "impactForce": 2.6946,
+          "kickback": 2.1881
+        },
+        "physicsSource": "garage physics block",
+        "physicsWireFallback": null,
+        "displayProperties": {
+          "DAMAGE_FROM": 299,
+          "DAMAGE_TO": 400,
+          "IMPACT_FORCE": 269,
+          "WEAPON_RELOAD_TIME": 0.43,
+          "TURRET_TURN_SPEED": 157,
+          "WEAPON_MIN_DAMAGE_RADIUS": 84.9
+        },
+        "garageTable": [
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/ricochet.json:545-554; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 299,
+            "to": 400
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/ricochet.json:558-560; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 269
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/ricochet.json:562-567; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 0.43
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/ricochet.json:571-573; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 157
+          },
+          {
+            "property": "SHOT_RANGE",
+            "sort": 9,
+            "cite": "W/ricochet.json:575-580; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:66",
+            "value": 84.9
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 4446.09,
+          "kickbackImpulseNs": 3610.37,
+          "turretRotationSpeedDegS": 157.04,
+          "shotsPerFullPool": 7.8125,
+          "refillPerShotS": 1.28,
+          "fullRechargeS": 10
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/ricochet.json:542-543",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:31 (value 28) = docs/RANKS.md ladder #28",
+          "damage": "derive_m4.js from M3 W/ricochet.json:585-599",
+          "physics": "derive_m4.js from M3 W/ricochet.json:602-606",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:706-724",
+          "displayProperties": "derive_m4.js from M3 W/ricochet.json:544-580"
+        }
+      }
+    },
+    "shaft": {
+      "kind": "turret",
+      "source": "rsc_items.json",
+      "tier": 14,
+      "oldRanks": [
+        "staff_sergeant",
+        "warrant_officer_4",
+        "lieutenant_colonel",
+        "commander"
+      ],
+      "ranks": [
+        "sergeant",
+        "warrant_officer_3",
+        "major",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        1900,
+        38600,
+        114800,
+        300000,
+        561400
+      ],
+      "steps": [
+        {
+          "field": "damage.rangeFrom",
+          "wiki": "min_arcade_damage_hp",
+          "wikiM3": 582.35,
+          "wikiM3plus": 660,
+          "wikiRatio": 1.1333,
+          "m3": 879,
+          "m4": 996,
+          "note": "ratio"
+        },
+        {
+          "field": "damage.rangeTo",
+          "wiki": "max_arcade_damage_hp",
+          "wikiM3": 662.94,
+          "wikiM3plus": 750,
+          "wikiRatio": 1.1313,
+          "m3": 989,
+          "m4": 1119,
+          "note": "ratio"
+        },
+        {
+          "field": "displayProperties.SHAFT_AIMING_MODE_MAX_DAMAGE",
+          "wiki": "max_damage_sniping_mode_hp",
+          "wikiM3": 2911.76,
+          "wikiM3plus": 3300,
+          "wikiRatio": 1.1333,
+          "m3": 2911,
+          "m4": 3299,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.reloadMs",
+          "wiki": "arcade_shot_reload_sec",
+          "wikiM3": 2.12,
+          "wikiM3plus": 2,
+          "wikiRatio": 0.9434,
+          "m3": 3000,
+          "m4": 2830,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.impactForce",
+          "wiki": "impact_force_arcade_mode",
+          "wikiM3": 176.47,
+          "wikiM3plus": 200,
+          "wikiRatio": 1.1333,
+          "m3": 3.3,
+          "m4": 3.74,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.kickback",
+          "wiki": "recoil",
+          "wikiM3": 188.24,
+          "wikiM3plus": 200,
+          "wikiRatio": 1.0625,
+          "m3": 1.4043,
+          "m4": 1.4043,
+          "note": "constant over M0..M3"
+        },
+        {
+          "field": "shotsData.specialEntity.aimingImpact",
+          "wiki": "impact_force_sniping_mode",
+          "wikiM3": 548.82,
+          "wikiM3plus": 650,
+          "wikiRatio": 1.1844,
+          "m3": 8,
+          "m4": 9.219,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.charge_rate",
+          "wiki": "charge_eng_sec",
+          "wikiM3": 119,
+          "wikiM3plus": 125,
+          "wikiRatio": 1.0504,
+          "m3": 130,
+          "m4": 132.44,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "shotsData.specialEntity.vertical_targeting_speed",
+          "wiki": "vertical_aiming_speed_deg_sec",
+          "wikiM3": 26.47,
+          "wikiM3plus": 30,
+          "wikiRatio": 1.1334,
+          "m3": 0.2617993877991494,
+          "m4": 0.29671256645162386,
+          "note": "ratio"
+        },
+        {
+          "field": "shotsData.specialEntity.horizontal_targeting_speed",
+          "wiki": "horizontal_aiming_speed_deg_sec",
+          "wikiM3": 26.47,
+          "wikiM3plus": 30,
+          "wikiRatio": 1.1334,
+          "m3": 0.5235987755982988,
+          "m4": 0.5934251329032477,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretRotationSpeedRadS",
+          "wiki": "rotation_speed_deg_sec",
+          "wikiM3": 82.94,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0851,
+          "m3": 1.897172897,
+          "m4": 2.0586636210513625,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turretTurnAccelerationRadS2",
+          "wiki": "rotation_acceleration_deg_sec2",
+          "wikiM3": 82.94,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0851,
+          "m3": 1.3264502315156905,
+          "m4": 1.3264502315156905,
+          "note": "constant over M0..M3"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rscMountName": "shaft_m3",
+        "rankId": "legend",
+        "price": 561400,
+        "shotsData": {
+          "reloadMs": 2830,
+          "autoAimingUpRad": 0.20943951023931956,
+          "autoAimingDownRad": 0.2617993877991494,
+          "numRaysUp": 96,
+          "numRaysDown": 120,
+          "hasWeakening": true,
+          "maxDamageRadiusM": 100,
+          "minDamageRadiusM": 100,
+          "minDamagePercent": 100,
+          "specialEntity": {
+            "max_energy": 1000,
+            "charge_rate": 132.44,
+            "discharge_rate": 333.33,
+            "elevation_angle_up": 0.20943951023931956,
+            "elevation_angle_down": 0.2617993877991494,
+            "vertical_targeting_speed": 0.29671256645162386,
+            "horizontal_targeting_speed": 0.5934251329032477,
+            "initial_fov": 0.6981317007977318,
+            "minimum_fov": 0.4014257279586958,
+            "shrubs_hiding_radius_min": 20,
+            "shrubs_hiding_radius_max": 80,
+            "afterShotPause": 500,
+            "aimingImpact": 9.219,
+            "fastShotEnergy": 390,
+            "minAimedShotEnergy": 1000,
+            "rotationCoeffKmin": 1,
+            "rotationCoeffT1": 0,
+            "rotationCoeffT2": 0.95,
+            "targetingAcceleration": 0.47123889803846897,
+            "targetingTransitionTime": 500,
+            "reticleImageId": 213443,
+            "fadeInTimeMs": 3000,
+            "laserPointerBlueColor": 48127,
+            "laserPointerRedColor": 16711680,
+            "locallyVisible": false
+          }
+        },
+        "damage": {
+          "rangeFrom": 996,
+          "rangeTo": 1119,
+          "weakening": {
+            "fromM": 100,
+            "toM": 100,
+            "minFraction": 1
+          }
+        },
+        "physics": {
+          "turretRotationSpeedRadS": 2.0586636210513625,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 3.74,
+          "kickback": 1.4043
+        },
+        "physicsSource": "NO garage physics block: policy missingPhysicsBlock (spec O-W16, A-9)",
+        "physicsWireFallback": {
+          "turretRotationSpeedRadS": 1.2473868164003472,
+          "turretTurnAccelerationRadS2": 1.3264502315156905,
+          "impactForce": 1.75,
+          "kickback": 1.4043
+        },
+        "displayProperties": {
+          "SHAFT_AIMING_MODE_MAX_DAMAGE": 3299,
+          "DAMAGE_FROM": 996,
+          "DAMAGE_TO": 1119,
+          "IMPACT_FORCE": 374,
+          "WEAPON_RELOAD_TIME": 2.83,
+          "TURRET_TURN_SPEED": 118
+        },
+        "garageTable": [
+          {
+            "property": "AIMING_MODE_DAMAGE",
+            "sort": 1,
+            "cite": "W/shaft.json:257-262; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:62",
+            "value": 3299
+          },
+          {
+            "property": "DAMAGE",
+            "sort": 3,
+            "cite": "W/shaft.json:266-275; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:54",
+            "value": 996,
+            "to": 1119
+          },
+          {
+            "property": "WEAPON_IMPACT_FORCE",
+            "sort": 4,
+            "cite": "W/shaft.json:279-281; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:78",
+            "value": 374
+          },
+          {
+            "property": "WEAPON_CHARGE_RATE",
+            "sort": 4,
+            "cite": "W/shaft.json:283-288; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:61",
+            "value": 2.83
+          },
+          {
+            "property": "TURRET_TURN_SPEED",
+            "sort": 7,
+            "cite": "W/shaft.json:292-294; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:65",
+            "value": 118
+          }
+        ],
+        "derived": {
+          "impactImpulseNs": 6171,
+          "kickbackImpulseNs": 2317.09,
+          "turretRotationSpeedDegS": 118,
+          "aimingImpulseNs": 15211.35,
+          "fullDrainS": 3,
+          "fullRechargeS": 7.6923,
+          "quickShotRefillS": 3,
+          "turretMaxSpeedAimingRadS": 0.24674,
+          "turretMaxSpeedActivationRadS": 0.694528,
+          "holdThresholdMs": 200,
+          "aimMaxDamage": 3299
+        },
+        "corrections": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 W/shaft.json:254-255",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:32 (value 29) = docs/RANKS.md ladder #29",
+          "damage": "derive_m4.js from M3 W/shaft.json:297-306",
+          "physics": "derive_m4.js from M3 IMPACT_FORCE W/shaft.json:281; TURRET_TURN_SPEED W/shaft.json:294; K/garage/ServerEntities.kt:338-343",
+          "shotsData": "derive_m4.js from M3 D/shots-data.json:160-196",
+          "displayProperties": "derive_m4.js from M3 W/shaft.json:256-294"
+        }
+      }
+    },
+    "vulcan": {
+      "kind": "turret",
+      "source": "GarageCatalog.cs Turret(\"vulcan\")",
+      "tier": 12,
+      "oldRanks": [
+        "corporal",
+        "sergeant",
+        "second_lieutenant",
+        "marshal"
+      ],
+      "ranks": [
+        "master_corporal",
+        "sergeant_major",
+        "first_lieutenant",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        2000,
+        24900,
+        89500,
+        232350,
+        434800
+      ]
+    },
+    "striker": {
+      "kind": "turret",
+      "source": "striker_profile.json garage",
+      "tier": 12,
+      "oldRanks": [
+        "master_corporal",
+        "warrant_officer_3",
+        "major",
+        "marshal"
+      ],
+      "ranks": [
+        "sergeant",
+        "warrant_officer_3",
+        "major",
+        "marshal",
+        "legend"
+      ],
+      "prices": [
+        600,
+        24300,
+        117100,
+        217150,
+        406400
+      ]
+    },
+    "wasp": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 9,
+      "oldRanks": [
+        "private",
+        "first_sergeant",
+        "third_lieutenant",
+        "major_general"
+      ],
+      "ranks": [
+        "private",
+        "first_sergeant",
+        "warrant_officer_5",
+        "lieutenant_colonel",
+        "general"
+      ],
+      "prices": [
+        200,
+        7650,
+        62450,
+        200000,
+        353000
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 1764.71,
+          "wikiM3plus": 2000,
+          "wikiRatio": 1.1333,
+          "m3": 1765,
+          "m4": 2000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 11.53,
+          "wikiM3plus": 12,
+          "wikiRatio": 1.0408,
+          "m3": 13,
+          "m4": 13.53,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 122.94,
+          "wikiM3plus": 130,
+          "wikiRatio": 1.0574,
+          "m3": 2.6179938,
+          "m4": 2.7683357247437774,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1187.06,
+          "wikiM3plus": 1300,
+          "wikiRatio": 1.0951,
+          "m3": 13,
+          "m4": 14.24,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 16.59,
+          "wikiM3plus": 18,
+          "wikiRatio": 1.085,
+          "m3": 17,
+          "m4": 18.36,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 21.88,
+          "wikiM3plus": 24,
+          "wikiRatio": 1.0969,
+          "m3": 24,
+          "m4": 26.3254,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 145.29,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0324,
+          "m3": 3.4906585,
+          "m4": 3.6038183976873834,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 6.4577184,
+          "m4": 6.813935822732868,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 1764.71,
+          "wikiM3plus": 2000,
+          "wikiRatio": 1.1333,
+          "m3": 2200,
+          "m4": 2493,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "general",
+        "price": 353000,
+        "maxHealth": 2000,
+        "physics": {
+          "speedMS": 13.53,
+          "turnSpeedRadS": 2.7683357247437774,
+          "turnSpeedDegS": 158.6,
+          "accelerationMS2": 14.24,
+          "reverseAccelerationMS2": 18.36,
+          "sideAccelerationMS2": 26.3254,
+          "turnAccelerationRadS2": 3.6038183976873834,
+          "turnAccelerationDegS2": 206.48,
+          "reverseTurnAccelerationRadS2": 6.813935822732868,
+          "reverseTurnAccelerationDegS2": 390.41,
+          "dampingNsPerM": 900,
+          "massKg": 2493,
+          "powerDisplayOnly": 14.24
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 2000,
+          "HULL_SPEED": 13.5,
+          "HULL_TURN_SPEED": 158.6,
+          "HULL_MASS": 2493,
+          "HULL_ACCELERATION": 14
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/wasp.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 2000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/wasp.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 13.5
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/wasp.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 158.6
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/wasp.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 2493
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/wasp.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1400
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/wasp.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:27 (value 24) = docs/RANKS.md ladder #24",
+          "maxHealth": "derive_m4.js from M3 H/wasp.json:157",
+          "physics": "derive_m4.js from M3 H/wasp.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/wasp.json:158-180"
+        }
+      }
+    },
+    "hornet": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 12,
+      "oldRanks": [
+        "master_corporal",
+        "warrant_officer_2",
+        "captain",
+        "marshal"
+      ],
+      "ranks": [
+        "master_corporal",
+        "warrant_officer_2",
+        "first_lieutenant",
+        "major_general",
+        "commander"
+      ],
+      "prices": [
+        400,
+        21000,
+        86600,
+        230000,
+        406000
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 1764.71,
+          "wikiM3plus": 2000,
+          "wikiRatio": 1.1333,
+          "m3": 1764,
+          "m4": 1999,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 11.1,
+          "wikiM3plus": 11.5,
+          "wikiRatio": 1.036,
+          "m3": 12,
+          "m4": 12.4,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 142.94,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0494,
+          "m3": 2.268928,
+          "m4": 2.380993423814188,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1270.59,
+          "wikiM3plus": 1400,
+          "wikiRatio": 1.1019,
+          "m3": 14,
+          "m4": 15.32,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 21.12,
+          "wikiM3plus": 23,
+          "wikiRatio": 1.089,
+          "m3": 23,
+          "m4": 24.93,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 13.06,
+          "wikiM3plus": 14,
+          "wikiRatio": 1.072,
+          "m3": 12,
+          "m4": 12.86,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 145.29,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0324,
+          "m3": 2.9670596,
+          "m4": 3.0049330999999997,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 5.5850534,
+          "m4": 5.893133313793305,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 1941.18,
+          "wikiM3plus": 2200,
+          "wikiRatio": 1.1333,
+          "m3": 2400,
+          "m4": 2689,
+          "note": "capped at the largest M0..M3 step"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "commander",
+        "price": 406000,
+        "maxHealth": 1999,
+        "physics": {
+          "speedMS": 12.4,
+          "turnSpeedRadS": 2.380993423814188,
+          "turnSpeedDegS": 136.4,
+          "accelerationMS2": 15.32,
+          "reverseAccelerationMS2": 24.93,
+          "sideAccelerationMS2": 12.86,
+          "turnAccelerationRadS2": 3.0049330999999997,
+          "turnAccelerationDegS2": 172.17,
+          "reverseTurnAccelerationRadS2": 5.893133313793305,
+          "reverseTurnAccelerationDegS2": 337.65,
+          "dampingNsPerM": 1250,
+          "massKg": 2689,
+          "powerDisplayOnly": 15.32
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 1999,
+          "HULL_SPEED": 12.4,
+          "HULL_TURN_SPEED": 136.4,
+          "HULL_MASS": 2689,
+          "HULL_ACCELERATION": 15
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/hornet.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 1999
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/hornet.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 12.4
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/hornet.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 136.4
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/hornet.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 2689
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/hornet.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1500
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/hornet.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:30 (value 27) = docs/RANKS.md ladder #27",
+          "maxHealth": "derive_m4.js from M3 H/hornet.json:157",
+          "physics": "derive_m4.js from M3 H/hornet.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/hornet.json:158-180"
+        }
+      }
+    },
+    "hunter": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 8,
+      "oldRanks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_5",
+        "brigadier"
+      ],
+      "ranks": [
+        "recruit",
+        "master_sergeant",
+        "warrant_officer_4",
+        "major",
+        "lieutenant_general"
+      ],
+      "prices": [
+        0,
+        3200,
+        54400,
+        190000,
+        335400
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 2647.06,
+          "wikiM3plus": 3000,
+          "wikiRatio": 1.1333,
+          "m3": 2647,
+          "m4": 3000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 8.65,
+          "wikiM3plus": 9,
+          "wikiRatio": 1.0405,
+          "m3": 10,
+          "m4": 10.4,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 137.06,
+          "wikiM3plus": 150,
+          "wikiRatio": 1.0944,
+          "m3": 2.443461,
+          "m4": 2.6741511017072814,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1447.06,
+          "wikiM3plus": 1600,
+          "wikiRatio": 1.1057,
+          "m3": 13,
+          "m4": 14.37,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 16.12,
+          "wikiM3plus": 18,
+          "wikiRatio": 1.1166,
+          "m3": 18,
+          "m4": 20.1,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 14.82,
+          "wikiM3plus": 16,
+          "wikiRatio": 1.0796,
+          "m3": 14,
+          "m4": 15.11,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 115.29,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.0409,
+          "m3": 2.7925267,
+          "m4": 2.9066111891751234,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 4.886922,
+          "m4": 5.1564919397385545,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 2647.06,
+          "wikiM3plus": 3000,
+          "wikiRatio": 1.1333,
+          "m3": 2700,
+          "m4": 3060,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "lieutenant_general",
+        "price": 335400,
+        "maxHealth": 3000,
+        "physics": {
+          "speedMS": 10.4,
+          "turnSpeedRadS": 2.6741511017072814,
+          "turnSpeedDegS": 153.2,
+          "accelerationMS2": 14.37,
+          "reverseAccelerationMS2": 20.1,
+          "sideAccelerationMS2": 15.11,
+          "turnAccelerationRadS2": 2.9066111891751234,
+          "turnAccelerationDegS2": 166.54,
+          "reverseTurnAccelerationRadS2": 5.1564919397385545,
+          "reverseTurnAccelerationDegS2": 295.45,
+          "dampingNsPerM": 1500,
+          "massKg": 3060,
+          "powerDisplayOnly": 14.37
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 3000,
+          "HULL_SPEED": 10.4,
+          "HULL_TURN_SPEED": 153.2,
+          "HULL_MASS": 3060,
+          "HULL_ACCELERATION": 14
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/hunter.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 3000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/hunter.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 10.4
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/hunter.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 153.2
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/hunter.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 3060
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/hunter.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1400
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/hunter.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:26 (value 23) = docs/RANKS.md ladder #23",
+          "maxHealth": "derive_m4.js from M3 H/hunter.json:157",
+          "physics": "derive_m4.js from M3 H/hunter.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/hunter.json:158-180"
+        }
+      }
+    },
+    "viking": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 14,
+      "oldRanks": [
+        "staff_sergeant",
+        "warrant_officer_4",
+        "lieutenant_colonel",
+        "commander"
+      ],
+      "ranks": [
+        "staff_sergeant",
+        "warrant_officer_4",
+        "major",
+        "general",
+        "legend"
+      ],
+      "prices": [
+        700,
+        29900,
+        102700,
+        250000,
+        441300
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 2647.06,
+          "wikiM3plus": 3000,
+          "wikiRatio": 1.1333,
+          "m3": 2647,
+          "m4": 3000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 9.08,
+          "wikiM3plus": 9.5,
+          "wikiRatio": 1.0463,
+          "m3": 9,
+          "m4": 9.4,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 128.24,
+          "wikiM3plus": 140,
+          "wikiRatio": 1.0917,
+          "m3": 1.9198622,
+          "m4": 2.0959194323144104,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1225.29,
+          "wikiM3plus": 1350,
+          "wikiRatio": 1.1018,
+          "m3": 17,
+          "m4": 18.7,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 18.12,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.1038,
+          "m3": 20,
+          "m4": 22.08,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 13.06,
+          "wikiM3plus": 14,
+          "wikiRatio": 1.072,
+          "m3": 20,
+          "m4": 21.44,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 115.29,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.0409,
+          "m3": 2.7925267,
+          "m4": 2.9066111891751234,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 4.1887903,
+          "m4": 4.4198502491353535,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 2294.12,
+          "wikiM3plus": 2600,
+          "wikiRatio": 1.1333,
+          "m3": 3000,
+          "m4": 3315,
+          "note": "capped at the largest M0..M3 step"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "legend",
+        "price": 441300,
+        "maxHealth": 3000,
+        "physics": {
+          "speedMS": 9.4,
+          "turnSpeedRadS": 2.0959194323144104,
+          "turnSpeedDegS": 120.1,
+          "accelerationMS2": 18.7,
+          "reverseAccelerationMS2": 22.08,
+          "sideAccelerationMS2": 21.44,
+          "turnAccelerationRadS2": 2.9066111891751234,
+          "turnAccelerationDegS2": 166.54,
+          "reverseTurnAccelerationRadS2": 4.4198502491353535,
+          "reverseTurnAccelerationDegS2": 253.24,
+          "dampingNsPerM": 2000,
+          "massKg": 3315,
+          "powerDisplayOnly": 18.7
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 3000,
+          "HULL_SPEED": 9.4,
+          "HULL_TURN_SPEED": 120.1,
+          "HULL_MASS": 3315,
+          "HULL_ACCELERATION": 19
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/viking.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 3000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/viking.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 9.4
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/viking.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 120.1
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/viking.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 3315
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/viking.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1900
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/viking.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:32 (value 29) = docs/RANKS.md ladder #29",
+          "maxHealth": "derive_m4.js from M3 H/viking.json:157",
+          "physics": "derive_m4.js from M3 H/viking.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/viking.json:158-180"
+        }
+      }
+    },
+    "dictator": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 11,
+      "oldRanks": [
+        "corporal",
+        "warrant_officer_1",
+        "first_lieutenant",
+        "general"
+      ],
+      "ranks": [
+        "corporal",
+        "warrant_officer_1",
+        "second_lieutenant",
+        "brigadier",
+        "field_marshal"
+      ],
+      "prices": [
+        300,
+        16550,
+        78550,
+        220000,
+        388300
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 2647.06,
+          "wikiM3plus": 3000,
+          "wikiRatio": 1.1333,
+          "m3": 2647,
+          "m4": 3000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 8.22,
+          "wikiM3plus": 8.5,
+          "wikiRatio": 1.0341,
+          "m3": 8,
+          "m4": 8.3,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 109.41,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.0968,
+          "m3": 2.268928,
+          "m4": 2.488541815190567,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1535.29,
+          "wikiM3plus": 1700,
+          "wikiRatio": 1.1073,
+          "m3": 15,
+          "m4": 16.44,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 15.12,
+          "wikiM3plus": 17,
+          "wikiRatio": 1.1243,
+          "m3": 19,
+          "m4": 20.92,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 18.59,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0758,
+          "m3": 16,
+          "m4": 17.21,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 115.29,
+          "wikiM3plus": 120,
+          "wikiRatio": 1.0409,
+          "m3": 2.268928,
+          "m4": 2.361621649752797,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 5.2359877,
+          "m4": 5.52481262676593,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 3176.47,
+          "wikiM3plus": 3600,
+          "wikiRatio": 1.1333,
+          "m3": 2984,
+          "m4": 3382,
+          "note": "ratio"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "field_marshal",
+        "price": 388300,
+        "maxHealth": 3000,
+        "physics": {
+          "speedMS": 8.3,
+          "turnSpeedRadS": 2.488541815190567,
+          "turnSpeedDegS": 142.6,
+          "accelerationMS2": 16.44,
+          "reverseAccelerationMS2": 20.92,
+          "sideAccelerationMS2": 17.21,
+          "turnAccelerationRadS2": 2.361621649752797,
+          "turnAccelerationDegS2": 135.31,
+          "reverseTurnAccelerationRadS2": 5.52481262676593,
+          "reverseTurnAccelerationDegS2": 316.55,
+          "dampingNsPerM": 2500,
+          "massKg": 3382,
+          "powerDisplayOnly": 16.44
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 3000,
+          "HULL_SPEED": 8.53,
+          "HULL_TURN_SPEED": 142.6,
+          "HULL_MASS": 3382,
+          "HULL_ACCELERATION": 16
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/dictator.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 3000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/dictator.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 8.53
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/dictator.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 142.6
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/dictator.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 3382
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/dictator.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1600
+          }
+        ],
+        "displayMismatches": [
+          {
+            "field": "speed",
+            "server": 8.3,
+            "display": 8.53,
+            "cite": "H/dictator.json:165"
+          }
+        ],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/dictator.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:29 (value 26) = docs/RANKS.md ladder #26",
+          "maxHealth": "derive_m4.js from M3 H/dictator.json:157",
+          "physics": "derive_m4.js from M3 H/dictator.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/dictator.json:158-180"
+        }
+      }
+    },
+    "titan": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 10,
+      "oldRanks": [
+        "master_corporal",
+        "sergeant_major",
+        "second_lieutenant",
+        "lieutenant_general"
+      ],
+      "ranks": [
+        "master_corporal",
+        "sergeant_major",
+        "third_lieutenant",
+        "colonel",
+        "marshal"
+      ],
+      "prices": [
+        300,
+        12100,
+        70500,
+        210000,
+        370700
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 3529.41,
+          "wikiM3plus": 4000,
+          "wikiRatio": 1.1333,
+          "m3": 3529,
+          "m4": 4000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 6.19,
+          "wikiM3plus": 6.5,
+          "wikiRatio": 1.0501,
+          "m3": 6,
+          "m4": 6.3,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 84.12,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0699,
+          "m3": 1.5707964,
+          "m4": 1.6805952924393723,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1270.59,
+          "wikiM3plus": 1400,
+          "wikiRatio": 1.1019,
+          "m3": 16,
+          "m4": 17.43,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 17.12,
+          "wikiM3plus": 19,
+          "wikiRatio": 1.1098,
+          "m3": 17,
+          "m4": 18.87,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 18.59,
+          "wikiM3plus": 20,
+          "wikiRatio": 1.0758,
+          "m3": 20,
+          "m4": 21.52,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 85.29,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0552,
+          "m3": 1.9198622,
+          "m4": 2.025883432993317,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 4.1887903,
+          "m4": 4.4198502491353535,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 3352.94,
+          "wikiM3plus": 3800,
+          "wikiRatio": 1.1333,
+          "m3": 5000,
+          "m4": 5477,
+          "note": "capped at the largest M0..M3 step"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "marshal",
+        "price": 370700,
+        "maxHealth": 4000,
+        "physics": {
+          "speedMS": 6.3,
+          "turnSpeedRadS": 1.6805952924393723,
+          "turnSpeedDegS": 96.3,
+          "accelerationMS2": 17.43,
+          "reverseAccelerationMS2": 18.87,
+          "sideAccelerationMS2": 21.52,
+          "turnAccelerationRadS2": 2.025883432993317,
+          "turnAccelerationDegS2": 116.07,
+          "reverseTurnAccelerationRadS2": 4.4198502491353535,
+          "reverseTurnAccelerationDegS2": 253.24,
+          "dampingNsPerM": 2100,
+          "massKg": 5477,
+          "powerDisplayOnly": 17.43
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 4000,
+          "HULL_SPEED": 6.3,
+          "HULL_TURN_SPEED": 96.3,
+          "HULL_MASS": 5477,
+          "HULL_ACCELERATION": 17
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/titan.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 4000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/titan.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 6.3
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/titan.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 96.3
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/titan.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 5477
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/titan.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1700
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/titan.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:28 (value 25) = docs/RANKS.md ladder #25",
+          "maxHealth": "derive_m4.js from M3 H/titan.json:157",
+          "physics": "derive_m4.js from M3 H/titan.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/titan.json:158-180"
+        }
+      }
+    },
+    "mammoth": {
+      "kind": "hull",
+      "source": "rsc_items.json",
+      "tier": 13,
+      "oldRanks": [
+        "recruit",
+        "warrant_officer_3",
+        "major",
+        "field_marshal"
+      ],
+      "ranks": [
+        "recruit",
+        "warrant_officer_3",
+        "captain",
+        "lieutenant_general",
+        "generalissimo"
+      ],
+      "prices": [
+        600,
+        25450,
+        94650,
+        240000,
+        423600
+      ],
+      "steps": [
+        {
+          "field": "maxHealth",
+          "wiki": "protection_hp",
+          "wikiM3": 3529.41,
+          "wikiM3plus": 4000,
+          "wikiRatio": 1.1333,
+          "m3": 3529,
+          "m4": 4000,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.speedMS",
+          "wiki": "top_speed_m_s",
+          "wikiM3": 5.76,
+          "wikiM3plus": 6,
+          "wikiRatio": 1.0417,
+          "m3": 5,
+          "m4": 5.2,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.turnSpeedRadS",
+          "wiki": "turning_speed_deg_s",
+          "wikiM3": 75.29,
+          "wikiM3plus": 80,
+          "wikiRatio": 1.0626,
+          "m3": 1.3962634,
+          "m4": 1.4836109974764244,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.accelerationMS2",
+          "wiki": "power",
+          "wikiM3": 1358.82,
+          "wikiM3plus": 1500,
+          "wikiRatio": 1.1039,
+          "m3": 12,
+          "m4": 13.21,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.reverseAccelerationMS2",
+          "wiki": "reverse_acceleration_m_s2",
+          "wikiM3": 10.82,
+          "wikiM3plus": 12,
+          "wikiRatio": 1.1091,
+          "m3": 12,
+          "m4": 13.21,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.sideAccelerationMS2",
+          "wiki": "lateral_acceleration_m_s2",
+          "wikiM3": 22.65,
+          "wikiM3plus": 25,
+          "wikiRatio": 1.1038,
+          "m3": 25,
+          "m4": 27.41,
+          "note": "capped at the largest M0..M3 step"
+        },
+        {
+          "field": "physics.turnAccelerationRadS2",
+          "wiki": "turning_acceleration_deg_s2",
+          "wikiM3": 85.29,
+          "wikiM3plus": 90,
+          "wikiRatio": 1.0552,
+          "m3": 1.7453293,
+          "m4": 1.8417122405909252,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.reverseTurnAccelerationRadS2",
+          "wiki": "anti_inertial_turning_acceleration_deg_s2",
+          "wikiM3": 341.18,
+          "wikiM3plus": 360,
+          "wikiRatio": 1.0552,
+          "m3": 3.4906585,
+          "m4": 3.683208453016003,
+          "note": "ratio"
+        },
+        {
+          "field": "physics.massKg",
+          "wiki": "weight_kg",
+          "wikiM3": 3529.41,
+          "wikiM3plus": 4000,
+          "wikiRatio": 1.1333,
+          "m3": 5500,
+          "m4": 5982,
+          "note": "capped at the largest M0..M3 step"
+        }
+      ],
+      "m4": {
+        "mod": 4,
+        "rankId": "generalissimo",
+        "price": 423600,
+        "maxHealth": 4000,
+        "physics": {
+          "speedMS": 5.2,
+          "turnSpeedRadS": 1.4836109974764244,
+          "turnSpeedDegS": 85,
+          "accelerationMS2": 13.21,
+          "reverseAccelerationMS2": 13.21,
+          "sideAccelerationMS2": 27.41,
+          "turnAccelerationRadS2": 1.8417122405909252,
+          "turnAccelerationDegS2": 105.52,
+          "reverseTurnAccelerationRadS2": 3.683208453016003,
+          "reverseTurnAccelerationDegS2": 211.03,
+          "dampingNsPerM": 2000,
+          "massKg": 5982,
+          "powerDisplayOnly": 13.21
+        },
+        "displayProperties": {
+          "HULL_ARMOR": 4000,
+          "HULL_SPEED": 5.2,
+          "HULL_TURN_SPEED": 85,
+          "HULL_MASS": 5982,
+          "HULL_ACCELERATION": 13
+        },
+        "garageTable": [
+          {
+            "property": "HULL_ARMOR",
+            "sort": 1,
+            "cite": "H/mammoth.json:159-161; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:49",
+            "value": 4000
+          },
+          {
+            "property": "HULL_SPEED",
+            "sort": 2,
+            "cite": "H/mammoth.json:163-165; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:50",
+            "value": 5.2
+          },
+          {
+            "property": "HULL_TURN_SPEED",
+            "sort": 3,
+            "cite": "H/mammoth.json:167-169; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:51",
+            "value": 85
+          },
+          {
+            "property": "HULL_MASS",
+            "sort": 4,
+            "cite": "H/mammoth.json:171-173; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:52",
+            "value": 5982
+          },
+          {
+            "property": "HULL_POWER",
+            "sort": 5,
+            "cite": "H/mammoth.json:175-180; AS/alternativa/tanks/service/itempropertyparams/Nijazote.as:53",
+            "value": 1300
+          }
+        ],
+        "displayMismatches": [],
+        "cite": {
+          "rankPrice": "derive_m4.js from M3 H/mammoth.json:155-156",
+          "rankId": "derive_m4.js from M3 K/client/UserRank.kt:31 (value 28) = docs/RANKS.md ladder #28",
+          "maxHealth": "derive_m4.js from M3 H/mammoth.json:157",
+          "physics": "derive_m4.js from M3 H/mammoth.json:185-195",
+          "displayProperties": "derive_m4.js from M3 H/mammoth.json:158-180"
+        }
+      }
+    }
+  }
+}

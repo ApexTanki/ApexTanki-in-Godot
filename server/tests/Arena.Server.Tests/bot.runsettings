@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opt-in real Godot worker test. Requires the executable and imported client/map assets. -->
+<RunSettings>
+  <RunConfiguration>
+    <TestCaseFilter>Category=BotPhysics</TestCaseFilter>
+  </RunConfiguration>
+</RunSettings>

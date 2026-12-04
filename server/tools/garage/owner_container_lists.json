@@ -1,0 +1,46 @@
+{
+ "format": "owner-container-lists-v1",
+ "source": "the owner's message of 2026-10-06 (Georgian): which paints the container drops, in four groups. The names are the owner's own words; import_paints_folder.js resolves each one to a catalog id (a garage paint or a paint of the paints folder) and writes container_tiers.json. A name that is in neither is listed there under notFound.",
+ "tiers": [
+  {
+   "name": "legendary",
+   "title": "Animated / Legendary",
+   "wireRarity": 4,
+   "weight": 4,
+   "price": 25000,
+   "names": ["Spectre", "Flow", "Eternity", "Nebula", "Matrix", "Glow", "Lava", "Proton", "Electra", "Red Suit", "Spinner", "Galactic Code", "Hypnosis", "Pastel", "Tsunami", "Canyon", "Deep Space", "Spark", "Firewall", "Zigzag", "Watercolor", "Northern Lights", "Target", "Hokusai"]
+  },
+  {
+   "name": "epic_rare",
+   "title": "Epic & Rare",
+   "wireRarity": 3,
+   "weight": 16,
+   "price": 5000,
+   "names": ["Dragon", "Zeus", "Inferno", "Taiga", "Lozenge", "Lumberjack", "Atom", "Prodigi", "Picasso", "Clay", "Corrosion", "Rust", "Needle", "Nano", "Vertigo", "Galaxy", "Cherry", "Cedar", "Raccoon"]
+  },
+  {
+   "name": "uncommon",
+   "title": "Uncommon & Camo",
+   "wireRarity": 1,
+   "weight": 30,
+   "price": 1500,
+   "names": ["Tiger", "Leopard", "Jaguar", "Mamba", "Python", "Safari", "Rhino", "Pixel", "Urban", "Digital", "Desert", "Woodsman", "Guerrilla", "Flora", "Tundra", "Savanna", "Marine"]
+  },
+  {
+   "name": "common",
+   "title": "Common / Garage",
+   "wireRarity": 0,
+   "weight": 50,
+   "price": 400,
+   "names": ["Metallic", "Lead", "Magma", "Alien", "Invalid", "Silver", "Gold", "Bronze", "White", "Black", "Red", "Green", "Blue", "Orange"]
+  }
+ ],
+ "rarityPrices": {
+  "common": 400,
+  "uncommon": 800,
+  "rare": 1500,
+  "epic": 5000,
+  "legendary": 15000,
+  "exotic": 25000
+ }
+}

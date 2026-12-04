@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The perf harnesses only ([Trait("Category", "Perf")], research perf.md §3.3 S1 / S3 / S4). Pass this file with the
+  settings option of dotnet test, which replaces default.runsettings; the exact command is in server/README.md
+  "Perf tests". Set ARENA_PERF_OUT to a folder to also get one JSON file per measurement.
+-->
+<RunSettings>
+  <RunConfiguration>
+    <TestCaseFilter>Category=Perf</TestCaseFilter>
+  </RunConfiguration>
+</RunSettings>

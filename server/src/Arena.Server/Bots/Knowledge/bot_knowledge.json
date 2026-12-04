@@ -1,0 +1,26 @@
+{
+  "about": "Qualitative roles of the turrets and hulls, for the bots: range class (the Tanki Online wiki's weapon categories), how the weapon delivers its damage, its firing rhythm and the hull's weight class. No number belongs here: damage, reload, turret rotation, armour and speed are GarageCatalog's (BotKnowledge merges them in); flight speed, reach and cones are the worker's WeaponCatalog's; the AI's own tuning is Bots:Expert (BotTuning).",
+  "turrets": {
+    "firebird": { "range": "melee", "delivery": "stream", "rhythm": "sustained", "traits": ["burns"] },
+    "freeze": { "range": "melee", "delivery": "stream", "rhythm": "sustained", "traits": ["freezes"] },
+    "isida": { "range": "melee", "delivery": "lock", "rhythm": "sustained", "traits": ["heals_allies"] },
+    "hammer": { "range": "short", "delivery": "projectile", "rhythm": "burst", "traits": [] },
+    "twins": { "range": "short", "delivery": "projectile", "rhythm": "sustained", "traits": [] },
+    "ricochet": { "range": "short", "delivery": "projectile", "rhythm": "sustained", "traits": ["bounces"] },
+    "smoky": { "range": "medium", "delivery": "hitscan", "rhythm": "burst", "traits": [] },
+    "vulcan": { "range": "medium", "delivery": "spinup", "rhythm": "sustained", "traits": ["overheats"] },
+    "thunder": { "range": "medium", "delivery": "splash", "rhythm": "burst", "traits": ["self_splash"] },
+    "railgun": { "range": "long", "delivery": "charged_beam", "rhythm": "burst", "traits": ["piercing"] },
+    "shaft": { "range": "long", "delivery": "scope", "rhythm": "burst", "traits": [] },
+    "striker": { "range": "long", "delivery": "projectile", "rhythm": "burst", "traits": ["self_splash", "homing_salvo"] }
+  },
+  "hulls": {
+    "wasp": { "weight": "light" },
+    "hornet": { "weight": "light" },
+    "hunter": { "weight": "medium" },
+    "viking": { "weight": "medium" },
+    "dictator": { "weight": "medium" },
+    "titan": { "weight": "heavy" },
+    "mammoth": { "weight": "heavy" }
+  }
+}

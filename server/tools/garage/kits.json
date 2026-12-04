@@ -1,0 +1,1869 @@
+{
+ "_comment": "Product kits of Tanki Online (https://tankionline.fandom.com/wiki/Product_Kits, an archival page). Tank kits: one row per wiki row, item ids as this garage spells them, level = the modification the kit gives (paints 0), discount = the wiki row percent. omitted = items of the wiki row this garage has no item for (paints whose art was dropped on 2026-10-15): the kit is sold without them. Supply kits: the wiki list (100,300,500,700,900,1000,1100,1200,1300,1500 at 50/50/55/60/65/70/70/75/75/80 %) plus the gaps RSC fills (200,400,600,800) on the same ladder; count of EACH of the five supplies; minRank = RSC rank index (1-based ladder), Supplies 1300 = Commander as the wiki says. preview = where the garage picture comes from: rsc = RSC static/original/<resource>/1/{image,alpha}.jpg, render = rendered from this game tank (tools/build_kit_previews.gd). rsc id = the RSC kit file with the same name, Russian names come from it.",
+ "rotation": {
+  "epochUtc": "2014-10-30T00:00:00Z",
+  "periodDays": 14,
+  "groups": 3
+ },
+ "tank": [
+  {
+   "id": "almighty",
+   "name": {
+    "en": "Almighty",
+    "ru": "Комплект «Всемогущий»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 0
+    },
+    {
+     "id": "firebird",
+     "level": 0
+    },
+    {
+     "id": "twins",
+     "level": 0
+    },
+    {
+     "id": "dictator",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "commando",
+   "name": {
+    "en": "Commando",
+    "ru": "Комплект «Коммандо»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 0
+    },
+    {
+     "id": "thunder",
+     "level": 0
+    },
+    {
+     "id": "railgun",
+     "level": 0
+    },
+    {
+     "id": "viking",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "commando",
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "universal_soldier",
+   "name": {
+    "en": "Universal Soldier",
+    "ru": "Комплект «Универсальный солдат»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "hornet",
+     "level": 0
+    },
+    {
+     "id": "twins",
+     "level": 0
+    },
+    {
+     "id": "railgun",
+     "level": 0
+    },
+    {
+     "id": "firebird",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "yin_yang",
+   "name": {
+    "en": "Yin-Yang",
+    "ru": "Комплект «Инь-Ян»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "freeze",
+     "level": 0
+    },
+    {
+     "id": "thunder",
+     "level": 0
+    },
+    {
+     "id": "mammoth",
+     "level": 0
+    },
+    {
+     "id": "wasp",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "buffalo",
+   "name": {
+    "en": "Buffalo",
+    "ru": "Комплект «Буйвол»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "isida",
+     "level": 0
+    },
+    {
+     "id": "mammoth",
+     "level": 1
+    },
+    {
+     "id": "safari",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "krakatoa",
+   "name": {
+    "en": "Krakatoa",
+    "ru": "Комплект «Кракатау»"
+   },
+   "discount": 55,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 0
+    },
+    {
+     "id": "mammoth",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "invader"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "lizard",
+   "name": {
+    "en": "Lizard",
+    "ru": "Комплект «Ящерица»"
+   },
+   "discount": 60,
+   "items": [
+    {
+     "id": "ricochet",
+     "level": 0
+    },
+    {
+     "id": "titan",
+     "level": 1
+    },
+    {
+     "id": "dragon",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "firefly",
+   "name": {
+    "en": "Firefly",
+    "ru": "Комплект «Светлячок»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "firebird",
+     "level": 1
+    },
+    {
+     "id": "wasp",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "carbon"
+   ],
+   "rsc": "firefly",
+   "preview": {
+    "source": "rsc",
+    "resource": 743352
+   }
+  },
+  {
+   "id": "keeper",
+   "name": {
+    "en": "Keeper",
+    "ru": "Комплект «Хранитель»"
+   },
+   "discount": 60,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 1
+    },
+    {
+     "id": "titan",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "chainmail"
+   ],
+   "rsc": "keeper",
+   "preview": {
+    "source": "rsc",
+    "resource": 482387
+   }
+  },
+  {
+   "id": "vampire",
+   "name": {
+    "en": "Vampire",
+    "ru": "Комплект «Вампир»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "isida",
+     "level": 1
+    },
+    {
+     "id": "wasp",
+     "level": 1
+    },
+    {
+     "id": "mary",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "vampire",
+   "preview": {
+    "source": "rsc",
+    "resource": 348673
+   }
+  },
+  {
+   "id": "cupid",
+   "name": {
+    "en": "Cupid",
+    "ru": "Комплект «Купидон»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "freeze",
+     "level": 1
+    },
+    {
+     "id": "viking",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "in_love"
+   ],
+   "rsc": "cupid",
+   "preview": {
+    "source": "rsc",
+    "resource": 254380
+   }
+  },
+  {
+   "id": "hammer_of_thor",
+   "name": {
+    "en": "Hammer of Thor",
+    "ru": "Комплект «Молот Тора»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "viking",
+     "level": 1
+    },
+    {
+     "id": "ricochet",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "chainmail"
+   ],
+   "rsc": "hammer_of_thor",
+   "preview": {
+    "source": "rsc",
+    "resource": 192377
+   }
+  },
+  {
+   "id": "striker",
+   "name": {
+    "en": "Striker",
+    "ru": "Комплект «Страйкер»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 1
+    },
+    {
+     "id": "viking",
+     "level": 1
+    },
+    {
+     "id": "swash",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "striker",
+   "preview": {
+    "source": "rsc",
+    "resource": 677607
+   }
+  },
+  {
+   "id": "bulldog",
+   "name": {
+    "en": "Bulldog",
+    "ru": "Комплект «Бульдог»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "hammer",
+     "level": 1
+    },
+    {
+     "id": "hornet",
+     "level": 1
+    },
+    {
+     "id": "alien",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "piranha",
+   "name": {
+    "en": "Piranha",
+    "ru": "Комплект «Пиранья»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "shaft",
+     "level": 1
+    },
+    {
+     "id": "hornet",
+     "level": 1
+    },
+    {
+     "id": "corrosion",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "piranha",
+   "preview": {
+    "source": "rsc",
+    "resource": 533887
+   }
+  },
+  {
+   "id": "hooligan",
+   "name": {
+    "en": "Hooligan",
+    "ru": "Комплект «Хулиган»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 1
+    },
+    {
+     "id": "hornet",
+     "level": 1
+    },
+    {
+     "id": "dirty",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "hooligan",
+   "preview": {
+    "source": "rsc",
+    "resource": 703411
+   }
+  },
+  {
+   "id": "anvil",
+   "name": {
+    "en": "Anvil",
+    "ru": "Комплект «Наковальня»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "hammer",
+     "level": 1
+    },
+    {
+     "id": "dictator",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "vortex"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "hero",
+   "name": {
+    "en": "Hero",
+    "ru": "Комплект «Герой»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 1
+    },
+    {
+     "id": "dictator",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "pixel"
+   ],
+   "rsc": "hero",
+   "preview": {
+    "source": "rsc",
+    "resource": 486103
+   }
+  },
+  {
+   "id": "fighter",
+   "name": {
+    "en": "Fighter",
+    "ru": "Комплект «Истребитель»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "twins",
+     "level": 1
+    },
+    {
+     "id": "hornet",
+     "level": 1
+    },
+    {
+     "id": "desert",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "fighter",
+   "preview": {
+    "source": "rsc",
+    "resource": 583003
+   }
+  },
+  {
+   "id": "fujimaya",
+   "name": {
+    "en": "Fujimaya",
+    "ru": "Комплект «Фудзимая»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 1
+    },
+    {
+     "id": "hunter",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "sakura"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "predator",
+   "name": {
+    "en": "Predator",
+    "ru": "Комплект «Хищник»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "thunder",
+     "level": 1
+    },
+    {
+     "id": "hunter",
+     "level": 1
+    },
+    {
+     "id": "jaguar",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "predator",
+   "preview": {
+    "source": "rsc",
+    "resource": 841306
+   }
+  },
+  {
+   "id": "siberian",
+   "name": {
+    "en": "Siberian",
+    "ru": "Комплект «Сибиряк»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "freeze",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 1
+    },
+    {
+     "id": "tundra",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "siberian",
+   "preview": {
+    "source": "rsc",
+    "resource": 846169
+   }
+  },
+  {
+   "id": "chuck_norris",
+   "name": {
+    "en": "Chuck Norris",
+    "ru": "Комплект «Чак Норрис»"
+   },
+   "discount": 22,
+   "items": [
+    {
+     "id": "hornet",
+     "level": 1
+    },
+    {
+     "id": "railgun",
+     "level": 1
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "osaka",
+   "name": {
+    "en": "Osaka",
+    "ru": "Комплект «Осака»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "isida",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 1
+    }
+   ],
+   "omitted": [
+    "sakura"
+   ],
+   "rsc": "osaka",
+   "preview": {
+    "source": "rsc",
+    "resource": 962041
+   }
+  },
+  {
+   "id": "stinger",
+   "name": {
+    "en": "Stinger",
+    "ru": "Комплект «Стингер»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "hornet",
+     "level": 2
+    },
+    {
+     "id": "isida",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "fracture"
+   ],
+   "rsc": "stinger",
+   "preview": {
+    "source": "rsc",
+    "resource": 310874
+   }
+  },
+  {
+   "id": "boar",
+   "name": {
+    "en": "Boar",
+    "ru": "Комплект «Кабан»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "ricochet",
+     "level": 2
+    },
+    {
+     "id": "dictator",
+     "level": 2
+    },
+    {
+     "id": "sandstone",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "boar",
+   "preview": {
+    "source": "rsc",
+    "resource": 855481
+   }
+  },
+  {
+   "id": "tornado",
+   "name": {
+    "en": "Tornado",
+    "ru": "Комплект «Торнадо»"
+   },
+   "discount": 25,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 2
+    },
+    {
+     "id": "hornet",
+     "level": 2
+    },
+    {
+     "id": "spark",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "tornado",
+   "preview": {
+    "source": "rsc",
+    "resource": 33331
+   }
+  },
+  {
+   "id": "pitbull",
+   "name": {
+    "en": "Pitbull",
+    "ru": "Комплект «Питбуль»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "hammer",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "atom"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "cyclops",
+   "name": {
+    "en": "Cyclops",
+    "ru": "Комплект «Циклоп»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "shaft",
+     "level": 2
+    },
+    {
+     "id": "mammoth",
+     "level": 2
+    },
+    {
+     "id": "hohloma",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "cyclops",
+   "preview": {
+    "source": "rsc",
+    "resource": 807884
+   }
+  },
+  {
+   "id": "firewall",
+   "name": {
+    "en": "Firewall",
+    "ru": "«Огненная стена»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "firebird",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 2
+    },
+    {
+     "id": "hohloma",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "firewall",
+   "preview": {
+    "source": "rsc",
+    "resource": 525234
+   }
+  },
+  {
+   "id": "fortress",
+   "name": {
+    "en": "Fortress",
+    "ru": "Комплект «Крепость»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "thunder",
+     "level": 2
+    },
+    {
+     "id": "mammoth",
+     "level": 2
+    },
+    {
+     "id": "rustle",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "fortress",
+   "preview": {
+    "source": "rsc",
+    "resource": 19784
+   }
+  },
+  {
+   "id": "chiropractor",
+   "name": {
+    "en": "Chiropractor",
+    "ru": "Комплект «Костоправ»"
+   },
+   "discount": 35,
+   "items": [
+    {
+     "id": "shaft",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "loam"
+   ],
+   "rsc": "chiropractor",
+   "preview": {
+    "source": "rsc",
+    "resource": 521658
+   }
+  },
+  {
+   "id": "annihilator",
+   "name": {
+    "en": "Annihilator",
+    "ru": "Комплект «Аннигилятор»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "thunder",
+     "level": 2
+    },
+    {
+     "id": "viking",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "atom"
+   ],
+   "rsc": "annihilator",
+   "preview": {
+    "source": "rsc",
+    "resource": 758173
+   }
+  },
+  {
+   "id": "minotaur",
+   "name": {
+    "en": "Minotaur",
+    "ru": "Комплект «Минотавр»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "twins",
+     "level": 2
+    },
+    {
+     "id": "viking",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "rhino"
+   ],
+   "rsc": "minotaur",
+   "preview": {
+    "source": "rsc",
+    "resource": 969240
+   }
+  },
+  {
+   "id": "vesuvius",
+   "name": {
+    "en": "Vesuvius",
+    "ru": "Комплект «Везувий»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 2
+    },
+    {
+     "id": "viking",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "blacksmith"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "atlas",
+   "name": {
+    "en": "Atlas",
+    "ru": "Комплект «Атлант»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 2
+    },
+    {
+     "id": "titan",
+     "level": 2
+    }
+   ],
+   "omitted": [
+    "loam"
+   ],
+   "rsc": "atlas",
+   "preview": {
+    "source": "rsc",
+    "resource": 428601
+   }
+  },
+  {
+   "id": "mosquito",
+   "name": {
+    "en": "Mosquito",
+    "ru": "Комплект «Комар»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 2
+    },
+    {
+     "id": "wasp",
+     "level": 2
+    },
+    {
+     "id": "savanna",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "mosquito",
+   "preview": {
+    "source": "rsc",
+    "resource": 333579
+   }
+  },
+  {
+   "id": "aborigine",
+   "name": {
+    "en": "Aborigine",
+    "ru": "Комплект «Туземец»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 2
+    },
+    {
+     "id": "hunter",
+     "level": 2
+    },
+    {
+     "id": "savanna",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "aborigine",
+   "preview": {
+    "source": "rsc",
+    "resource": 511823
+   }
+  },
+  {
+   "id": "northerner",
+   "name": {
+    "en": "Northerner",
+    "ru": "Комплект «Варяг»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 2
+    },
+    {
+     "id": "viking",
+     "level": 2
+    },
+    {
+     "id": "winter",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "northerner",
+   "preview": {
+    "source": "rsc",
+    "resource": 739955
+   }
+  },
+  {
+   "id": "ant",
+   "name": {
+    "en": "Ant",
+    "ru": "Комплект «Муравей»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "isida",
+     "level": 2
+    },
+    {
+     "id": "wasp",
+     "level": 2
+    },
+    {
+     "id": "irbis",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "ant",
+   "preview": {
+    "source": "rsc",
+    "resource": 131017
+   }
+  },
+  {
+   "id": "bulldozer",
+   "name": {
+    "en": "Bulldozer",
+    "ru": "Комплект «Бульдозер»"
+   },
+   "discount": 50,
+   "items": [
+    {
+     "id": "thunder",
+     "level": 3
+    },
+    {
+     "id": "mammoth",
+     "level": 2
+    },
+    {
+     "id": "emerald",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "bulldozer",
+   "preview": {
+    "source": "rsc",
+    "resource": 658830
+   }
+  },
+  {
+   "id": "centaur",
+   "name": {
+    "en": "Centaur",
+    "ru": "Комплект «Кентавр»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "shaft",
+     "level": 3
+    },
+    {
+     "id": "hornet",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "mars"
+   ],
+   "rsc": "centaur",
+   "preview": {
+    "source": "rsc",
+    "resource": 660966
+   }
+  },
+  {
+   "id": "huntsman",
+   "name": {
+    "en": "Huntsman",
+    "ru": "Комплект «Утёс»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 2
+    },
+    {
+     "id": "hornet",
+     "level": 3
+    },
+    {
+     "id": "urban",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "huntsman",
+   "preview": {
+    "source": "rsc",
+    "resource": 884861
+   }
+  },
+  {
+   "id": "jackhammer",
+   "name": {
+    "en": "Jackhammer",
+    "ru": "Комплект «Отбойный молоток»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "hammer",
+     "level": 3
+    },
+    {
+     "id": "viking",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "tiger"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "bumblebee",
+   "name": {
+    "en": "Bumblebee",
+    "ru": "Комплект «Шмель»"
+   },
+   "discount": 45,
+   "items": [
+    {
+     "id": "hammer",
+     "level": 3
+    },
+    {
+     "id": "hornet",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "hive"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "medic",
+   "name": {
+    "en": "Medic",
+    "ru": "Комплект «Санитар»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "isida",
+     "level": 3
+    },
+    {
+     "id": "viking",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "cherry"
+   ],
+   "rsc": "medic",
+   "preview": {
+    "source": "rsc",
+    "resource": 84693
+   }
+  },
+  {
+   "id": "raiden",
+   "name": {
+    "en": "Raiden",
+    "ru": "Комплект «Райден»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "thunder",
+     "level": 3
+    },
+    {
+     "id": "viking",
+     "level": 3
+    },
+    {
+     "id": "emerald",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "raiden",
+   "preview": {
+    "source": "rsc",
+    "resource": 714942
+   }
+  },
+  {
+   "id": "refrigerator",
+   "name": {
+    "en": "Refrigerator",
+    "ru": "Комплект «Гроза»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "viking",
+     "level": 3
+    },
+    {
+     "id": "freeze",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "hive"
+   ],
+   "rsc": "regrigerator",
+   "preview": {
+    "source": "rsc",
+    "resource": 243929
+   }
+  },
+  {
+   "id": "boreas",
+   "name": {
+    "en": "Boreas",
+    "ru": "Комплект «Борей»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "freeze",
+     "level": 3
+    },
+    {
+     "id": "wasp",
+     "level": 3
+    },
+    {
+     "id": "taiga",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "boreas",
+   "preview": {
+    "source": "rsc",
+    "resource": 900943
+   }
+  },
+  {
+   "id": "touche",
+   "name": {
+    "en": "Touche",
+    "ru": "Комплект «Туше»"
+   },
+   "discount": 35,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 3
+    },
+    {
+     "id": "wasp",
+     "level": 3
+    },
+    {
+     "id": "prodigi",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "touche",
+   "preview": {
+    "source": "rsc",
+    "resource": 297237
+   }
+  },
+  {
+   "id": "legend",
+   "name": {
+    "en": "Legend",
+    "ru": "Комплект «Легенда»"
+   },
+   "discount": 35,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 3
+    },
+    {
+     "id": "hornet",
+     "level": 3
+    },
+    {
+     "id": "prodigi",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "legend",
+   "preview": {
+    "source": "rsc",
+    "resource": 396547
+   }
+  },
+  {
+   "id": "cardinal",
+   "name": {
+    "en": "Cardinal",
+    "ru": "Комплект «Кардинал»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "twins",
+     "level": 3
+    },
+    {
+     "id": "titan",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "picasso"
+   ],
+   "rsc": "cardinal",
+   "preview": {
+    "source": "rsc",
+    "resource": 426788
+   }
+  },
+  {
+   "id": "guardian",
+   "name": {
+    "en": "Guardian",
+    "ru": "Комплект «Страж»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "titan",
+     "level": 3
+    },
+    {
+     "id": "smoky",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "nano"
+   ],
+   "rsc": "guardian",
+   "preview": {
+    "source": "rsc",
+    "resource": 583689
+   }
+  },
+  {
+   "id": "nomad",
+   "name": {
+    "en": "Nomad",
+    "ru": "Комплект «Кочевник»"
+   },
+   "discount": 35,
+   "items": [
+    {
+     "id": "railgun",
+     "level": 3
+    },
+    {
+     "id": "hunter",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "raccoon"
+   ],
+   "rsc": "nomad",
+   "preview": {
+    "source": "rsc",
+    "resource": 95492
+   }
+  },
+  {
+   "id": "turtle",
+   "name": {
+    "en": "Turtle",
+    "ru": "Комплект «Град»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "smoky",
+     "level": 3
+    },
+    {
+     "id": "hunter",
+     "level": 3
+    },
+    {
+     "id": "clay",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "turtle",
+   "preview": {
+    "source": "rsc",
+    "resource": 672648
+   }
+  },
+  {
+   "id": "vandal",
+   "name": {
+    "en": "Vandal",
+    "ru": "Комплект «Вандал»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "twins",
+     "level": 3
+    },
+    {
+     "id": "hunter",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "graffiti"
+   ],
+   "rsc": "vandal",
+   "preview": {
+    "source": "rsc",
+    "resource": 393067
+   }
+  },
+  {
+   "id": "prometheus",
+   "name": {
+    "en": "Prometheus",
+    "ru": "Комплект «Дивий»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "firebird",
+     "level": 3
+    },
+    {
+     "id": "hunter",
+     "level": 3
+    },
+    {
+     "id": "zeus",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": "prometheus",
+   "preview": {
+    "source": "rsc",
+    "resource": 288940
+   }
+  },
+  {
+   "id": "redneck",
+   "name": {
+    "en": "Redneck",
+    "ru": "Комплект «Реднек»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "ricochet",
+     "level": 3
+    },
+    {
+     "id": "hunter",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "lumberjack"
+   ],
+   "rsc": "redneck",
+   "preview": {
+    "source": "rsc",
+    "resource": 234018
+   }
+  },
+  {
+   "id": "stormbringer",
+   "name": {
+    "en": "Stormbringer",
+    "ru": "Комплект «Несущий бурю»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 3
+    },
+    {
+     "id": "dictator",
+     "level": 3
+    },
+    {
+     "id": "zeus",
+     "level": 0
+    }
+   ],
+   "omitted": [],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  },
+  {
+   "id": "destroyer",
+   "name": {
+    "en": "Destroyer",
+    "ru": "Комплект «Разрушитель»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "twins",
+     "level": 3
+    },
+    {
+     "id": "mammoth",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "africa"
+   ],
+   "rsc": "destroyer",
+   "preview": {
+    "source": "rsc",
+    "resource": 490205
+   }
+  },
+  {
+   "id": "eyjafjallajokull",
+   "name": {
+    "en": "Eyjafjallajökull",
+    "ru": "Комплект «Эйяфьятлайокудль»"
+   },
+   "discount": 40,
+   "items": [
+    {
+     "id": "vulcan",
+     "level": 3
+    },
+    {
+     "id": "mammoth",
+     "level": 3
+    }
+   ],
+   "omitted": [
+    "africa"
+   ],
+   "rsc": null,
+   "preview": {
+    "source": "render"
+   }
+  }
+ ],
+ "supply": [
+  {
+   "id": "supplies_100",
+   "name": {
+    "en": "Supplies 100",
+    "ru": "Комплект «Припасы 100»"
+   },
+   "discount": 50,
+   "count": 100,
+   "minRank": 6,
+   "rsc": "inventory_100",
+   "preview": {
+    "source": "rsc",
+    "resource": 417664
+   }
+  },
+  {
+   "id": "supplies_200",
+   "name": {
+    "en": "Supplies 200",
+    "ru": "Комплект «Припасы 200»"
+   },
+   "discount": 50,
+   "count": 200,
+   "minRank": 7,
+   "rsc": "inventory_200",
+   "preview": {
+    "source": "rsc",
+    "resource": 390894
+   }
+  },
+  {
+   "id": "supplies_300",
+   "name": {
+    "en": "Supplies 300",
+    "ru": "Комплект «Припасы 300»"
+   },
+   "discount": 50,
+   "count": 300,
+   "minRank": 8,
+   "rsc": "inventory_300",
+   "preview": {
+    "source": "rsc",
+    "resource": 922189
+   }
+  },
+  {
+   "id": "supplies_400",
+   "name": {
+    "en": "Supplies 400",
+    "ru": "Комплект «Припасы 400»"
+   },
+   "discount": 55,
+   "count": 400,
+   "minRank": 10,
+   "rsc": "inventory_400",
+   "preview": {
+    "source": "rsc",
+    "resource": 783992
+   }
+  },
+  {
+   "id": "supplies_500",
+   "name": {
+    "en": "Supplies 500",
+    "ru": "Комплект «Припасы 500»"
+   },
+   "discount": 55,
+   "count": 500,
+   "minRank": 12,
+   "rsc": "inventory_500",
+   "preview": {
+    "source": "rsc",
+    "resource": 922542
+   }
+  },
+  {
+   "id": "supplies_600",
+   "name": {
+    "en": "Supplies 600",
+    "ru": "Комплект «Припасы 600»"
+   },
+   "discount": 60,
+   "count": 600,
+   "minRank": 14,
+   "rsc": "inventory_600",
+   "preview": {
+    "source": "rsc",
+    "resource": 892482
+   }
+  },
+  {
+   "id": "supplies_700",
+   "name": {
+    "en": "Supplies 700",
+    "ru": "Комплект «Припасы 700»"
+   },
+   "discount": 60,
+   "count": 700,
+   "minRank": 16,
+   "rsc": "inventory_700",
+   "preview": {
+    "source": "rsc",
+    "resource": 184586
+   }
+  },
+  {
+   "id": "supplies_800",
+   "name": {
+    "en": "Supplies 800",
+    "ru": "Комплект «Припасы 800»"
+   },
+   "discount": 65,
+   "count": 800,
+   "minRank": 18,
+   "rsc": "inventory_800",
+   "preview": {
+    "source": "rsc",
+    "resource": 419174
+   }
+  },
+  {
+   "id": "supplies_900",
+   "name": {
+    "en": "Supplies 900",
+    "ru": "Комплект «Припасы 900»"
+   },
+   "discount": 65,
+   "count": 900,
+   "minRank": 20,
+   "rsc": "inventory_900",
+   "preview": {
+    "source": "rsc",
+    "resource": 252605
+   }
+  },
+  {
+   "id": "supplies_1000",
+   "name": {
+    "en": "Supplies 1000",
+    "ru": "Комплект «Припасы 1000»"
+   },
+   "discount": 70,
+   "count": 1000,
+   "minRank": 22,
+   "rsc": "inventory_1000",
+   "preview": {
+    "source": "rsc",
+    "resource": 752370
+   }
+  },
+  {
+   "id": "supplies_1100",
+   "name": {
+    "en": "Supplies 1100",
+    "ru": "Комплект «Припасы 1100»"
+   },
+   "discount": 70,
+   "count": 1100,
+   "minRank": 24,
+   "rsc": "inventory_1100",
+   "preview": {
+    "source": "rsc",
+    "resource": 188269
+   }
+  },
+  {
+   "id": "supplies_1200",
+   "name": {
+    "en": "Supplies 1200",
+    "ru": "Комплект «Припасы 1200»"
+   },
+   "discount": 75,
+   "count": 1200,
+   "minRank": 26,
+   "rsc": "inventory_1200",
+   "preview": {
+    "source": "rsc",
+    "resource": 566195
+   }
+  },
+  {
+   "id": "supplies_1300",
+   "name": {
+    "en": "Supplies 1300",
+    "ru": "Комплект «Припасы 1300»"
+   },
+   "discount": 75,
+   "count": 1300,
+   "minRank": 29,
+   "rsc": "inventory_1300",
+   "preview": {
+    "source": "rsc",
+    "resource": 355510
+   }
+  },
+  {
+   "id": "supplies_1500",
+   "name": {
+    "en": "Supplies 1500",
+    "ru": "Комплект «Припасы 1500»"
+   },
+   "discount": 80,
+   "count": 1500,
+   "minRank": 30,
+   "rsc": "inventory_1500",
+   "preview": {
+    "source": "rsc",
+    "resource": 30158
+   }
+  }
+ ]
+}

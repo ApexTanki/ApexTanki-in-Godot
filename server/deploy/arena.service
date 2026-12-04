@@ -1,0 +1,57 @@
+# Arena game server on the VDS (server/deploy/README.md). Installed by install.sh as /etc/systemd/system/arena.service.
+# Listens on 127.0.0.1:5000 only; Caddy terminates HTTPS/WSS in front of it. Settings and the JWT secret come from
+# /etc/arena/arena.env (root-only), the database lives in /var/lib/arena (the only writable path). The client update
+# packages in /var/lib/arena-client are read-only to the service (root-owned; see install_client_package.sh).
+
+[Unit]
+Description=Arena game server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=exec
+User=arena
+Group=arena
+WorkingDirectory=/opt/arena/server
+ExecStart=/opt/arena/server/Arena.Server
+EnvironmentFile=/etc/arena/arena.env
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=30
+SyslogIdentifier=arena
+
+# The bot physics workers (Bots:MaxSimulations, one Godot process each, ~300 MB) run inside this service: the cgroup caps keep a
+# runaway worker from starving the server, and the server restarts a worker that dies (bot plan phase 19). The VDS has 8 GB; the one
+# permanent battle (Sandbox Summer, since 2026-10-04) holds ~210 MB while paused and ~330 MB awake (it was 20 battles, 4.2 GB paused,
+# before); 6G / 7G stay as generous caps that leave the server room.
+MemoryHigh=6G
+MemoryMax=7G
+TasksMax=2048
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/arena
+# ProtectSystem=strict already makes it read-only; stated so it is never added to ReadWritePaths ("-": no failure
+# before install.sh has created it).
+ReadOnlyPaths=-/var/lib/arena-client
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+AmbientCapabilities=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

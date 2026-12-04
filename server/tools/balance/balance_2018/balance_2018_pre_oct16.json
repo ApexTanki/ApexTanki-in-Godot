@@ -1,0 +1,7488 @@
+{
+ "schema": "arena.balance.profile/1",
+ "profile": "tanki-online-before-patch-529",
+ "cutoff": "2018-10-15",
+ "levels": [
+  "M0",
+  "M1",
+  "M2",
+  "M3",
+  "M3+"
+ ],
+ "note": "Values as of 2018-10-15, the day before Patch 529 (2018-10-16). Standard equipment: no alterations, drones, supplies, protection modules or overdrive. null = no source gives it (status unresolved).",
+ "turrets": {
+  "smoky": {
+   "name": "smoky",
+   "source_page": "https://web.archive.org/web/20190723085958/https://en.tankiwiki.com/Smoky",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      210,
+      259.41,
+      339.71,
+      370.59,
+      420
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      330,
+      405.29,
+      527.65,
+      574.71,
+      650
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      150,
+      192.35,
+      261.18,
+      287.65,
+      330
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      123.53,
+      161.76,
+      176.47,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    },
+    "reload_time_sec": {
+     "label": "Reload time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      1.8,
+      1.706,
+      1.553,
+      1.494,
+      1.4
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      70,
+      81.76,
+      100.88,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      70,
+      81.76,
+      100.88,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      70,
+      77.06,
+      88.53,
+      92.94,
+      100
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017",
+      "S9"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      100,
+      111.76,
+      130.88,
+      138.24,
+      150
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017",
+      "S9"
+     ]
+    },
+    "critical_damage_hp": {
+     "label": "Critical damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      700,
+      723.53,
+      761.76,
+      776.47,
+      800
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017",
+      "S9"
+     ]
+    },
+    "critical_chance": {
+     "label": "Critical chance (%)",
+     "unit": "%",
+     "section": "upgradable",
+     "values": [
+      11.5,
+      14.5,
+      17.9,
+      18.9,
+      20.2
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "mu_smoky_before",
+      "page_smoky_2017"
+     ]
+    },
+    "minimal_critical_chance": {
+     "label": "Minimal critical chance (%)",
+     "unit": "%",
+     "section": "upgradable",
+     "values": [
+      -12,
+      -16.24,
+      -23.12,
+      -25.76,
+      -30
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    },
+    "initial_critical_chance": {
+     "label": "Initial critical chance (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017",
+      "S9"
+     ]
+    },
+    "auto_aim_upwards_deg": {
+     "label": "Auto-aim upwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    },
+    "auto_aim_downwards_deg": {
+     "label": "Auto-aim downwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_smoky",
+      "page_smoky_2017"
+     ]
+    }
+   }
+  },
+  "firebird": {
+   "name": "firebird",
+   "source_page": "https://web.archive.org/web/20190723093042/https://en.tankiwiki.com/Firebird",
+   "parameters": {
+    "damage_hp_sec": {
+     "label": "Damage (HP/sec)",
+     "unit": "HP/sec",
+     "section": "upgradable",
+     "values": [
+      200,
+      302.94,
+      479.41,
+      582.35,
+      700
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S4",
+      "page_firebird"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      90,
+      108.53,
+      140.29,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "mu_firebird_before",
+      "page_firebird_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      90,
+      108.53,
+      140.29,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      5,
+      6.03,
+      7.79,
+      8.82,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      15,
+      16.03,
+      17.79,
+      18.82,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S4",
+      "page_firebird"
+     ]
+    },
+    "burning_time_sec": {
+     "label": "Burning time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      1,
+      2.9,
+      6,
+      7.9,
+      10
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "mu_firebird_before",
+      "page_firebird_2017",
+      "S9"
+     ]
+    },
+    "temperature_limit": {
+     "label": "Temperature limit",
+     "unit": "temperature units",
+     "section": "upgradable",
+     "values": [
+      0.3,
+      0.44,
+      0.69,
+      0.79,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_firebird"
+     ]
+    },
+    "heating_rate_temp_sec": {
+     "label": "Heating rate (temp/sec)",
+     "unit": "temp/sec",
+     "section": "upgradable",
+     "values": [
+      0.2,
+      0.26,
+      0.37,
+      0.43,
+      0.5
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017",
+      "S9"
+     ]
+    },
+    "reload_time_sec": {
+     "label": "Reload time (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017"
+     ]
+    },
+    "amount_of_energy": {
+     "label": "Amount of energy",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017"
+     ]
+    },
+    "energy_consumption_eng_sec": {
+     "label": "Energy consumption (eng/sec)",
+     "unit": "eng/sec",
+     "section": "non-upgradable",
+     "values": [
+      200,
+      200,
+      200,
+      200,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_firebird",
+      "page_firebird_2017"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_firebird"
+     ]
+    },
+    "cone_angle_deg": {
+     "label": "Cone angle (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_firebird"
+     ]
+    }
+   }
+  },
+  "twins": {
+   "name": "twins",
+   "source_page": "https://web.archive.org/web/20190818125155/https://en.tankiwiki.com/Twins",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      90,
+      128.24,
+      148.82,
+      166.47,
+      190
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      120,
+      158.24,
+      178.82,
+      196.47,
+      220
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "reload_time_sec": {
+     "label": "Reload time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      0.365,
+      0.327,
+      0.306,
+      0.289,
+      0.265
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      70,
+      104.41,
+      122.94,
+      138.82,
+      160
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      20,
+      23.82,
+      25.88,
+      27.65,
+      30
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      80,
+      106.76,
+      121.18,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      80,
+      106.76,
+      121.18,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      60,
+      67.65,
+      71.76,
+      75.29,
+      80
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      15,
+      16.91,
+      17.94,
+      18.82,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "projectile_speed_m_sec": {
+     "label": "Projectile speed (m/sec)",
+     "unit": "m/sec",
+     "section": "upgradable",
+     "values": [
+      60,
+      67.65,
+      71.76,
+      75.29,
+      80
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "explosion_impact": {
+     "label": "Explosion Impact",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      138.24,
+      155.82,
+      176.47,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "projectile_radius_m": {
+     "label": "Projectile radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "auto_aim_upwards_deg": {
+     "label": "Auto-aim upwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "auto_aim_downwards_deg": {
+     "label": "Auto-aim downwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "max_splash_damage_radius_m": {
+     "label": "Max splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "avg_splash_damage_radius_m": {
+     "label": "Avg splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "avg_damage_splash": {
+     "label": "Avg damage splash (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    },
+    "min_splash_damage_radius_m": {
+     "label": "Min splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_twins"
+     ]
+    },
+    "weak_damage_splash": {
+     "label": "Weak damage splash (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_twins_ru_before",
+      "S9"
+     ]
+    }
+   }
+  },
+  "railgun": {
+   "name": "railgun",
+   "source_page": "https://web.archive.org/web/20190723091802/https://en.tankiwiki.com/Railgun",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      390,
+      534.71,
+      595,
+      703.53,
+      800
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      810,
+      1088.82,
+      1205,
+      1414.12,
+      1600
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      220,
+      371.76,
+      435,
+      548.82,
+      650
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      150,
+      202.94,
+      225,
+      264.71,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    },
+    "reload_sec": {
+     "label": "Reload (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      5.5,
+      4.865,
+      4.6,
+      4.124,
+      3.7
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "charge_time_sec": {
+     "label": "Charge time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      4.4,
+      3.765,
+      3.5,
+      3.024,
+      2.6
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      60,
+      70.59,
+      75,
+      82.94,
+      90
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      60,
+      70.59,
+      75,
+      82.94,
+      90
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    },
+    "penetrating_power": {
+     "label": "Penetrating power (%)",
+     "unit": "%",
+     "section": "upgradable",
+     "values": [
+      50,
+      67.65,
+      75,
+      88.24,
+      100
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "mu_railgun_before",
+      "page_railgun_2017"
+     ]
+    },
+    "shot_delay_sec": {
+     "label": "Shot delay (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    },
+    "auto_aim_upward_deg": {
+     "label": "Auto-aim upward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    },
+    "auto_aim_downward_deg": {
+     "label": "Auto-aim downward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_railgun",
+      "page_railgun_2017"
+     ]
+    }
+   }
+  },
+  "isida": {
+   "name": "isida",
+   "source_page": "https://web.archive.org/web/20190818132234/https://en.tankiwiki.com/Isida",
+   "parameters": {
+    "healing_hp_sec": {
+     "label": "Healing (HP/sec)",
+     "unit": "hp/s",
+     "section": "upgradable",
+     "values": [
+      375,
+      476.91,
+      544.85,
+      669.41,
+      760
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "MU_ISIDA",
+      "page_isida"
+     ]
+    },
+    "damage_hp_sec": {
+     "label": "Damage (HP/sec)",
+     "unit": "HP/sec",
+     "section": "upgradable",
+     "values": [
+      500,
+      632.35,
+      720.59,
+      882.35,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "mu_isida_before",
+      "page_isida_2017"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      90,
+      113.82,
+      129.71,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "mu_isida_before",
+      "page_isida_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      90,
+      113.82,
+      129.71,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "page_isida_2017"
+     ]
+    },
+    "range_m": {
+     "label": "Range (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      15,
+      16.32,
+      17.21,
+      18.82,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "mu_isida_before",
+      "page_isida_2017"
+     ]
+    },
+    "reload_time_sec": {
+     "label": "Reload time (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "page_isida_2017"
+     ]
+    },
+    "amount_of_energy": {
+     "label": "Amount of energy",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "page_isida_2017"
+     ]
+    },
+    "energy_consumption_damaging_eng_sec": {
+     "label": "Energy consumption damaging (eng/sec)",
+     "unit": "energy units/s",
+     "section": "non-upgradable",
+     "values": [
+      200,
+      200,
+      200,
+      200,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_isida"
+     ]
+    },
+    "energy_consumption_healing_eng_sec": {
+     "label": "Energy consumption healing (eng/sec)",
+     "unit": "energy units/s",
+     "section": "non-upgradable",
+     "values": [
+      100,
+      100,
+      100,
+      100,
+      100
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_isida"
+     ]
+    },
+    "energy_consumption_without_target_eng_sec": {
+     "label": "Energy consumption without target (eng/sec)",
+     "unit": "eng/sec",
+     "section": "non-upgradable",
+     "values": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_isida",
+      "page_isida_2017"
+     ]
+    },
+    "cone_angle_deg": {
+     "label": "Cone angle (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      15,
+      15,
+      15,
+      15,
+      15
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_isida",
+      "page_isida_2017"
+     ]
+    },
+    "self_healing": {
+     "label": "Self-healing (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_isida"
+     ]
+    }
+   }
+  },
+  "thunder": {
+   "name": "thunder",
+   "source_page": "https://web.archive.org/web/20190818130555/https://en.tankiwiki.com/Thunder",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      360,
+      505.29,
+      561.18,
+      650.59,
+      740
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      510,
+      705,
+      780,
+      900,
+      1020
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      150,
+      218.82,
+      245.29,
+      287.65,
+      330
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017",
+      "S9"
+     ]
+    },
+    "explosion_impact": {
+     "label": "Explosion impact",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      200,
+      276.47,
+      305.88,
+      352.94,
+      400
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017",
+      "S9"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      120,
+      169.71,
+      188.82,
+      219.41,
+      250
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "reload_sec": {
+     "label": "Reload (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      3,
+      2.732,
+      2.629,
+      2.465,
+      2.3
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017",
+      "S9"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      70,
+      89.12,
+      96.47,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      70,
+      89.12,
+      96.47,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      70,
+      81.47,
+      85.88,
+      92.94,
+      100
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017",
+      "S9"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      100,
+      119.12,
+      126.47,
+      138.24,
+      150
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "mu_thunder_before",
+      "page_thunder_2017",
+      "S9"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "max_splash_damage_radius_m": {
+     "label": "Max splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "average_splash_damage_radius_m": {
+     "label": "Average splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder"
+     ]
+    },
+    "average_splash_damage": {
+     "label": "Average splash damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      90,
+      90,
+      90,
+      90,
+      90
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_thunder"
+     ]
+    },
+    "min_splash_damage_radius_m": {
+     "label": "Min splash damage radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "weak_splash_damage": {
+     "label": "Weak splash damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "auto_aim_upward_deg": {
+     "label": "Auto-aim upward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    },
+    "auto_aim_downward_deg": {
+     "label": "Auto-aim downward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_thunder",
+      "page_thunder_2017"
+     ]
+    }
+   }
+  },
+  "hammer": {
+   "name": "hammer",
+   "source_page": "https://web.archive.org/web/20190723093654/https://en.tankiwiki.com/Hammer",
+   "parameters": {
+    "damage_per_pellet_hp": {
+     "label": "Damage per pellet (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      60,
+      79.41,
+      91.76,
+      105.88,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017",
+      "S9"
+     ]
+    },
+    "damage_per_shot_hp": {
+     "label": "Damage per shot (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      540,
+      714.71,
+      825.88,
+      952.94,
+      1080
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "mu_hammer_before",
+      "page_hammer_2017"
+     ]
+    },
+    "damage_per_clip_hp": {
+     "label": "Damage per clip (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      1620,
+      2144.12,
+      2477.65,
+      2858.82,
+      3240
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "derived",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017",
+      "S9"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      315,
+      417,
+      482,
+      556,
+      630
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "mu_hammer_before",
+      "page_hammer_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      150,
+      179.12,
+      197.65,
+      218.82,
+      240
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "reload_between_shots_sec": {
+     "label": "Reload between shots (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      2.5,
+      2.27,
+      2.13,
+      1.96,
+      1.8
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "mu_hammer_before",
+      "page_hammer_2017"
+     ]
+    },
+    "clip_reload_time_sec": {
+     "label": "Clip reload time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      6,
+      5.68,
+      5.47,
+      5.24,
+      5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      80,
+      102.65,
+      117.06,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "mu_hammer_before",
+      "page_hammer_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      80,
+      102.65,
+      117.06,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      40,
+      46.47,
+      50.59,
+      55.29,
+      60
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      50,
+      56.47,
+      60.59,
+      65.29,
+      70
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "mu_hammer_before",
+      "page_hammer_2017"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_hammer"
+     ]
+    },
+    "shots_per_clip": {
+     "label": "Shots per clip",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "number_of_pellets": {
+     "label": "Number of pellets",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "vertical_spread_deg": {
+     "label": "Vertical spread (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "horizontal_spread_deg": {
+     "label": "Horizontal spread (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "auto_aim_upwards_deg": {
+     "label": "Auto-aim upwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "auto_aim_downwards_deg": {
+     "label": "Auto-aim downwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    },
+    "max_number_of_bounces": {
+     "label": "Max number of bounces",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hammer",
+      "page_hammer_2017"
+     ]
+    }
+   }
+  },
+  "freeze": {
+   "name": "freeze",
+   "source_page": "https://web.archive.org/web/20190723093230/https://en.tankiwiki.com/Freeze",
+   "parameters": {
+    "damage_hp_sec": {
+     "label": "Damage (HP/sec)",
+     "unit": "HP/sec",
+     "section": "upgradable",
+     "values": [
+      450,
+      582.35,
+      635.29,
+      794.12,
+      900
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S4",
+      "page_freeze"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      90,
+      116.47,
+      127.06,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "mu_freeze_before",
+      "page_freeze_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      90,
+      116.47,
+      127.06,
+      158.82,
+      180
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      5,
+      6.47,
+      7.06,
+      8.82,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      15,
+      16.47,
+      17.06,
+      18.82,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "derived",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S4",
+      "page_freeze"
+     ]
+    },
+    "reload_sec": {
+     "label": "Reload (sec)",
+     "unit": "s",
+     "section": "non-upgradable",
+     "values": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S8",
+      "page_freeze"
+     ]
+    },
+    "amount_of_energy": {
+     "label": "Amount of energy",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "energy_consumption_eng_sec": {
+     "label": "Energy consumption (eng/sec)",
+     "unit": "energy units/s",
+     "section": "non-upgradable",
+     "values": [
+      142.857143,
+      142.857143,
+      142.857143,
+      142.857143,
+      142.857143
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "S9",
+      "page_freeze"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_freeze"
+     ]
+    },
+    "rate_of_freezing_temp_sec": {
+     "label": "Rate of freezing (temp/sec)",
+     "unit": "temp/sec",
+     "section": "non-upgradable",
+     "values": [
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "freezing_level_of_turret": {
+     "label": "Freezing level of turret (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "freezing_level_of_hull": {
+     "label": "Freezing level of hull (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_freeze",
+      "page_freeze_2017"
+     ]
+    },
+    "cone_angle_deg": {
+     "label": "Cone angle (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_freeze"
+     ]
+    }
+   }
+  },
+  "ricochet": {
+   "name": "ricochet",
+   "source_page": "https://web.archive.org/web/20190723103608/https://en.tankiwiki.com/Ricochet",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (Hp)",
+     "unit": "Hp",
+     "section": "upgradable",
+     "values": [
+      150,
+      194.12,
+      225,
+      264.71,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (Hp)",
+     "unit": "Hp",
+     "section": "upgradable",
+     "values": [
+      210,
+      265.88,
+      305,
+      355.29,
+      400
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      129.41,
+      150,
+      176.47,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      80,
+      106.47,
+      125,
+      148.82,
+      170
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "recharge_time_eng_sec": {
+     "label": "Recharge time (eng/sec)",
+     "unit": "eng/sec",
+     "section": "upgradable",
+     "values": [
+      0.7,
+      0.641,
+      0.6,
+      0.547,
+      0.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "energy_per_shot_eng_shot": {
+     "label": "Energy per shot (eng/shot)",
+     "unit": "eng/shot",
+     "section": "upgradable",
+     "values": [
+      100,
+      88.24,
+      80,
+      69.41,
+      60
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S7",
+      "page_ricochet"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      80,
+      100.59,
+      115,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      80,
+      100.59,
+      115,
+      133.53,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      40,
+      45.88,
+      50,
+      55.29,
+      60
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      50,
+      55.88,
+      60,
+      65.29,
+      70
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S7",
+      "page_ricochet"
+     ]
+    },
+    "projectile_speed_m_sec": {
+     "label": "Projectile speed (m/sec)",
+     "unit": "m/sec",
+     "section": "upgradable",
+     "values": [
+      70,
+      78.82,
+      85,
+      92.94,
+      100
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "mu_ricochet_before",
+      "page_ricochet_2017"
+     ]
+    },
+    "amount_of_energy": {
+     "label": "Amount of energy",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "reloading_eng_sec": {
+     "label": "Reloading (eng/sec)",
+     "unit": "eng/sec",
+     "section": "non-upgradable",
+     "values": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S7",
+      "page_ricochet"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "projectile_radius_m": {
+     "label": "Projectile radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "auto_aim_upwards_deg": {
+     "label": "Auto-aim upwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "auto_aim_downwards_deg": {
+     "label": "Auto-aim downwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    },
+    "max_number_of_bounces": {
+     "label": "Max number of bounces",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_ricochet",
+      "page_ricochet_2017"
+     ]
+    }
+   }
+  },
+  "shaft": {
+   "name": "shaft",
+   "source_page": "https://web.archive.org/web/20190723104956/https://en.tankiwiki.com/Shaft",
+   "parameters": {
+    "min_damage_sniping_mode_hp": {
+     "label": "Min damage sniping mode (HP)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      355,
+      448,
+      551,
+      623,
+      705
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S8",
+      "page_shaft"
+     ]
+    },
+    "max_damage_sniping_mode_hp": {
+     "label": "Max damage sniping mode (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      1650,
+      2086.76,
+      2572.06,
+      2911.76,
+      3300
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017"
+     ]
+    },
+    "min_arcade_damage_hp": {
+     "label": "Min Arcade damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      330,
+      417.53,
+      514.41,
+      582.35,
+      660
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017",
+      "S9"
+     ]
+    },
+    "max_arcade_damage_hp": {
+     "label": "Max Arcade damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      380,
+      477.94,
+      586.76,
+      662.94,
+      750
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017"
+     ]
+    },
+    "impact_force_arcade_mode": {
+     "label": "Impact force arcade mode",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      126.47,
+      155.88,
+      176.47,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017"
+     ]
+    },
+    "impact_force_sniping_mode": {
+     "label": "Impact force sniping mode",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      220,
+      333.82,
+      460.29,
+      548.82,
+      650
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      150,
+      163.24,
+      177.94,
+      188.24,
+      200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "arcade_shot_reload_sec": {
+     "label": "Arcade shot reload (sec)",
+     "unit": "s",
+     "section": "upgradable",
+     "values": [
+      2.5,
+      2.37,
+      2.22,
+      2.12,
+      2
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S8",
+      "page_shaft"
+     ]
+    },
+    "charge_eng_sec": {
+     "label": "Charge (eng/sec)",
+     "unit": "energy units/s",
+     "section": "upgradable",
+     "values": [
+      100,
+      107,
+      114,
+      119,
+      125
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S8",
+      "page_shaft"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      60,
+      67.94,
+      76.76,
+      82.94,
+      90
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      60,
+      67.94,
+      76.76,
+      82.94,
+      90
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "horizontal_aiming_speed_deg_sec": {
+     "label": "Horizontal aiming speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      15,
+      18.97,
+      23.38,
+      26.47,
+      30
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "vertical_aiming_speed_deg_sec": {
+     "label": "Vertical aiming speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      15,
+      18.97,
+      23.38,
+      26.47,
+      30
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      40,
+      45.29,
+      51.18,
+      55.29,
+      60
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017",
+      "S9"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      50,
+      55.29,
+      61.18,
+      65.29,
+      70
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "mu_shaft_before",
+      "page_shaft_2017",
+      "S9"
+     ]
+    },
+    "energy_per_arcade_shot_eng": {
+     "label": "Energy per arcade shot (eng)",
+     "unit": "eng",
+     "section": "non-upgradable",
+     "values": [
+      250,
+      250,
+      250,
+      250,
+      250
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017",
+      "S9"
+     ]
+    },
+    "energy_consumption_sniping_eng_sec": {
+     "label": "Energy consumption sniping (eng/sec)",
+     "unit": "energy units (per aimed shot)",
+     "section": "non-upgradable",
+     "values": [
+      250,
+      250,
+      250,
+      250,
+      250
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "S8",
+      "page_shaft"
+     ]
+    },
+    "stored_energy_eng": {
+     "label": "Stored energy (eng)",
+     "unit": "eng",
+     "section": "non-upgradable",
+     "values": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "scope_exit_delay_sec": {
+     "label": "Scope exit delay (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "scope_enter_delay_sec": {
+     "label": "Scope enter delay (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "rotation_speed_sniping_deg_sec": {
+     "label": "Rotation speed sniping (deg/sec)",
+     "unit": "deg/sec",
+     "section": "non-upgradable",
+     "values": [
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "rotation_acceleration_sniping_deg_sec2": {
+     "label": "Rotation acceleration sniping (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "non-upgradable",
+     "values": [
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "auto_aim_upward_deg": {
+     "label": "Auto-aim upward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "auto_aim_downward_deg": {
+     "label": "Auto-aim downward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "transparent_bushes_radius_min_m": {
+     "label": "Transparent bushes radius min (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "transparent_bushes_radius_max_m": {
+     "label": "Transparent bushes radius max (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      80,
+      80,
+      80,
+      80,
+      80
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "fov_min_deg": {
+     "label": "FOV min (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      40,
+      40,
+      40,
+      40,
+      40
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "fov_max_deg": {
+     "label": "FOV max (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_shaft",
+      "page_shaft_2017",
+      "S9"
+     ]
+    }
+   }
+  },
+  "vulcan": {
+   "name": "vulcan",
+   "source_page": "https://web.archive.org/web/20190818125202/https://en.tankiwiki.com/Vulcan",
+   "parameters": {
+    "damage_hp_sec": {
+     "label": "Damage (HP/sec)",
+     "unit": "HP/sec",
+     "section": "upgradable",
+     "values": [
+      345,
+      456.62,
+      507.35,
+      608.82,
+      690
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "mu_vulcan_before",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "sum_damage_before_overheat_hp": {
+     "label": "Sum damage before overheat (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      2970,
+      4354.5,
+      5051.87,
+      6574.73,
+      7920
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan"
+     ]
+    },
+    "damage_after_overheat_hp_sec": {
+     "label": "Damage after overheat (HP/sec)",
+     "unit": "hp/s",
+     "section": "upgradable",
+     "values": [
+      300,
+      397.06,
+      441.18,
+      529.41,
+      600
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "S9",
+      "page_vulcan"
+     ]
+    },
+    "maximum_overheat_temperature_temp": {
+     "label": "Maximum overheat temperature (temp)",
+     "unit": "temp",
+     "section": "upgradable",
+     "values": [
+      0.5,
+      0.66,
+      0.74,
+      0.88,
+      1
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      50,
+      130.88,
+      167.65,
+      241.18,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "mu_vulcan_before",
+      "page_vulcan_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      50,
+      130.88,
+      167.65,
+      241.18,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "overheat_resistance_sec": {
+     "label": "Overheat resistance (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      9,
+      9.97,
+      10.41,
+      11.29,
+      12
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "mu_vulcan_before",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      70,
+      86.18,
+      93.53,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "mu_vulcan_before",
+      "page_vulcan_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      70,
+      86.18,
+      93.53,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "range_of_max_damage_m": {
+     "label": "Range of max damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      70,
+      79.71,
+      84.12,
+      92.94,
+      100
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "range_of_min_damage_m": {
+     "label": "Range of min damage (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      100,
+      116.18,
+      123.53,
+      138.24,
+      150
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "mu_vulcan_before",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "damage_after_overheat": {
+     "label": "Damage after overheat (%)",
+     "unit": "%",
+     "section": "upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan"
+     ]
+    },
+    "gyroscopic_effect": {
+     "label": "Gyroscopic Effect",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "self_heating_temp_sec": {
+     "label": "Self-heating (temp/sec)",
+     "unit": "temp/sec",
+     "section": "non-upgradable",
+     "values": [
+      0.3,
+      0.365,
+      0.395,
+      0.453,
+      0.5
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "barrel_startup_sec": {
+     "label": "Barrel startup (sec)",
+     "unit": "s",
+     "section": "non-upgradable",
+     "values": [
+      3.5,
+      3.28,
+      3.03,
+      2.74,
+      2.5
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "S9",
+      "S5",
+      "page_vulcan"
+     ]
+    },
+    "barrel_slowdown_sec": {
+     "label": "Barrel slowdown (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "weak_damage": {
+     "label": "Weak damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "turret_slowdown_rate": {
+     "label": "Turret slowdown rate (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      40,
+      35,
+      33,
+      29,
+      25
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017",
+      "S9"
+     ]
+    },
+    "auto_aim_upward_deg": {
+     "label": "Auto-aim upward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    },
+    "auto_aim_downward_deg": {
+     "label": "Auto-aim downward (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_vulcan",
+      "page_vulcan_2017"
+     ]
+    }
+   }
+  },
+  "striker": {
+   "name": "striker",
+   "source_page": "https://web.archive.org/web/20190723092955/https://en.tankiwiki.com/Striker",
+   "parameters": {
+    "min_damage_hp": {
+     "label": "Min damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      390,
+      531.18,
+      613.53,
+      695.88,
+      790
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "max_damage_hp": {
+     "label": "Max damage (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      480,
+      652.94,
+      753.82,
+      854.71,
+      970
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "min_damage_per_salvo_hp": {
+     "label": "Min damage per salvo (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      1560,
+      2124.71,
+      2454.12,
+      2783.53,
+      3160
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "max_damage_per_salvo_hp": {
+     "label": "Max damage per salvo (HP)",
+     "unit": "HP",
+     "section": "upgradable",
+     "values": [
+      1920,
+      2611.76,
+      3015.29,
+      3418.82,
+      3880
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "impact_force": {
+     "label": "Impact force",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      176.47,
+      205.88,
+      252.94,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "explosion_impact": {
+     "label": "Explosion impact",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      100,
+      176.47,
+      205.88,
+      252.94,
+      300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "recoil": {
+     "label": "Recoil",
+     "unit": "",
+     "section": "upgradable",
+     "values": [
+      50,
+      69.12,
+      76.47,
+      88.24,
+      100
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "reload_time_sec": {
+     "label": "Reload time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      2.5,
+      2.253,
+      2.109,
+      1.965,
+      1.8
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "aiming_time_sec": {
+     "label": "Aiming time (sec)",
+     "unit": "sec",
+     "section": "upgradable",
+     "values": [
+      3.5,
+      3.253,
+      3.109,
+      2.965,
+      2.8
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "rotation_speed_deg_sec": {
+     "label": "Rotation speed (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      70,
+      89.12,
+      96.47,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "rotation_acceleration_deg_sec2": {
+     "label": "Rotation acceleration (deg/sec²)",
+     "unit": "deg/sec²",
+     "section": "upgradable",
+     "values": [
+      70,
+      89.12,
+      96.47,
+      108.24,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "range_m": {
+     "label": "Range (m)",
+     "unit": "m",
+     "section": "upgradable",
+     "values": [
+      400,
+      456.47,
+      489.41,
+      522.35,
+      560
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "max_projectile_speed_m_sec": {
+     "label": "Max projectile speed (m/sec)",
+     "unit": "m/sec",
+     "section": "upgradable",
+     "values": [
+      500,
+      570.59,
+      611.76,
+      652.94,
+      700
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "min_projectile_speed_m_sec": {
+     "label": "Min projectile speed (m/sec)",
+     "unit": "m/sec",
+     "section": "upgradable",
+     "values": [
+      20,
+      21.76,
+      22.79,
+      23.82,
+      25
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "shell_angular_velocity_deg_sec": {
+     "label": "Shell angular velocity (deg/sec)",
+     "unit": "deg/sec",
+     "section": "upgradable",
+     "values": [
+      45,
+      46.76,
+      47.79,
+      48.82,
+      50
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "shells_per_salvo": {
+     "label": "Shells per salvo",
+     "unit": "",
+     "section": "non-upgradable",
+     "values": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "pause_between_salvo_rockets_sec": {
+     "label": "Pause between salvo rockets (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "aiming_recovery_time_sec": {
+     "label": "Aiming recovery time (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "shell_acceleration_time_sec": {
+     "label": "Shell acceleration time (sec)",
+     "unit": "sec",
+     "section": "non-upgradable",
+     "values": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "projectile_radius_m": {
+     "label": "Projectile radius (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "radius_of_max_splash_damage_m": {
+     "label": "Radius of max splash damage (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "radius_of_average_splash_damage_m": {
+     "label": "Radius of average splash damage (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker"
+     ]
+    },
+    "radius_of_min_splash_damage_m": {
+     "label": "Radius of min splash damage (m)",
+     "unit": "m",
+     "section": "non-upgradable",
+     "values": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "average_splash_damage": {
+     "label": "Average splash damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      90,
+      90,
+      90,
+      90,
+      90
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker"
+     ]
+    },
+    "weak_splash_damage": {
+     "label": "Weak splash damage (%)",
+     "unit": "%",
+     "section": "non-upgradable",
+     "values": [
+      25,
+      25,
+      25,
+      25,
+      25
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017",
+      "S9"
+     ]
+    },
+    "auto_aim_upwards_deg": {
+     "label": "Auto-aim upwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    },
+    "auto_aim_downwards_deg": {
+     "label": "Auto-aim downwards (deg)",
+     "unit": "deg",
+     "section": "non-upgradable",
+     "values": [
+      12,
+      12,
+      12,
+      12,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_striker",
+      "page_striker_2017"
+     ]
+    }
+   }
+  }
+ },
+ "hulls": {
+  "wasp": {
+   "name": "wasp",
+   "source_page": "https://web.archive.org/web/20170521055010/https://en.tankiwiki.com/Wasp",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      1000,
+      1264.71,
+      1617.65,
+      1764.71,
+      2000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_wasp_2017",
+      "mu_wasp_before",
+      "mu_wasp_after"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      10,
+      10.53,
+      11.24,
+      11.53,
+      12
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_wasp_2017",
+      "mu_wasp_before",
+      "mu_wasp_after"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      15,
+      17.38,
+      20.56,
+      21.88,
+      24
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_wasp_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      100,
+      107.94,
+      118.53,
+      122.94,
+      130
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_wasp_2017",
+      "mu_wasp_before",
+      "mu_wasp_after"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      130,
+      135.29,
+      142.35,
+      145.29,
+      150
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_wasp_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      301.18,
+      329.41,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_wasp_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1000,
+      1264.71,
+      1617.65,
+      1764.71,
+      2000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_wasp_2017",
+      "mu_wasp_before",
+      "mu_wasp_after"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      820,
+      947.06,
+      1116.47,
+      1187.06,
+      1300
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_wasp_2017",
+      "mu_wasp_before",
+      "mu_wasp_after"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      12,
+      13.59,
+      15.71,
+      16.59,
+      18
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_wasp_2017"
+     ]
+    }
+   }
+  },
+  "hornet": {
+   "name": "hornet",
+   "source_page": "https://web.archive.org/web/20170701151935/https://en.tankiwiki.com/Hornet",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      1000,
+      1323.53,
+      1470.59,
+      1764.71,
+      2000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hornet_2017",
+      "mu_hornet_before"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m\\sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      9.8,
+      10.35,
+      10.6,
+      11.1,
+      11.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hornet_2017",
+      "mu_hornet_before"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      10,
+      11.29,
+      11.88,
+      13.06,
+      14
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hornet_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      120,
+      129.71,
+      134.12,
+      142.94,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hornet_2017",
+      "mu_hornet_before"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      130,
+      136.47,
+      139.41,
+      145.29,
+      150
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hornet_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      305.88,
+      317.65,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hornet_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1100,
+      1455.88,
+      1617.65,
+      1941.18,
+      2200
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hornet_2017",
+      "mu_hornet_before"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      850,
+      1027.94,
+      1108.82,
+      1270.59,
+      1400
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hornet_2017",
+      "mu_hornet_before"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      15,
+      17.59,
+      18.76,
+      21.12,
+      23
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hornet_2017"
+     ]
+    }
+   }
+  },
+  "hunter": {
+   "name": "hunter",
+   "source_page": "https://web.archive.org/web/20170701155827/https://en.tankiwiki.com/Hunter",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      1500,
+      2073.53,
+      2294.12,
+      2647.06,
+      3000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hunter_2017",
+      "mu_hunter_before",
+      "mu_hunter_after"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      7.5,
+      8.07,
+      8.29,
+      8.65,
+      9
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hunter_2017",
+      "mu_hunter_before",
+      "mu_hunter_after"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      11,
+      12.91,
+      13.65,
+      14.82,
+      16
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hunter_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      95,
+      116.03,
+      124.12,
+      137.06,
+      150
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hunter_2017",
+      "mu_hunter_before",
+      "mu_hunter_after"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      100,
+      107.65,
+      110.59,
+      115.29,
+      120
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hunter_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      310.59,
+      322.35,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hunter_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1500,
+      2073.53,
+      2294.12,
+      2647.06,
+      3000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hunter_2017",
+      "mu_hunter_before",
+      "mu_hunter_after"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      950,
+      1198.53,
+      1294.12,
+      1447.06,
+      1600
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_hunter_2017",
+      "mu_hunter_before",
+      "mu_hunter_after"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      10,
+      13.06,
+      14.24,
+      16.12,
+      18
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_hunter_2017"
+     ]
+    }
+   }
+  },
+  "viking": {
+   "name": "viking",
+   "source_page": "https://web.archive.org/web/20170701174317/https://en.tankiwiki.com/Viking",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      1500,
+      1941.18,
+      2382.35,
+      2647.06,
+      3000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "mu_viking_before",
+      "page_viking_after"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      7.7,
+      8.23,
+      8.76,
+      9.08,
+      9.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "mu_viking_before",
+      "page_viking_after"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/sec²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      10,
+      11.18,
+      12.35,
+      13.06,
+      14
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "page_viking_after"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/sec)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      90,
+      104.71,
+      119.41,
+      128.24,
+      140
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "mu_viking_before",
+      "page_viking_after"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/sec²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      100,
+      105.88,
+      111.76,
+      115.29,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "page_viking_after"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning speed (deg/sec²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      303.53,
+      327.06,
+      341.18,
+      360
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "page_viking_after"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1300,
+      1682.35,
+      2064.71,
+      2294.12,
+      2600
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "mu_viking_before",
+      "page_viking_after"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      820,
+      975.88,
+      1131.76,
+      1225.29,
+      1350
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "mu_viking_before",
+      "page_viking_after"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/sec²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      12,
+      14.35,
+      16.71,
+      18.12,
+      20
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_viking_2017",
+      "page_viking_after"
+     ]
+    }
+   }
+  },
+  "dictator": {
+   "name": "dictator",
+   "source_page": "https://web.archive.org/web/20170701185852/https://en.tankiwiki.com/Dictator",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      1500,
+      2029.41,
+      2250,
+      2647.06,
+      3000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_dictator_2017",
+      "mu_dictator_before"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      7.3,
+      7.72,
+      7.9,
+      8.22,
+      8.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_dictator_2017",
+      "mu_dictator_before"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      14,
+      16.12,
+      17,
+      18.59,
+      20
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_dictator_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      75,
+      90.88,
+      97.5,
+      109.41,
+      120
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_dictator_2017",
+      "mu_dictator_before"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      100,
+      107.06,
+      110,
+      115.29,
+      120
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_dictator_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      308.24,
+      320,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_dictator_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1800,
+      2435.29,
+      2700,
+      3176.47,
+      3600
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_dictator_2017",
+      "mu_dictator_before"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      1000,
+      1247.06,
+      1350,
+      1535.29,
+      1700
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_dictator_2017",
+      "mu_dictator_before"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      9,
+      11.82,
+      13,
+      15.12,
+      17
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_dictator_2017"
+     ]
+    }
+   }
+  },
+  "titan": {
+   "name": "titan",
+   "source_page": "https://web.archive.org/web/20170701185313/https://en.tankiwiki.com/Titan",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      2000,
+      2411.76,
+      3235.29,
+      3529.41,
+      4000
+     ],
+     "status": [
+      "verified",
+      "derived",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_titan_2017",
+      "mu_titan_before"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      5.2,
+      5.47,
+      6,
+      6.19,
+      6.5
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_titan_2017",
+      "mu_titan_before"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      14,
+      15.24,
+      17.71,
+      18.59,
+      20
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_titan_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      65,
+      70.15,
+      80.44,
+      84.12,
+      90
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_titan_2017",
+      "mu_titan_before"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      70,
+      74.12,
+      82.35,
+      85.29,
+      90
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_titan_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      296.47,
+      329.41,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_titan_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      1900,
+      2291.18,
+      3073.53,
+      3352.94,
+      3800
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_titan_2017",
+      "mu_titan_before"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      850,
+      963.24,
+      1189.71,
+      1270.59,
+      1400
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_titan_2017",
+      "mu_titan_before"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      11,
+      12.65,
+      15.94,
+      17.12,
+      19
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_titan_2017"
+     ]
+    }
+   }
+  },
+  "mammoth": {
+   "name": "mammoth",
+   "source_page": "https://web.archive.org/web/20170701170044/https://en.tankiwiki.com/Mammoth",
+   "parameters": {
+    "protection_hp": {
+     "label": "Protection (hp)",
+     "unit": "hp",
+     "section": "upgradable",
+     "values": [
+      2000,
+      2352.94,
+      3117.65,
+      3529.41,
+      4000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_mammoth_2017",
+      "mu_mammoth_before",
+      "mu_mammoth_after"
+     ]
+    },
+    "top_speed_m_s": {
+     "label": "Top Speed (m/sec)",
+     "unit": "m/s",
+     "section": "upgradable",
+     "values": [
+      5,
+      5.18,
+      5.56,
+      5.76,
+      6
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_mammoth_2017",
+      "mu_mammoth_before",
+      "mu_mammoth_after"
+     ]
+    },
+    "lateral_acceleration_m_s2": {
+     "label": "Lateral acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      15,
+      16.76,
+      20.59,
+      22.65,
+      25
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_mammoth_2017"
+     ]
+    },
+    "turning_speed_deg_s": {
+     "label": "Turning speed (deg/s)",
+     "unit": "deg/s",
+     "section": "upgradable",
+     "values": [
+      60,
+      63.53,
+      71.18,
+      75.29,
+      80
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_mammoth_2017",
+      "mu_mammoth_before",
+      "mu_mammoth_after"
+     ]
+    },
+    "turning_acceleration_deg_s2": {
+     "label": "Turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      70,
+      73.53,
+      81.18,
+      85.29,
+      90
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_mammoth_2017"
+     ]
+    },
+    "anti_inertial_turning_acceleration_deg_s2": {
+     "label": "Anti-inertial turning acceleration (deg/s²)",
+     "unit": "deg/s^2",
+     "section": "upgradable",
+     "values": [
+      280,
+      294.12,
+      324.71,
+      341.18,
+      360
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_mammoth_2017"
+     ]
+    },
+    "weight_kg": {
+     "label": "Weight",
+     "unit": "wiki weight unit (not SI)",
+     "section": "upgradable",
+     "values": [
+      2000,
+      2352.94,
+      3117.65,
+      3529.41,
+      4000
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_mammoth_2017",
+      "mu_mammoth_before",
+      "mu_mammoth_after"
+     ]
+    },
+    "power": {
+     "label": "Power",
+     "unit": "wiki power unit (garage display; not an acceleration)",
+     "section": "upgradable",
+     "values": [
+      900,
+      1005.88,
+      1235.29,
+      1358.82,
+      1500
+     ],
+     "status": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+     ],
+     "source_ids": [
+      "page_mammoth_2017",
+      "mu_mammoth_before",
+      "mu_mammoth_after"
+     ]
+    },
+    "reverse_acceleration_m_s2": {
+     "label": "Reverse acceleration (m/s²)",
+     "unit": "m/s^2",
+     "section": "upgradable",
+     "values": [
+      7,
+      7.88,
+      9.79,
+      10.82,
+      12
+     ],
+     "status": [
+      "derived",
+      "derived",
+      "derived",
+      "derived",
+      "derived"
+     ],
+     "source_ids": [
+      "page_mammoth_2017"
+     ]
+    }
+   }
+  }
+ },
+ "microUpgrades": {
+  "steps": {
+   "M0": 20,
+   "M1": 10,
+   "M2": 10,
+   "M3": 20
+  },
+  "exceptions": {},
+  "perItem": {
+   "twins": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     3500,
+     26420,
+     44130,
+     45490
+    ],
+    "totalCost": [
+     35100,
+     132600,
+     221150,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190818112417"
+   },
+   "smoky": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     1090,
+     22860,
+     45540,
+     45490
+    ],
+    "totalCost": [
+     11000,
+     114800,
+     228200,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190716021635"
+   },
+   "thunder": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     3850,
+     22000,
+     42780,
+     45490
+    ],
+    "totalCost": [
+     38600,
+     110500,
+     214400,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190723230826"
+   },
+   "isida": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     1850,
+     13500,
+     47020,
+     45490
+    ],
+    "totalCost": [
+     18600,
+     68000,
+     235600,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190919050118"
+   },
+   "hammer": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     3690,
+     23320,
+     44680,
+     45490
+    ],
+    "totalCost": [
+     37000,
+     117100,
+     223900,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190922181240"
+   },
+   "vulcan": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     2820,
+     16440,
+     46370,
+     45490
+    ],
+    "totalCost": [
+     28300,
+     82700,
+     232350,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190919042219"
+   },
+   "shaft": {
+    "kind": "turret",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     1780,
+     20620,
+     46160,
+     45490
+    ],
+    "totalCost": [
+     17900,
+     103600,
+     231300,
+     455900
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190723103948"
+   },
+   "wasp": {
+    "kind": "hull",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     1300,
+     20440,
+     40520,
+     38730
+    ],
+    "totalCost": [
+     13100,
+     102700,
+     203100,
+     388300
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190922182713"
+   },
+   "hunter": {
+    "kind": "hull",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     2980,
+     18720,
+     39900,
+     38730
+    ],
+    "totalCost": [
+     29900,
+     94100,
+     200000,
+     388300
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190922190330"
+   },
+   "mammoth": {
+    "kind": "hull",
+    "steps": [
+     20,
+     10,
+     10,
+     20
+    ],
+    "firstStepCost": [
+     10,
+     100,
+     100,
+     100
+    ],
+    "lastStepCost": [
+     310,
+     15240,
+     45640,
+     38730
+    ],
+    "totalCost": [
+     3200,
+     76700,
+     228700,
+     388300
+    ],
+    "minutesPerCrystal": {
+     "M0": 0.1,
+     "M1": 0.3
+    },
+    "snapshot": "20190818134353"
+   }
+  }
+ },
+ "sources": {
+  "page_smoky": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723085958/https://en.tankiwiki.com/Smoky",
+   "snapshot": "20190723085958",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_firebird": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723093042/https://en.tankiwiki.com/Firebird",
+   "snapshot": "20190723093042",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_twins": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190818125155/https://en.tankiwiki.com/Twins",
+   "snapshot": "20190818125155",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_railgun": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723091802/https://en.tankiwiki.com/Railgun",
+   "snapshot": "20190723091802",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_isida": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190818132234/https://en.tankiwiki.com/Isida",
+   "snapshot": "20190818132234",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_thunder": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190818130555/https://en.tankiwiki.com/Thunder",
+   "snapshot": "20190818130555",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_hammer": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723093654/https://en.tankiwiki.com/Hammer",
+   "snapshot": "20190723093654",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_freeze": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723093230/https://en.tankiwiki.com/Freeze",
+   "snapshot": "20190723093230",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_ricochet": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723103608/https://en.tankiwiki.com/Ricochet",
+   "snapshot": "20190723103608",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_shaft": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723104956/https://en.tankiwiki.com/Shaft",
+   "snapshot": "20190723104956",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_vulcan": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190818125202/https://en.tankiwiki.com/Vulcan",
+   "snapshot": "20190818125202",
+   "note": "English wiki turret page, July-August 2019"
+  },
+  "page_striker": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723092955/https://en.tankiwiki.com/Striker",
+   "snapshot": "20190723092955",
+   "note": "English wiki turret page, July 2019"
+  },
+  "mu_firebird_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170521062031/https://en.tankiwiki.com/Micro-upgrades_Firebird",
+   "snapshot": "20170521062031",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_freeze_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170521061621/https://en.tankiwiki.com/Micro-upgrades_Freeze",
+   "snapshot": "20170521061621",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_isida_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111150621/https://en.tankiwiki.com/Micro-upgrades_Isida",
+   "snapshot": "20180111150621",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_hammer_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180112222727/https://en.tankiwiki.com/Micro-upgrades_Hammer",
+   "snapshot": "20180112222727",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_twins_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111180722/https://en.tankiwiki.com/Micro-upgrades_Twins",
+   "snapshot": "20180111180722",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_ricochet_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170523052456/https://en.tankiwiki.com/Micro-upgrades_Ricochet",
+   "snapshot": "20170523052456",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_smoky_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170521054028/https://en.tankiwiki.com/Micro-upgrades_Smoky",
+   "snapshot": "20170521054028",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_thunder_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180114190109/https://en.tankiwiki.com/Micro-upgrades_Thunder",
+   "snapshot": "20180114190109",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_railgun_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111181523/https://en.tankiwiki.com/Micro-upgrades_Railgun",
+   "snapshot": "20180111181523",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_shaft_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111113213/https://en.tankiwiki.com/Micro-upgrades_Shaft",
+   "snapshot": "20180111113213",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_vulcan_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170519110409/https://en.tankiwiki.com/Micro-upgrades_Vulcan",
+   "snapshot": "20170519110409",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_wasp_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170519062108/https://en.tankiwiki.com/Micro-upgrades_Wasp",
+   "snapshot": "20170519062108",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_hornet_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170521060622/https://en.tankiwiki.com/Micro-upgrades_Hornet",
+   "snapshot": "20170521060622",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_hunter_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111114129/https://en.tankiwiki.com/Micro-upgrades_Hunter",
+   "snapshot": "20180111114129",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_viking_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111180541/https://en.tankiwiki.com/Micro-upgrades_Viking",
+   "snapshot": "20180111180541",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_dictator_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111182346/https://en.tankiwiki.com/Micro-upgrades_Dictator",
+   "snapshot": "20180111182346",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_titan_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20170519061742/https://en.tankiwiki.com/Micro-upgrades_Titan",
+   "snapshot": "20170519061742",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "mu_mammoth_before": {
+   "role": "before",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20180111180759/https://en.tankiwiki.com/Micro-upgrades_Mammoth",
+   "snapshot": "20180111180759",
+   "note": "English wiki micro-upgrades page, 2017-2018"
+  },
+  "S9": {
+   "role": "change",
+   "kind": "changelog",
+   "url": "https://web.archive.org/web/20191215082115/https://en.tankiwiki.com/Updates",
+   "snapshot": "20191215082115",
+   "note": "English wiki \"Updates\" page, December 2019 snapshot: dated lists with old -> new values per modification"
+  },
+  "S1": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/06/xt-skins-drones-balance-update/",
+   "snapshot": "2018-06-22",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S2": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/07/juggernaut-balance-new-xts/",
+   "snapshot": "2018-07-19",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S4": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/08/balance-mm-sandbox-smoky-xt-new-paints/",
+   "snapshot": "2018-08-09",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S5": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/08/turret-balance-nuclear-energy/",
+   "snapshot": "2018-08-20",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S6": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/09/mm-turret-balance-gifts/",
+   "snapshot": "2018-09-06",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S7": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/?p=27785",
+   "snapshot": "2018-09-24",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S8": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2018/10/turret-balance-holiday-paint-update/",
+   "snapshot": "2018-10-15",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S10": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2019/04/overdrives-release/",
+   "snapshot": "2019-04",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "S11": {
+   "role": "change",
+   "kind": "official-post",
+   "url": "https://tankionline.com/en/2019/01/important-changes-game/",
+   "snapshot": "2019-01",
+   "note": "Official Tanki Online news post (read from the live site 2026-10-14)"
+  },
+  "page_twins_ru_before": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20180826061510/https://ru.tankiwiki.com/%D0%A2%D0%B2%D0%B8%D0%BD%D1%81",
+   "snapshot": "20180826061510",
+   "note": "Russian wiki Twins page, 2018-08-26"
+  },
+  "page_wasp_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170521055010/https://en.tankiwiki.com/Wasp",
+   "snapshot": "20170521055010",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_hornet_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701151935/https://en.tankiwiki.com/Hornet",
+   "snapshot": "20170701151935",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_hunter_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701155827/https://en.tankiwiki.com/Hunter",
+   "snapshot": "20170701155827",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_viking_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701174317/https://en.tankiwiki.com/Viking",
+   "snapshot": "20170701174317",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_dictator_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701185852/https://en.tankiwiki.com/Dictator",
+   "snapshot": "20170701185852",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_titan_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701185313/https://en.tankiwiki.com/Titan",
+   "snapshot": "20170701185313",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_mammoth_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701170044/https://en.tankiwiki.com/Mammoth",
+   "snapshot": "20170701170044",
+   "note": "English wiki hull page, 2017"
+  },
+  "page_smoky_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701181022/https://en.tankiwiki.com/Smoky",
+   "snapshot": "20170701181022",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_firebird_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701165158/https://en.tankiwiki.com/Firebird",
+   "snapshot": "20170701165158",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_twins_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701153211/https://en.tankiwiki.com/Twins",
+   "snapshot": "20170701153211",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_railgun_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701185515/https://en.tankiwiki.com/Railgun",
+   "snapshot": "20170701185515",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_isida_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701163933/https://en.tankiwiki.com/Isida",
+   "snapshot": "20170701163933",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_thunder_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701180826/https://en.tankiwiki.com/Thunder",
+   "snapshot": "20170701180826",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_hammer_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701193457/https://en.tankiwiki.com/Hammer",
+   "snapshot": "20170701193457",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_freeze_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701193527/https://en.tankiwiki.com/Freeze",
+   "snapshot": "20170701193527",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_ricochet_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170521054848/https://en.tankiwiki.com/Ricochet",
+   "snapshot": "20170521054848",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_shaft_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701161126/https://en.tankiwiki.com/Shaft",
+   "snapshot": "20170701161126",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_vulcan_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701162222/https://en.tankiwiki.com/Vulcan",
+   "snapshot": "20170701162222",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_striker_2017": {
+   "role": "before",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20170701161526/https://en.tankiwiki.com/Striker",
+   "snapshot": "20170701161526",
+   "note": "English wiki turret page, 2017"
+  },
+  "page_viking_after": {
+   "role": "after",
+   "kind": "item-page",
+   "url": "https://web.archive.org/web/20190723104728/https://en.tankiwiki.com/Viking",
+   "snapshot": "20190723104728",
+   "note": "English wiki hull page, 201907"
+  },
+  "mu_twins_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190818112417/https://en.tankiwiki.com/Micro-upgrades_Twins",
+   "snapshot": "20190818112417",
+   "note": "English wiki micro-upgrades page, 201908"
+  },
+  "mu_smoky_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190716021635/https://en.tankiwiki.com/Micro-upgrades_Smoky",
+   "snapshot": "20190716021635",
+   "note": "English wiki micro-upgrades page, 201907"
+  },
+  "mu_thunder_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190723230826/https://en.tankiwiki.com/Micro-upgrades_Thunder",
+   "snapshot": "20190723230826",
+   "note": "English wiki micro-upgrades page, 201907"
+  },
+  "mu_isida_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190919050118/https://en.tankiwiki.com/Micro-upgrades_Isida",
+   "snapshot": "20190919050118",
+   "note": "English wiki micro-upgrades page, 201909"
+  },
+  "mu_hammer_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190922181240/https://en.tankiwiki.com/Micro-upgrades_Hammer",
+   "snapshot": "20190922181240",
+   "note": "English wiki micro-upgrades page, 201909"
+  },
+  "mu_vulcan_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190919042219/https://en.tankiwiki.com/Micro-upgrades_Vulcan",
+   "snapshot": "20190919042219",
+   "note": "English wiki micro-upgrades page, 201909"
+  },
+  "mu_shaft_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190723103948/https://en.tankiwiki.com/Micro-upgrades_Shaft",
+   "snapshot": "20190723103948",
+   "note": "English wiki micro-upgrades page, 201907"
+  },
+  "mu_wasp_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190922182713/https://en.tankiwiki.com/Micro-upgrades_Wasp",
+   "snapshot": "20190922182713",
+   "note": "English wiki micro-upgrades page, 201909"
+  },
+  "mu_hunter_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190922190330/https://en.tankiwiki.com/Micro-upgrades_Hunter",
+   "snapshot": "20190922190330",
+   "note": "English wiki micro-upgrades page, 201909"
+  },
+  "mu_mammoth_after": {
+   "role": "after",
+   "kind": "mu-page",
+   "url": "https://web.archive.org/web/20190818134353/https://en.tankiwiki.com/Micro-upgrades_Mammoth",
+   "snapshot": "20190818134353",
+   "note": "English wiki micro-upgrades page, 201908"
+  }
+ },
+ "counts": {
+  "verified": 1064,
+  "derived": 336
+ }
+}

@@ -1,0 +1,468 @@
+{
+  "schema": "arena_striker_profile",
+  "version": 1,
+  "comment": "The single source of every Striker number (docs/STRIKER_SPEC.md section 4, docs/BALANCE_2018.md). generate_striker.js writes server/src/Arena.Server/Garage/GarageCatalog.Striker.g.cs and client/game/scenes/battle/weapons/striker_profile.gd from it. apply_balance_2018.js fills it from server/tools/balance/balance_2018/balance_2018_pre_oct16.json. provenance: derived_2018 = the Striker page of the wiki (July 2019) with no change listed after the cutoff 2018-10-15 and the September 2018 changes (Updates 525 and 527) already in it; tapMaxMs, maxFlightSeconds = an implementation policy no source gives. Nothing here is a fraction of another turret any more.",
+  "historicalProfile": "The Striker as of 2018-10-15, the day before Patch 529: no alterations, drones, supplies or overdrive. Unmodified.",
+  "unresolvedHistorical": [
+    "Lifetime or maximum travel distance of a rocket (maxFlightSeconds is a policy)",
+    "The shape of the rocket's acceleration inside the phase and its homing equation",
+    "Whether lock progress freezes or runs on during the recovery grace",
+    "The tap window (tapMaxMs)"
+  ],
+  "common": {
+    "salvoRockets": {
+      "value": 4,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Shells per salvo\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "salvoIntervalMs": {
+      "value": 250,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Pause between salvo rockets (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "lockRecoveryGraceMs": {
+      "value": 1000,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Aiming recovery time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); whether progress freezes or runs on during it is not stated: this build freezes it"
+    },
+    "accelerationPhaseSeconds": {
+      "value": 3,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Shell acceleration time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); the curve inside the phase is not stated: linear"
+    },
+    "verticalAssistUpDeg": {
+      "value": 9,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Auto-aim upwards (deg)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "verticalAssistDownDeg": {
+      "value": 12,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Auto-aim downwards (deg)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "splashFullDamageRadiusM": {
+      "value": 1,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Radius of max splash damage (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "splashMinimumDamageRadiusM": {
+      "value": 8,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Radius of min splash damage (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "splashMinimumDamagePercent": {
+      "value": 25,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Weak splash damage (%)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "tapMaxMs": {
+      "value": 200,
+      "provenance": "provisional_policy",
+      "note": "a press shorter than this that is released is a tap: one unguided rocket, fired on the release"
+    },
+    "maxFlightSeconds": {
+      "value": 4,
+      "provenance": "provisional_policy",
+      "note": "a rocket that has not hit anything by then is removed; keeps a flight inside the server's 5 s hit window"
+    },
+    "rocketRadiusM": {
+      "value": 1,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Projectile radius (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "splashAverageRadiusM": {
+      "value": 5,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Radius of average splash damage (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "splashAveragePercent": {
+      "value": 90,
+      "provenance": "derived_2018",
+      "note": "the wiki's \"Average splash damage (%)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+    },
+    "salvoReloadMs": {
+      "value": 5000,
+      "provenance": "provisional_policy",
+      "note": "the reload after a lock-on salvo, ms, on every modification: the owner's instruction of 2026-10-14 (\"use 5 seconds\"); no source gives the figure (the Hunter alteration's 'Reloading after salvo -40 %' shows the game had a separate one)"
+    }
+  },
+  "modifications": [
+    {
+      "mod": 0,
+      "values": {
+        "damageMin": {
+          "value": 390,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "damageMax": {
+          "value": 480,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "reloadMs": {
+          "value": 2500,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Reload time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "acquisitionMs": {
+          "value": 3500,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Aiming time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketMaxSpeedMps": {
+          "value": 500,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "impactForce": {
+          "value": 1,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Impact force\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "splashImpactForce": {
+          "value": 1,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Explosion impact\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "kickback": {
+          "value": 0.5,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Recoil\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretRotationRadPerSecond": {
+          "value": 1.22173,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation speed (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretTurnAccelerationRadPerSecond2": {
+          "value": 1.22173,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation acceleration (deg/sec²)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketInitialSpeedMps": {
+          "value": 20,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "homingTurnLimitDegPerSecond": {
+          "value": 45,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Shell angular velocity (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "lockRangeM": {
+          "value": 400,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Range (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        }
+      }
+    },
+    {
+      "mod": 1,
+      "values": {
+        "damageMin": {
+          "value": 531.18,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "damageMax": {
+          "value": 652.94,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "reloadMs": {
+          "value": 2253,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Reload time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "acquisitionMs": {
+          "value": 3253,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Aiming time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketMaxSpeedMps": {
+          "value": 570.59,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "impactForce": {
+          "value": 1.7647,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Impact force\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "splashImpactForce": {
+          "value": 1.7647,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Explosion impact\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "kickback": {
+          "value": 0.6912,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Recoil\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretRotationRadPerSecond": {
+          "value": 1.555437,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation speed (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretTurnAccelerationRadPerSecond2": {
+          "value": 1.555437,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation acceleration (deg/sec²)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketInitialSpeedMps": {
+          "value": 21.76,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "homingTurnLimitDegPerSecond": {
+          "value": 46.76,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Shell angular velocity (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "lockRangeM": {
+          "value": 456.47,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Range (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        }
+      }
+    },
+    {
+      "mod": 2,
+      "values": {
+        "damageMin": {
+          "value": 613.53,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "damageMax": {
+          "value": 753.82,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "reloadMs": {
+          "value": 2109,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Reload time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "acquisitionMs": {
+          "value": 3109,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Aiming time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketMaxSpeedMps": {
+          "value": 611.76,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "impactForce": {
+          "value": 2.0588,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Impact force\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "splashImpactForce": {
+          "value": 2.0588,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Explosion impact\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "kickback": {
+          "value": 0.7647,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Recoil\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretRotationRadPerSecond": {
+          "value": 1.683719,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation speed (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretTurnAccelerationRadPerSecond2": {
+          "value": 1.683719,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation acceleration (deg/sec²)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketInitialSpeedMps": {
+          "value": 22.79,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "homingTurnLimitDegPerSecond": {
+          "value": 47.79,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Shell angular velocity (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "lockRangeM": {
+          "value": 489.41,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Range (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        }
+      }
+    },
+    {
+      "mod": 3,
+      "values": {
+        "damageMin": {
+          "value": 695.88,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "damageMax": {
+          "value": 854.71,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "reloadMs": {
+          "value": 1965,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Reload time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "acquisitionMs": {
+          "value": 2965,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Aiming time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketMaxSpeedMps": {
+          "value": 652.94,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "impactForce": {
+          "value": 2.5294,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Impact force\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "splashImpactForce": {
+          "value": 2.5294,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Explosion impact\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "kickback": {
+          "value": 0.8824,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Recoil\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretRotationRadPerSecond": {
+          "value": 1.889144,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation speed (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "turretTurnAccelerationRadPerSecond2": {
+          "value": 1.889144,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation acceleration (deg/sec²)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "rocketInitialSpeedMps": {
+          "value": 23.82,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "homingTurnLimitDegPerSecond": {
+          "value": 48.82,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Shell angular velocity (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        },
+        "lockRangeM": {
+          "value": 522.35,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Range (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker)"
+        }
+      }
+    },
+    {
+      "mod": 4,
+      "values": {
+        "damageMin": {
+          "value": 790,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "damageMax": {
+          "value": 970,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max damage (HP)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "reloadMs": {
+          "value": 1800,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Reload time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "acquisitionMs": {
+          "value": 2800,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Aiming time (sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "rocketMaxSpeedMps": {
+          "value": 700,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Max projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "rocketInitialSpeedMps": {
+          "value": 25,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Min projectile speed (m/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "homingTurnLimitDegPerSecond": {
+          "value": 50,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Shell angular velocity (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "lockRangeM": {
+          "value": 560,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Range (m)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "impactForce": {
+          "value": 3,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Impact force\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "splashImpactForce": {
+          "value": 3,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Explosion impact\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "kickback": {
+          "value": 1,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Recoil\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "turretRotationRadPerSecond": {
+          "value": 2.094395,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation speed (deg/sec)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        },
+        "turretTurnAccelerationRadPerSecond2": {
+          "value": 2.094395,
+          "provenance": "derived_2018",
+          "note": "the wiki's \"Rotation acceleration (deg/sec²)\" as of 2018-10-15 (balance_2018_pre_oct16.json, striker); M4 = the fully upgraded M3 (\"M3+\") column (owner 2026-10-25, server/tools/progression/derive_m4.js)"
+        }
+      }
+    }
+  ],
+  "garage": [
+    {
+      "mod": 0,
+      "rankId": "sergeant",
+      "price": 600
+    },
+    {
+      "mod": 1,
+      "rankId": "warrant_officer_3",
+      "price": 24300
+    },
+    {
+      "mod": 2,
+      "rankId": "major",
+      "price": 117100
+    },
+    {
+      "mod": 3,
+      "rankId": "marshal",
+      "price": 217150
+    },
+    {
+      "mod": 4,
+      "rankId": "legend",
+      "price": 406400
+    }
+  ]
+}

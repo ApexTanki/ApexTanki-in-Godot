@@ -1,0 +1,2059 @@
+{
+ "format": "retired-paints-v1",
+ "source": "the 513 container-only TLVK paints of version 1.0.3b (2026-10-06), frozen from tlvk_paints.json before it was deleted",
+ "refund": "tier price of the old TLVK stage: 400 / 1500 / 5000 / 25000",
+ "paints": [
+  {
+   "id": "calm",
+   "price": 400
+  },
+  {
+   "id": "abstract_lines",
+   "price": 400
+  },
+  {
+   "id": "alien_old",
+   "price": 5000
+  },
+  {
+   "id": "amber",
+   "price": 1500
+  },
+  {
+   "id": "mono_apple",
+   "price": 400
+  },
+  {
+   "id": "mono_aquamarine",
+   "price": 400
+  },
+  {
+   "id": "azure",
+   "price": 1500
+  },
+  {
+   "id": "barber_shop",
+   "price": 1500
+  },
+  {
+   "id": "mono_blue",
+   "price": 400
+  },
+  {
+   "id": "mono_azure",
+   "price": 400
+  },
+  {
+   "id": "blue_square",
+   "price": 400
+  },
+  {
+   "id": "breeze",
+   "price": 400
+  },
+  {
+   "id": "condensed_milk",
+   "price": 1500
+  },
+  {
+   "id": "confetti",
+   "price": 1500
+  },
+  {
+   "id": "mono_coral",
+   "price": 400
+  },
+  {
+   "id": "disco",
+   "price": 1500
+  },
+  {
+   "id": "domino",
+   "price": 1500
+  },
+  {
+   "id": "drought",
+   "price": 400
+  },
+  {
+   "id": "e236",
+   "price": 400
+  },
+  {
+   "id": "feathers",
+   "price": 400
+  },
+  {
+   "id": "fire_dragon",
+   "price": 1500
+  },
+  {
+   "id": "mono_fuchsia",
+   "price": 400
+  },
+  {
+   "id": "glitch",
+   "price": 1500
+  },
+  {
+   "id": "mono_gold",
+   "price": 400
+  },
+  {
+   "id": "golden_star",
+   "price": 1500
+  },
+  {
+   "id": "grasslands",
+   "price": 1500
+  },
+  {
+   "id": "gucciflage",
+   "price": 400
+  },
+  {
+   "id": "hallucination",
+   "price": 1500
+  },
+  {
+   "id": "harlequin",
+   "price": 1500
+  },
+  {
+   "id": "hypercube",
+   "price": 400
+  },
+  {
+   "id": "jeans",
+   "price": 400
+  },
+  {
+   "id": "kaleidoscope",
+   "price": 400
+  },
+  {
+   "id": "kungur_ice_cave",
+   "price": 1500
+  },
+  {
+   "id": "lime",
+   "price": 1500
+  },
+  {
+   "id": "liquid_metal",
+   "price": 400
+  },
+  {
+   "id": "lollipop",
+   "price": 1500
+  },
+  {
+   "id": "lotus",
+   "price": 1500
+  },
+  {
+   "id": "lunar_soil",
+   "price": 400
+  },
+  {
+   "id": "megapolis",
+   "price": 400
+  },
+  {
+   "id": "mint",
+   "price": 1500
+  },
+  {
+   "id": "monet",
+   "price": 1500
+  },
+  {
+   "id": "moss",
+   "price": 400
+  },
+  {
+   "id": "neuron",
+   "price": 400
+  },
+  {
+   "id": "night",
+   "price": 400
+  },
+  {
+   "id": "paisley_flame",
+   "price": 1500
+  },
+  {
+   "id": "paisley_ice",
+   "price": 1500
+  },
+  {
+   "id": "pajamas",
+   "price": 1500
+  },
+  {
+   "id": "peaks",
+   "price": 400
+  },
+  {
+   "id": "phantom",
+   "price": 400
+  },
+  {
+   "id": "pixel_heart",
+   "price": 400
+  },
+  {
+   "id": "play_doh",
+   "price": 400
+  },
+  {
+   "id": "pop_art",
+   "price": 1500
+  },
+  {
+   "id": "potter",
+   "price": 1500
+  },
+  {
+   "id": "pulsar",
+   "price": 1500
+  },
+  {
+   "id": "mono_red",
+   "price": 400
+  },
+  {
+   "id": "red_suit",
+   "price": 400
+  },
+  {
+   "id": "red_urban",
+   "price": 1500
+  },
+  {
+   "id": "ripple",
+   "price": 1500
+  },
+  {
+   "id": "rust",
+   "price": 1500
+  },
+  {
+   "id": "sahara",
+   "price": 1500
+  },
+  {
+   "id": "scandinavia",
+   "price": 1500
+  },
+  {
+   "id": "sillicate",
+   "price": 1500
+  },
+  {
+   "id": "soft_flowers",
+   "price": 400
+  },
+  {
+   "id": "space",
+   "price": 400
+  },
+  {
+   "id": "stained_glass",
+   "price": 1500
+  },
+  {
+   "id": "steak",
+   "price": 400
+  },
+  {
+   "id": "strawberry",
+   "price": 1500
+  },
+  {
+   "id": "sudoku",
+   "price": 1500
+  },
+  {
+   "id": "sweater",
+   "price": 1500
+  },
+  {
+   "id": "thunderball",
+   "price": 1500
+  },
+  {
+   "id": "tiger_old",
+   "price": 5000
+  },
+  {
+   "id": "vanadium",
+   "price": 400
+  },
+  {
+   "id": "mono_violet",
+   "price": 400
+  },
+  {
+   "id": "watercolor",
+   "price": 1500
+  },
+  {
+   "id": "mono_yellow",
+   "price": 400
+  },
+  {
+   "id": "zigzag",
+   "price": 1500
+  },
+  {
+   "id": "algeria",
+   "price": 1500
+  },
+  {
+   "id": "argentina",
+   "price": 1500
+  },
+  {
+   "id": "australia",
+   "price": 1500
+  },
+  {
+   "id": "bosnia_and_herzegovina",
+   "price": 1500
+  },
+  {
+   "id": "chile",
+   "price": 1500
+  },
+  {
+   "id": "colombia",
+   "price": 1500
+  },
+  {
+   "id": "ecuador",
+   "price": 1500
+  },
+  {
+   "id": "egypt",
+   "price": 1500
+  },
+  {
+   "id": "greece",
+   "price": 1500
+  },
+  {
+   "id": "honduras",
+   "price": 1500
+  },
+  {
+   "id": "iceland",
+   "price": 1500
+  },
+  {
+   "id": "italy",
+   "price": 1500
+  },
+  {
+   "id": "ivory_coast",
+   "price": 1500
+  },
+  {
+   "id": "japan",
+   "price": 1500
+  },
+  {
+   "id": "nigeria",
+   "price": 1500
+  },
+  {
+   "id": "panama",
+   "price": 1500
+  },
+  {
+   "id": "peru",
+   "price": 1500
+  },
+  {
+   "id": "russia",
+   "price": 1500
+  },
+  {
+   "id": "sweden",
+   "price": 1500
+  },
+  {
+   "id": "afterburner",
+   "price": 1500
+  },
+  {
+   "id": "all_you_need_is",
+   "price": 1500
+  },
+  {
+   "id": "chill_bro",
+   "price": 1500
+  },
+  {
+   "id": "fire_of_valor",
+   "price": 1500
+  },
+  {
+   "id": "lilac_petals",
+   "price": 1500
+  },
+  {
+   "id": "new_year_gift",
+   "price": 5000
+  },
+  {
+   "id": "oriental_glam",
+   "price": 1500
+  },
+  {
+   "id": "photon",
+   "price": 1500
+  },
+  {
+   "id": "picnic",
+   "price": 1500
+  },
+  {
+   "id": "recruit",
+   "price": 1500
+  },
+  {
+   "id": "retina",
+   "price": 1500
+  },
+  {
+   "id": "secret_of_the_aliens",
+   "price": 1500
+  },
+  {
+   "id": "spangles",
+   "price": 1500
+  },
+  {
+   "id": "story",
+   "price": 1500
+  },
+  {
+   "id": "sunset_camouflage",
+   "price": 1500
+  },
+  {
+   "id": "tanki_in_moscow",
+   "price": 1500
+  },
+  {
+   "id": "tanki_online_turns_13",
+   "price": 25000
+  },
+  {
+   "id": "tanki_trip_2019",
+   "price": 5000
+  },
+  {
+   "id": "tote_bag",
+   "price": 1500
+  },
+  {
+   "id": "zombie",
+   "price": 1500
+  },
+  {
+   "id": "p_450_nanometers",
+   "price": 1500
+  },
+  {
+   "id": "adam_and_eve",
+   "price": 1500
+  },
+  {
+   "id": "adam_and_eve_old",
+   "price": 5000
+  },
+  {
+   "id": "alien_chainmail",
+   "price": 1500
+  },
+  {
+   "id": "all_in",
+   "price": 1500
+  },
+  {
+   "id": "all_in_2",
+   "price": 1500
+  },
+  {
+   "id": "all_the_goodies",
+   "price": 1500
+  },
+  {
+   "id": "ancient_dragon",
+   "price": 1500
+  },
+  {
+   "id": "and_roll",
+   "price": 1500
+  },
+  {
+   "id": "angels_and_demons",
+   "price": 1500
+  },
+  {
+   "id": "arcade",
+   "price": 1500
+  },
+  {
+   "id": "area_52",
+   "price": 1500
+  },
+  {
+   "id": "avant_garde",
+   "price": 1500
+  },
+  {
+   "id": "babushkas_quilt",
+   "price": 1500
+  },
+  {
+   "id": "babushkas_sofa",
+   "price": 1500
+  },
+  {
+   "id": "barricade_tape",
+   "price": 1500
+  },
+  {
+   "id": "battleship",
+   "price": 1500
+  },
+  {
+   "id": "baubles_galore",
+   "price": 1500
+  },
+  {
+   "id": "bbq",
+   "price": 1500
+  },
+  {
+   "id": "beach",
+   "price": 1500
+  },
+  {
+   "id": "bigtanks",
+   "price": 1500
+  },
+  {
+   "id": "birdwatcher",
+   "price": 1500
+  },
+  {
+   "id": "birthday_hat",
+   "price": 5000
+  },
+  {
+   "id": "blanket",
+   "price": 1500
+  },
+  {
+   "id": "blue_marmalade",
+   "price": 1500
+  },
+  {
+   "id": "bounty_hunter",
+   "price": 1500
+  },
+  {
+   "id": "buckwheat",
+   "price": 1500
+  },
+  {
+   "id": "cake",
+   "price": 1500
+  },
+  {
+   "id": "cant_stop",
+   "price": 1500
+  },
+  {
+   "id": "cant_stop_2",
+   "price": 1500
+  },
+  {
+   "id": "charred",
+   "price": 1500
+  },
+  {
+   "id": "chocolatank",
+   "price": 1500
+  },
+  {
+   "id": "chocolatank_2",
+   "price": 1500
+  },
+  {
+   "id": "christmas_eve",
+   "price": 5000
+  },
+  {
+   "id": "city_dweller",
+   "price": 1500
+  },
+  {
+   "id": "creative_engineer",
+   "price": 1500
+  },
+  {
+   "id": "darts",
+   "price": 1500
+  },
+  {
+   "id": "deep_blue_pixel",
+   "price": 1500
+  },
+  {
+   "id": "designer_vibe",
+   "price": 1500
+  },
+  {
+   "id": "developers_2k22",
+   "price": 25000
+  },
+  {
+   "id": "eagle_eye",
+   "price": 1500
+  },
+  {
+   "id": "easter_egg",
+   "price": 5000
+  },
+  {
+   "id": "easter",
+   "price": 5000
+  },
+  {
+   "id": "ecofriendly",
+   "price": 1500
+  },
+  {
+   "id": "eternity_2",
+   "price": 1500
+  },
+  {
+   "id": "falling_leaves",
+   "price": 1500
+  },
+  {
+   "id": "flash",
+   "price": 1500
+  },
+  {
+   "id": "for_developers_1",
+   "price": 5000
+  },
+  {
+   "id": "for_developers_2",
+   "price": 5000
+  },
+  {
+   "id": "for_developers_3",
+   "price": 5000
+  },
+  {
+   "id": "for_developers_4",
+   "price": 5000
+  },
+  {
+   "id": "for_developers_5",
+   "price": 5000
+  },
+  {
+   "id": "for_developers_6",
+   "price": 5000
+  },
+  {
+   "id": "for_players_1",
+   "price": 5000
+  },
+  {
+   "id": "for_players_2",
+   "price": 5000
+  },
+  {
+   "id": "for_players_3",
+   "price": 5000
+  },
+  {
+   "id": "for_players_4",
+   "price": 5000
+  },
+  {
+   "id": "for_players_5",
+   "price": 5000
+  },
+  {
+   "id": "for_players_6",
+   "price": 5000
+  },
+  {
+   "id": "fragment",
+   "price": 1500
+  },
+  {
+   "id": "gagarin_mount",
+   "price": 1500
+  },
+  {
+   "id": "galacticus",
+   "price": 1500
+  },
+  {
+   "id": "space_time",
+   "price": 1500
+  },
+  {
+   "id": "armor_blocks",
+   "price": 1500
+  },
+  {
+   "id": "office",
+   "price": 1500
+  },
+  {
+   "id": "miami_beach",
+   "price": 1500
+  },
+  {
+   "id": "gamepad",
+   "price": 1500
+  },
+  {
+   "id": "gamer",
+   "price": 1500
+  },
+  {
+   "id": "geometric_blue",
+   "price": 1500
+  },
+  {
+   "id": "gift_wrap",
+   "price": 1500
+  },
+  {
+   "id": "gingerbread",
+   "price": 1500
+  },
+  {
+   "id": "gloom",
+   "price": 1500
+  },
+  {
+   "id": "gloss",
+   "price": 1500
+  },
+  {
+   "id": "gold_digger",
+   "price": 1500
+  },
+  {
+   "id": "griller",
+   "price": 1500
+  },
+  {
+   "id": "halloween",
+   "price": 5000
+  },
+  {
+   "id": "hand_sanitizer",
+   "price": 1500
+  },
+  {
+   "id": "horror",
+   "price": 1500
+  },
+  {
+   "id": "international",
+   "price": 1500
+  },
+  {
+   "id": "jade_scales",
+   "price": 1500
+  },
+  {
+   "id": "joy",
+   "price": 1500
+  },
+  {
+   "id": "lifesaver",
+   "price": 1500
+  },
+  {
+   "id": "lime_burst",
+   "price": 1500
+  },
+  {
+   "id": "log_cabin",
+   "price": 1500
+  },
+  {
+   "id": "lucky_coin",
+   "price": 1500
+  },
+  {
+   "id": "masquerade",
+   "price": 1500
+  },
+  {
+   "id": "miniature_masonry",
+   "price": 1500
+  },
+  {
+   "id": "mint_candy",
+   "price": 1500
+  },
+  {
+   "id": "mr_smiley",
+   "price": 1500
+  },
+  {
+   "id": "neural_network",
+   "price": 1500
+  },
+  {
+   "id": "new_camouflage",
+   "price": 1500
+  },
+  {
+   "id": "new_year_2017",
+   "price": 5000
+  },
+  {
+   "id": "noobest",
+   "price": 1500
+  },
+  {
+   "id": "noobest_2",
+   "price": 1500
+  },
+  {
+   "id": "nostalgia",
+   "price": 1500
+  },
+  {
+   "id": "nuclear_sun",
+   "price": 1500
+  },
+  {
+   "id": "oasis",
+   "price": 1500
+  },
+  {
+   "id": "obsidian",
+   "price": 1500
+  },
+  {
+   "id": "oceania",
+   "price": 1500
+  },
+  {
+   "id": "offensive",
+   "price": 1500
+  },
+  {
+   "id": "off_road_vehicle",
+   "price": 1500
+  },
+  {
+   "id": "orange_urchin",
+   "price": 1500
+  },
+  {
+   "id": "packed_stocking",
+   "price": 1500
+  },
+  {
+   "id": "peace_work_may",
+   "price": 1500
+  },
+  {
+   "id": "penguins",
+   "price": 1500
+  },
+  {
+   "id": "peppers",
+   "price": 1500
+  },
+  {
+   "id": "pink_elephant",
+   "price": 1500
+  },
+  {
+   "id": "pop_it",
+   "price": 1500
+  },
+  {
+   "id": "precious_studs",
+   "price": 1500
+  },
+  {
+   "id": "pumpkin_puree",
+   "price": 1500
+  },
+  {
+   "id": "pumpkins",
+   "price": 1500
+  },
+  {
+   "id": "question",
+   "price": 1500
+  },
+  {
+   "id": "quirky",
+   "price": 1500
+  },
+  {
+   "id": "rare_easter_egg",
+   "price": 5000
+  },
+  {
+   "id": "red_marks",
+   "price": 1500
+  },
+  {
+   "id": "red_marmalade",
+   "price": 1500
+  },
+  {
+   "id": "retrowave",
+   "price": 1500
+  },
+  {
+   "id": "samba",
+   "price": 1500
+  },
+  {
+   "id": "scarier_things",
+   "price": 1500
+  },
+  {
+   "id": "scorpions",
+   "price": 1500
+  },
+  {
+   "id": "scorpions_2",
+   "price": 1500
+  },
+  {
+   "id": "shredded",
+   "price": 1500
+  },
+  {
+   "id": "sight",
+   "price": 1500
+  },
+  {
+   "id": "singapore",
+   "price": 1500
+  },
+  {
+   "id": "singularity",
+   "price": 1500
+  },
+  {
+   "id": "skomorokh",
+   "price": 1500
+  },
+  {
+   "id": "s_n_e_g",
+   "price": 1500
+  },
+  {
+   "id": "soda",
+   "price": 1500
+  },
+  {
+   "id": "sonar",
+   "price": 1500
+  },
+  {
+   "id": "speeding_star",
+   "price": 1500
+  },
+  {
+   "id": "spirit_of_brazil",
+   "price": 1500
+  },
+  {
+   "id": "spirit_of_latam",
+   "price": 1500
+  },
+  {
+   "id": "spring_bouquet",
+   "price": 5000
+  },
+  {
+   "id": "squid_fingers",
+   "price": 1500
+  },
+  {
+   "id": "stars_and_flames",
+   "price": 1500
+  },
+  {
+   "id": "steel_micro_fibers",
+   "price": 1500
+  },
+  {
+   "id": "stylish_tanker",
+   "price": 1500
+  },
+  {
+   "id": "survivor",
+   "price": 1500
+  },
+  {
+   "id": "sweet_gift",
+   "price": 1500
+  },
+  {
+   "id": "sweet_trick",
+   "price": 1500
+  },
+  {
+   "id": "synergy",
+   "price": 1500
+  },
+  {
+   "id": "target",
+   "price": 1500
+  },
+  {
+   "id": "tetris",
+   "price": 1500
+  },
+  {
+   "id": "game_2020",
+   "price": 25000
+  },
+  {
+   "id": "thug",
+   "price": 1500
+  },
+  {
+   "id": "timber_camo",
+   "price": 1500
+  },
+  {
+   "id": "to14",
+   "price": 1500
+  },
+  {
+   "id": "to15",
+   "price": 1500
+  },
+  {
+   "id": "to17",
+   "price": 1500
+  },
+  {
+   "id": "tropical_foliage",
+   "price": 1500
+  },
+  {
+   "id": "tropics",
+   "price": 1500
+  },
+  {
+   "id": "ufo",
+   "price": 1500
+  },
+  {
+   "id": "vector",
+   "price": 1500
+  },
+  {
+   "id": "virus",
+   "price": 1500
+  },
+  {
+   "id": "volcanic_eruption",
+   "price": 1500
+  },
+  {
+   "id": "walk_of_fame",
+   "price": 1500
+  },
+  {
+   "id": "watermelon",
+   "price": 1500
+  },
+  {
+   "id": "wild_jungle",
+   "price": 1500
+  },
+  {
+   "id": "wildstyle",
+   "price": 1500
+  },
+  {
+   "id": "wonder_fish",
+   "price": 1500
+  },
+  {
+   "id": "wonderbird",
+   "price": 1500
+  },
+  {
+   "id": "youtubers_2k22",
+   "price": 25000
+  },
+  {
+   "id": "gentleman",
+   "price": 5000
+  },
+  {
+   "id": "lady",
+   "price": 5000
+  },
+  {
+   "id": "lannies",
+   "price": 5000
+  },
+  {
+   "id": "staries",
+   "price": 5000
+  },
+  {
+   "id": "targies",
+   "price": 5000
+  },
+  {
+   "id": "cap",
+   "price": 5000
+  },
+  {
+   "id": "crusher",
+   "price": 5000
+  },
+  {
+   "id": "tarantula",
+   "price": 5000
+  },
+  {
+   "id": "blue_planet",
+   "price": 5000
+  },
+  {
+   "id": "red_planet",
+   "price": 5000
+  },
+  {
+   "id": "white_planet",
+   "price": 5000
+  },
+  {
+   "id": "crop_circles",
+   "price": 1500
+  },
+  {
+   "id": "demolisher_1_0",
+   "price": 5000
+  },
+  {
+   "id": "tanks_1_0",
+   "price": 5000
+  },
+  {
+   "id": "ghost",
+   "price": 5000
+  },
+  {
+   "id": "undead",
+   "price": 5000
+  },
+  {
+   "id": "vampire",
+   "price": 5000
+  },
+  {
+   "id": "elves",
+   "price": 5000
+  },
+  {
+   "id": "santa_claus",
+   "price": 5000
+  },
+  {
+   "id": "snowmen",
+   "price": 5000
+  },
+  {
+   "id": "yang",
+   "price": 5000
+  },
+  {
+   "id": "yin",
+   "price": 5000
+  },
+  {
+   "id": "yin_and_yang",
+   "price": 5000
+  },
+  {
+   "id": "arcade_citrus",
+   "price": 5000
+  },
+  {
+   "id": "arcade_crimson",
+   "price": 5000
+  },
+  {
+   "id": "arcade_lazurite",
+   "price": 5000
+  },
+  {
+   "id": "arcade_plasma",
+   "price": 5000
+  },
+  {
+   "id": "immunes",
+   "price": 5000
+  },
+  {
+   "id": "zombies",
+   "price": 5000
+  },
+  {
+   "id": "llama_tankini",
+   "price": 1500
+  },
+  {
+   "id": "tankis_sun",
+   "price": 1500
+  },
+  {
+   "id": "tankitty",
+   "price": 1500
+  },
+  {
+   "id": "tank_noir",
+   "price": 1500
+  },
+  {
+   "id": "green_retinue",
+   "price": 5000
+  },
+  {
+   "id": "leprechaun_brotherhood",
+   "price": 5000
+  },
+  {
+   "id": "shamrock_squad",
+   "price": 5000
+  },
+  {
+   "id": "bandits",
+   "price": 5000
+  },
+  {
+   "id": "sheriffs",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_1_feechki",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_1_penguins",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_1_revenge",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_1_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_2_banguins",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_2_guardians",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_2_revenge",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_2_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_3_bulls",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_3_merciful",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_3_stepbrothers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_3_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_4_bulls",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_4_carnage",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_4_stepbrothers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2021_4_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_atb",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_black_mirror",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_diamonds",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_knockout",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_red_notice",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_the_dreamers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_1_toxic",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_devine",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_diamonds",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_guardians_advanced",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_pepega",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_red_notice",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_retired_bots",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_team_pointers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2022_2_toxic",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_battle_axes",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_cold",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_devine",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_diamonds",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_frenzy",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_lavanda",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_red_notice",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_1_teamp",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_antisystem",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_aurora",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_battle_axes",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_deviants",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_diamonds",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_frenzy",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_teamp",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2023_2_undervalued",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_aurora",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_deviants",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_kan",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_lovesick",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_pepega",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_punishment",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_red_notice",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_1_top25ornothing",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_default",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_lovesick",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_non_stop",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_red_notice",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_revolutionary",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_shrek_lovers",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_spirit",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2024_2_undervalued",
+   "price": 5000
+  },
+  {
+   "id": "tanki_sport_2025_champion_1",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_2",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_3",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_4",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_5",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_6",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_7",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2025_champion_8",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_1",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_2",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_3",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_4",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_5",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_6",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_7",
+   "price": 25000
+  },
+  {
+   "id": "tanki_sport_2026_champion_8",
+   "price": 25000
+  },
+  {
+   "id": "viscum",
+   "price": 1500
+  },
+  {
+   "id": "matrix_old",
+   "price": 5000
+  },
+  {
+   "id": "aero",
+   "price": 1500
+  },
+  {
+   "id": "blaze",
+   "price": 1500
+  },
+  {
+   "id": "eagle",
+   "price": 1500
+  },
+  {
+   "id": "lucky_7",
+   "price": 1500
+  },
+  {
+   "id": "master_of_parkour_2016",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2017",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2019",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2020",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2023",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2023_old",
+   "price": 25000
+  },
+  {
+   "id": "master_of_parkour_2026",
+   "price": 25000
+  },
+  {
+   "id": "onyx",
+   "price": 1500
+  },
+  {
+   "id": "pegasus",
+   "price": 1500
+  },
+  {
+   "id": "phoenix",
+   "price": 1500
+  },
+  {
+   "id": "prism",
+   "price": 1500
+  },
+  {
+   "id": "snowy_surprise",
+   "price": 1500
+  },
+  {
+   "id": "sky",
+   "price": 1500
+  },
+  {
+   "id": "top_class",
+   "price": 25000
+  },
+  {
+   "id": "aramid_old",
+   "price": 5000
+  },
+  {
+   "id": "best_helper_2017",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2018",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2020",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2021",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2023",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2025_old",
+   "price": 25000
+  },
+  {
+   "id": "best_helper_2025",
+   "price": 25000
+  },
+  {
+   "id": "reporter",
+   "price": 1500
+  },
+  {
+   "id": "reporter_old",
+   "price": 5000
+  },
+  {
+   "id": "ruby",
+   "price": 1500
+  },
+  {
+   "id": "sapphire",
+   "price": 1500
+  },
+  {
+   "id": "lord",
+   "price": 1500
+  },
+  {
+   "id": "playground",
+   "price": 1500
+  },
+  {
+   "id": "snowman",
+   "price": 1500
+  },
+  {
+   "id": "p_1m_players_2010",
+   "price": 5000
+  },
+  {
+   "id": "p_2m_players_2011",
+   "price": 5000
+  },
+  {
+   "id": "birthday_to_2011",
+   "price": 25000
+  },
+  {
+   "id": "birthday_to_2012",
+   "price": 25000
+  },
+  {
+   "id": "birthday_to_2013",
+   "price": 25000
+  },
+  {
+   "id": "birthday_to_2014",
+   "price": 25000
+  },
+  {
+   "id": "birthday_to_2015",
+   "price": 25000
+  },
+  {
+   "id": "birthday_to_2016",
+   "price": 25000
+  },
+  {
+   "id": "br_carnival_2016",
+   "price": 5000
+  },
+  {
+   "id": "cosmonautics_day_2011",
+   "price": 5000
+  },
+  {
+   "id": "cosmonautics_day_2012",
+   "price": 5000
+  },
+  {
+   "id": "crazy_weekend",
+   "price": 5000
+  },
+  {
+   "id": "cn_dragonboat_festival_2011",
+   "price": 5000
+  },
+  {
+   "id": "euro_2012",
+   "price": 5000
+  },
+  {
+   "id": "fools_day_2012",
+   "price": 5000
+  },
+  {
+   "id": "fools_day_2013",
+   "price": 5000
+  },
+  {
+   "id": "fools_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "halloween_2010",
+   "price": 5000
+  },
+  {
+   "id": "halloween_2011",
+   "price": 5000
+  },
+  {
+   "id": "halloween_2013",
+   "price": 5000
+  },
+  {
+   "id": "halloween_2015",
+   "price": 5000
+  },
+  {
+   "id": "br_independence_day_2015",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2011",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2012",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2013",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2014",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2015",
+   "price": 5000
+  },
+  {
+   "id": "iron_days_2016",
+   "price": 5000
+  },
+  {
+   "id": "may_day_2011",
+   "price": 5000
+  },
+  {
+   "id": "may_day_2012",
+   "price": 5000
+  },
+  {
+   "id": "may_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "may_day_2016",
+   "price": 5000
+  },
+  {
+   "id": "cn_national_day_2011",
+   "price": 5000
+  },
+  {
+   "id": "national_unity_day_2010",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2011",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2013",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2016",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2016_premium",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2019",
+   "price": 5000
+  },
+  {
+   "id": "new_year_2022",
+   "price": 5000
+  },
+  {
+   "id": "cn_new_year_2011",
+   "price": 5000
+  },
+  {
+   "id": "runet_prize_2010",
+   "price": 25000
+  },
+  {
+   "id": "runet_prize_2011",
+   "price": 25000
+  },
+  {
+   "id": "spring_2011",
+   "price": 5000
+  },
+  {
+   "id": "st_patricks_day_2022",
+   "price": 5000
+  },
+  {
+   "id": "tankers_day_2012",
+   "price": 5000
+  },
+  {
+   "id": "tankers_day_2013",
+   "price": 5000
+  },
+  {
+   "id": "tankers_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "tankers_day_2015",
+   "price": 5000
+  },
+  {
+   "id": "tankers_day_2016",
+   "price": 5000
+  },
+  {
+   "id": "valentines_day_2011",
+   "price": 5000
+  },
+  {
+   "id": "valentines_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "valentines_day_2015",
+   "price": 5000
+  },
+  {
+   "id": "valentines_day_2016",
+   "price": 5000
+  },
+  {
+   "id": "victory_day_2011",
+   "price": 5000
+  },
+  {
+   "id": "victory_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "winter_2010_1",
+   "price": 5000
+  },
+  {
+   "id": "winter_2010_2",
+   "price": 5000
+  },
+  {
+   "id": "cn_winter_2011",
+   "price": 5000
+  },
+  {
+   "id": "womens_day_2012",
+   "price": 5000
+  },
+  {
+   "id": "womens_day_2014",
+   "price": 5000
+  },
+  {
+   "id": "womens_day_2015",
+   "price": 5000
+  },
+  {
+   "id": "womens_day_2016",
+   "price": 5000
+  },
+  {
+   "id": "ufo_day_2018",
+   "price": 5000
+  },
+  {
+   "id": "miner",
+   "price": 1500
+  },
+  {
+   "id": "araumi",
+   "price": 25000
+  },
+  {
+   "id": "crystal_pit",
+   "price": 1500
+  },
+  {
+   "id": "dawn",
+   "price": 1500
+  },
+  {
+   "id": "dynamic_juice",
+   "price": 1500
+  },
+  {
+   "id": "goldolov",
+   "price": 1500
+  },
+  {
+   "id": "gooseberry",
+   "price": 1500
+  },
+  {
+   "id": "jackpot",
+   "price": 1500
+  },
+  {
+   "id": "mono_black",
+   "price": 400
+  },
+  {
+   "id": "mono_metallic",
+   "price": 400
+  },
+  {
+   "id": "mono_white",
+   "price": 400
+  },
+  {
+   "id": "neo_cubes",
+   "price": 1500
+  },
+  {
+   "id": "organizer",
+   "price": 1500
+  },
+  {
+   "id": "specular",
+   "price": 1500
+  },
+  {
+   "id": "spots",
+   "price": 1500
+  },
+  {
+   "id": "sunrise",
+   "price": 1500
+  },
+  {
+   "id": "winter_comfort",
+   "price": 5000
+  },
+  {
+   "id": "vint",
+   "price": 1500
+  },
+  {
+   "id": "winter_games",
+   "price": 5000
+  }
+ ]
+}

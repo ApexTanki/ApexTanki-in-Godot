@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The ordinary test run of Arena.Server.Tests (wired in Arena.Server.Tests.csproj as RunSettingsFilePath): every test
+  except the perf harnesses of Perf/ ([Trait("Category", "Perf")], research perf.md §3.3), which run for tens of seconds
+  each and measure rather than check. Run those with Perf/perf.runsettings (server/README.md "Perf tests").
+  BotPhysics requires a local Godot executable and imported assets; opt in with bot.runsettings.
+-->
+<RunSettings>
+  <RunConfiguration>
+    <TestCaseFilter>Category!=Perf&amp;Category!=BotPhysics</TestCaseFilter>
+  </RunConfiguration>
+</RunSettings>

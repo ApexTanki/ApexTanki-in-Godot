@@ -1,0 +1,36 @@
+{
+  "Bots": {
+    "Enabled": true,
+    "EnabledModes": ["DM", "TDM", "CP", "CTF"],
+    "Skill": "expert",
+    "Turrets": ["smoky", "twins", "thunder", "railgun"],
+    "MaxBotsPerBattle": 8,
+    "MaxSimulations": 2,
+    "StartupTimeoutSeconds": 60,
+    "GodotExecutable": "",
+    "ProjectPath": "",
+    "LogDirectory": "",
+    "Diagnostics": false,
+    "Expert": {
+      "ReactionSeconds": 0.18,
+      "AimErrorRadians": 0.004,
+      "DecisionSeconds": 0.22,
+      "PerceptionSeconds": 0.2,
+      "GeometrySeconds": 1.2,
+      "ReplanSeconds": 0.8,
+      "MemorySeconds": 7,
+      "MinimumMemoryConfidence": 0.15,
+      "PredictionSeconds": 1.2,
+      "CommitmentSeconds": 1.5,
+      "SwitchMargin": 0.22,
+      "RetreatHealth": 0.3,
+      "AcceptableThreatRatio": 1.7,
+      "PreferredRangeScale": 1,
+      "ObjectiveWeight": 1.5,
+      "RoleCommitmentSeconds": 4,
+      "StuckSeconds": 2.2,
+      "RecoveryAttempts": 3,
+      "Seed": 1729
+    }
+  }
+}

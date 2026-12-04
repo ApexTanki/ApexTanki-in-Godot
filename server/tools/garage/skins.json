@@ -1,0 +1,861 @@
+{
+  "spec": "docs/GARAGE_2017_2019_SPEC.md §4.2 (the 27 skins and the 29 added on 2026-10-06; since 2026-10-15 only XT, Legacy and Tanki X XT remained, since 2026-10-25 only XT and Legacy), §4.4 item 1 and §4.4.1 (this file), §6.1 (the catalog), §12 A-SK-1, A-SK-2, A-SK-5, A-SK-6, A-SK-8",
+  "about": [
+    "Source of truth of the 30 skins (the 18 XT skins of the spec and the 12 Legacy skins; the 9 Tanki X XT skins added on 2026-10-15 were removed on the owner's request of 2026-10-25, \"remove tanki x skins for hulls / weapons\", their frozen refund is SqliteDatabase.RetiredSkinRefunds): one object per skin in \"skins\", in the order of spec §4.2 (XT for the 18 items, then Legacy; garage order inside a type). The Prime, Demonic, Ultra and Dark skins of 2026-10-06 (26 rows) were removed on the owner's request of 2026-10-15; their frozen prices live in SqliteDatabase.RetiredSkinRefunds (the startup migration refunds every owner).",
+    "server/tools/garage/generate_garage.js writes server/src/Arena.Server/Garage/GarageCatalog.Skins.g.cs from it; client/game/tools/tank_gltf_convert.gd --skins=<this file> builds the skin GLBs (spec §4.4 item 3).",
+    "name: the skin as the two archived wiki pages head its row — [SKINS-EN] \"<Item> XT | Legacy\", [SKINS-RU] \"<Item> XT | LC\" (Latin letters for the type code; the RU page mixes in Cyrillic look-alikes); a Tanki X XT skin is \"<Item> XT (Tanki X)\", the name TL\\configs gives skin tx_xt, in both languages. RSC writes its one skin the same way (\"Railgun XT\" / \"Рельса XT\", RSCRES\\garage\\items\\weapons\\default\\railgun.json:667-670).",
+    "description: the Tanki Online texts as the TLVK Reload configs hold them (TL\\configs\\hulls.json, turrets.json; GR\\tlvk_skin_texts.txt), verbatim; the Tanki X XT texts are the \"tx_xt\" skin of each item in those configs.",
+    "folder: the tank pipeline folder (flamethrower for firebird). geometryModification: the modification whose mesh the skin's UV layout fits — 3 where \"mesh\" is m3 or any (every row since firebird_dc, the one m0 row, left on 2026-10-15). \"mesh\" repeats the column of spec §4.2.",
+    "detailsSource / lightmapSource: \"<root>/<path>\" with the root from \"sourceRoots\"; the SHA-256 is of that file. TL files are hull.png / turret.png (details) and hull.jpg / turret.jpg (lightmap); staging renames them to details.png / lightmap.jpg.",
+    "price: TankiVerse skins_assortment (TV\\server-main\\gtanks.sql:476-508) where it sells the skin; otherwise the TankiVerse price of the skin's type — XT 5 000, Legacy 2 000 (ASSUMPTION A-SK-2; owner decision OD-9).",
+    "Own-model rows (spec §4.4.1; mesh \"own\"): none since 2026-10-25. The 9 Tanki X XT skins (type \"tx\", id <item>_tx) were HD models of their own; a row of that kind adds modelSource / modelSha256 (a TL object.3ds) and, on a hull, tracksSource / tracksSha256, and generate_garage.js and tank_gltf_convert.gd still read them.",
+    "price: XT 5 000 and Legacy 2 000 (above). The removed Tanki X XT skins cost 5 000, the price of the XT type (ASSUMPTION A-SK-8, 2026-10-15)."
+  ],
+  "sourceRoots": {
+    "TV": "<local>/TankiVerse-main/TankiVerse-main",
+    "TL": "<local>/tlvk-reload-resources-main",
+    "RSCRES": "<local>/RSC/Server/src/main/resources/data"
+  },
+  "skins": [
+    {
+      "id": "wasp_xt",
+      "kind": "hull",
+      "itemId": "wasp",
+      "folder": "wasp",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/hull/waspxt/m0/details.png",
+      "detailsSha256": "a3dede644677ba625358c496796c6fc1fb45e8878b359233de1d4e911a64a7ef",
+      "lightmapSource": "TV/resourceserver-main/hull/waspxt/m0/lightmap.jpg",
+      "lightmapSha256": "2e64f2a2df1866b86bbc3a21b87859771de34674d40e1926a015540df7ae5f50",
+      "name": {
+        "en": "Wasp XT",
+        "ru": "Васп XT"
+      },
+      "description": {
+        "en": "The elite Wasp XT is special due to its unique side ornament, resembling the wings of an ancient dragon.",
+        "ru": "Элитный Васп XT отличается уникальным боковым рисунком, напоминающим сложенные крылья древнего дракона."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Wasp XT\"; [SKINS-RU] \"Васп XT\"; in Tanki Online since: 10 Sep 2015 as an item, skin 7 Jun 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:36-37 (wasp / xt)",
+        "price": "TV\\server-main\\gtanks.sql:494",
+        "uv": "120/120 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "hornet_xt",
+      "kind": "hull",
+      "itemId": "hornet",
+      "folder": "hornet",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "RSCRES/static/original/1000018/1/details.png",
+      "detailsSha256": "91e487be16cb36974ffcb0a926320767ddc3c03b5e2a97b94598bd7027cfcdb9",
+      "lightmapSource": "RSCRES/static/original/1000018/1/lightmap.jpg",
+      "lightmapSha256": "49b4eb4191f15cbaa3370e29641e2c53256b0f3f1acd7c428dc862bec4aa323e",
+      "name": {
+        "en": "Hornet XT",
+        "ru": "Хорнет XT"
+      },
+      "description": {
+        "en": "The elite Hornet XT is unique in terms of its looks. Its staggering armor plates resemble the wings of a bird of prey, stressing the hull's dynamic and elegant looks.",
+        "ru": "Элитный Хорнет XT отличается уникальным внешним видом. Эффектные бронепластины, стилизованные под крылья, подчёркивают его стремительность и элегантность."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Hornet XT\"; [SKINS-RU] \"Хорнет XT\"; in Tanki Online since: skin 7 Jun 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:382-383 (hornet / xt_m3)",
+        "price": "TV\\server-main\\gtanks.sql:482",
+        "uv": "mesh byte-identical (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "hunter_xt",
+      "kind": "hull",
+      "itemId": "hunter",
+      "folder": "hunter",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/hull_hunter_xt/hull.png",
+      "detailsSha256": "8a25d675fe53cf8c31f9a30c6685489263d40ed818e2a7b3d9c51450882ccbc5",
+      "lightmapSource": "TL/models/hull_hunter_xt/hull.jpg",
+      "lightmapSha256": "93a545196efc6eb571ea9674dda47e9bd7330b19218cc7548b73ffae52600004",
+      "name": {
+        "en": "Hunter XT",
+        "ru": "Хантер XT"
+      },
+      "description": {
+        "en": "The side panels of the Hunter XT are a stylized representation of the feathers on a bird of prey as it dives with sharp talons to make the kill. This skin embodies its owner's predatory skills.",
+        "ru": "Боковые пластины Хантера XT напоминают перья хищной птицы, готовой в любой момент отправиться на охоту, и при этом придают танку роскошный внешний вид."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Hunter XT\"; [SKINS-RU] \"Хантер XT\"; in Tanki Online since: 14 Dec 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:1268-1269 (hunter / xt)",
+        "price": "TV\\server-main\\gtanks.sql:485",
+        "uv": "108/108 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "viking_xt",
+      "kind": "hull",
+      "itemId": "viking",
+      "folder": "viking",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/hull/vikingxt/m0/details.png",
+      "detailsSha256": "195044085d946f752653839c60469a43a7f17763906f83ae5a8a8310b8ebcd72",
+      "lightmapSource": "TV/resourceserver-main/hull/vikingxt/m0/lightmap.jpg",
+      "lightmapSha256": "349a96993a203caf596f5aadf41398e7a1a27824e5da3f94a298a32474dc1845",
+      "name": {
+        "en": "Viking XT",
+        "ru": "Викинг XT"
+      },
+      "description": {
+        "en": "The exclusive Viking XT is memorable thanks to its exterior, featuring a distinct armor pattern that conveys northern strength and stability.",
+        "ru": "Эксклюзивный Викинг XT примечателен своим необычным внешним видом. Характерный рисунок брони выполнен в суровом скандинавском стиле."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Viking XT\"; [SKINS-RU] \"Викинг XT\"; in Tanki Online since: skin 23 Jun 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:918-919 (viking / xt)",
+        "price": "TV\\server-main\\gtanks.sql:491",
+        "uv": "144/144 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "dictator_xt",
+      "kind": "hull",
+      "itemId": "dictator",
+      "folder": "dictator",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TV/resourceserver-main/hull/dictatorxt/m0/details.png",
+      "detailsSha256": "8e15cb7726f1e6e058e8a38ac774498cbde93940288f75cfd983b8f1ff4a81c8",
+      "lightmapSource": "TV/resourceserver-main/hull/dictatorxt/m0/lightmap.jpg",
+      "lightmapSha256": "dd6dfd99d087b1788d872d8d133d942bd009daa353a734410853db45a64b58f2",
+      "name": {
+        "en": "Dictator XT",
+        "ru": "Диктатор XT"
+      },
+      "description": {
+        "en": "Equip the elite Dictator XT and you will easily lead the charge for your team, cover your allies, and nothing will hide from your keen sight. The shine of golden wings on the sides of the hull can be seen from a mile away!",
+        "ru": "Экипируйте элитный Диктатор XT, и вы легко сможете повести за собой команду, прикрыть союзников, и ничто не ускользнёт от вашего зоркого взгляда. Сияние золотых крыльев по бокам корпуса заметно за километр."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Dictator XT\"; [SKINS-RU] \"Диктатор XT\"; in Tanki Online since: 26 Oct 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:1844-1845 (dictator / xt)",
+        "price": "TV\\server-main\\gtanks.sql:477",
+        "uv": "136/136 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "titan_xt",
+      "kind": "hull",
+      "itemId": "titan",
+      "folder": "titan",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/hull/titanxt/m0/details.png",
+      "detailsSha256": "40b9df0cafd976c6e1a1743b0aae6d0a1ab2e5e6301461ea03741e2517be6d7b",
+      "lightmapSource": "TV/resourceserver-main/hull/titanxt/m0/lightmap.jpg",
+      "lightmapSha256": "68571f5631b3d05cfe41e0c7720718edfa421316efc4a7e2bf144971b1a18fc3",
+      "name": {
+        "en": "Titan XT",
+        "ru": "Титан XT"
+      },
+      "description": {
+        "en": "Mythical XT-skin for Titan that personifies tenacity and the unbreakable will of the hull. This skin also grants its owner a truly titanic strength. Enemies, you better watch out!",
+        "ru": "Мифический XT-скин для Титана олицетворяет выносливость и несокрушимость этого корпуса. Скин придаёт своему обладателю по-настоящему титаническую силу. Враги, трепещите!"
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Titan XT\"; [SKINS-RU] \"Титан XT\"; in Tanki Online since: 21 Aug 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:2315-2316 (titan / xt)",
+        "price": "TV\\server-main\\gtanks.sql:488",
+        "uv": "112/112 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "mammoth_xt",
+      "kind": "hull",
+      "itemId": "mammoth",
+      "folder": "mammoth",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/hull/mamontxt/m0/details.png",
+      "detailsSha256": "f8f33e4c12dc1f631e15371998ca027c722365a4121afba49356651146111ae0",
+      "lightmapSource": "TV/resourceserver-main/hull/mamontxt/m0/lightmap.jpg",
+      "lightmapSha256": "d86065f79dbfb464002eb4a0aadb9c8ad46cba0b7ce8246ee64e3fdaa98ab55f",
+      "name": {
+        "en": "Mammoth XT",
+        "ru": "Мамонт XT"
+      },
+      "description": {
+        "en": "This elite Mammoth XT is special due to its unique texture. The hull is covered with additional golden plating that symbolizes the stability and unprecedented protection of this extremely heavy tank.",
+        "ru": "Элитный Мамонт XT примечателен своим уникальным внешним видом. Корпус закован в золотые пластины, символизирующие стабильность и огромный запас здоровья этого сверхтяжёлого танка."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Mammoth XT\"; [SKINS-RU] \"Мамонт XT\"; in Tanki Online since: 25 Dec 2015 as an item (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:2587-2588 (mammoth / xt)",
+        "price": "TV\\server-main\\gtanks.sql:487 (mamont_xt)",
+        "uv": "132/132 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "smoky_xt",
+      "kind": "turret",
+      "itemId": "smoky",
+      "folder": "smoky",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TV/resourceserver-main/turret/smokyxt/m3/details.png",
+      "detailsSha256": "4aab3b3ca28531a61153cf7b6b4f50a907cb9e7d11064d706be89c6758570d94",
+      "lightmapSource": "TV/resourceserver-main/turret/smokyxt/m3/lightmap.jpg",
+      "lightmapSha256": "4bff9bb7cc5bd7570f1754645bf0a6065ab8fb28ad521f30f086c893496b4293",
+      "name": {
+        "en": "Smoky XT",
+        "ru": "Смоки XT"
+      },
+      "description": {
+        "en": "Creator of XT-skin for Smoky spent several years among the tropical forests of South America, learning anacondas. After returning home, he wanted to recreate the image of the giant snake in a tank turret — and that's how it's made.",
+        "ru": "Создатель XT-скина для Смоки провёл несколько лет в тропических лесах Южной Америки, изучая жизнь анаконд. Вернувшись домой, он решил воспроизвести образ этой огромной змеи в танковой пушке — так появился этот скин."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Smoky XT\"; [SKINS-RU] \"Смоки XT\"; in Tanki Online since: 10 Aug 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:2013-2014 (smoky / xt)",
+        "price": "TV\\server-main\\gtanks.sql:503",
+        "uv": "80/80 (the m2/m3 mesh) (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "firebird_xt",
+      "kind": "turret",
+      "itemId": "firebird",
+      "folder": "flamethrower",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TV/resourceserver-main/turret/flamethrowerxt/m0/details.png",
+      "detailsSha256": "c86f39aa22be4df87f037abd52241caffc5507c446771839305c7e103fd81a5a",
+      "lightmapSource": "TV/resourceserver-main/turret/flamethrowerxt/m0/lightmap.jpg",
+      "lightmapSha256": "f88be4773c4069948efef25a3ffff322295088aa062f1263229036decea32655",
+      "name": {
+        "en": "Firebird XT",
+        "ru": "Огнемёт XT"
+      },
+      "description": {
+        "en": "The Unique Firebird XT is embellished with a unique ornament, styled after the head of a fire-breathing dragon with burning eyes.",
+        "ru": "Уникальный Огнемёт XT украшен оригинальным рисунком, стилизованным под голову огнедышащего дракона с горящими глазами."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Firebird XT\"; [SKINS-RU] \"Огнемёт XT\"; in Tanki Online since: 10 Sep 2015 as an item (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:24-25 (flamethrower / xt)",
+        "price": "TV\\server-main\\gtanks.sql:497 (flamethrower_xt)",
+        "uv": "86/86 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "twins_xt",
+      "kind": "turret",
+      "itemId": "twins",
+      "folder": "twins",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TV/resourceserver-main/turret/twins_xt/m0/details.png",
+      "detailsSha256": "6a28197957e419c4e87b0498cc28fc2c43186118b96e09ca3f041dc06b4c0dd6",
+      "lightmapSource": "TV/resourceserver-main/turret/twins_xt/m0/lightmap.jpg",
+      "lightmapSha256": "bf2ac8b8b2ff369f5fb545a2a280ceafb5ecf4aaee07b548ba6111196cd95fcb",
+      "name": {
+        "en": "Twins XT",
+        "ru": "Твинс XT"
+      },
+      "description": {
+        "en": "Twins XT is covered in the dinosaur hide preserved in the excellent condition among the caves of South Africa. Also infused with lava from the Indonesian volcanos, this skin turns plasma shots into a truly melting firepower!",
+        "ru": "Твинс XT покрыт шкурой динозавра, чудесным образом сохранившейся невредимой в пещерах Южной Африки. Также при изготовлении скина использовалась лава из индонезийских вулканов, благодаря которой плазма приобретает по-настоящему огненную силу!"
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Twins XT\"; [SKINS-RU] \"Твинс XT\"; in Tanki Online since: 25 Sep 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:1383-1384 (twins / xt)",
+        "price": "TV\\server-main\\gtanks.sql:508",
+        "uv": "144/144 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "railgun_xt",
+      "kind": "turret",
+      "itemId": "railgun",
+      "folder": "railgun",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TL/models/turret_railgun_xt_m3/turret.png",
+      "detailsSha256": "56cb5d1cbd9109ceaf0877545d800806cb5477c6d870741e0d0ea94392d97c2b",
+      "lightmapSource": "TL/models/turret_railgun_xt_m3/turret.jpg",
+      "lightmapSha256": "9787239e5e54fc197645dd4d8fbeea32be2111eeca98a0dc1b9efac3771b687f",
+      "name": {
+        "en": "Railgun XT",
+        "ru": "Рельса XT"
+      },
+      "description": {
+        "en": "The unique Railgun XT is notable because of its side pattern styled after an eagle's head, with a very distinctive predatory beak.",
+        "ru": "Уникальная Рельса XT примечательна боковым рисунком, стилизованным под голову орла с характерными хищными очертаниями клюва."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Railgun XT\"; [SKINS-RU] \"Рельса XT\"; in Tanki Online since: skin 7 Jun 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:3286-3287 (railgun / xt_m3)",
+        "price": "TV\\server-main\\gtanks.sql:502",
+        "uv": "104/104 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "isida_xt",
+      "kind": "turret",
+      "itemId": "isida",
+      "folder": "isida",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/turret/isida/XT/details.png",
+      "detailsSha256": "17b0df53ce195ac76dbed2b964545b6c39028268ed3fa5d1115a71081a0b2c93",
+      "lightmapSource": "TV/resourceserver-main/turret/isida/XT/lightmap.jpg",
+      "lightmapSha256": "d9191c4949aeae9f7cb68951c27317db4359283cd6a2be4a4ce84571603ba2df",
+      "name": {
+        "en": "Isida XT",
+        "ru": "Изида XT"
+      },
+      "description": {
+        "en": "This elegant Isida XT is styled to look like the head of a raven. It is worn with pride exclusively by the most dedicated field medics — those who are always in the line of fire to help those in need.",
+        "ru": "Элегантная Изида XT стилизована под голову ворона. Считается, что этот облик достаётся только лучшим боевым медикам, способным молниеносно прийти на помощь раненому бойцу."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Isida XT\"; [SKINS-RU] \"Изида XT\"; in Tanki Online since: 14 Dec 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:639-640 (isida / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "84/84 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "thunder_xt",
+      "kind": "turret",
+      "itemId": "thunder",
+      "folder": "thunder",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/turret/thunder_xt/m0/details.png",
+      "detailsSha256": "b77f2dbcb1a6784f963e61d6e8b44a220d7d97874087bceb7906bc99c1045451",
+      "lightmapSource": "TV/resourceserver-main/turret/thunder_xt/m0/lightmap.jpg",
+      "lightmapSha256": "adb699c9df3122ee6ed41c50ff0fd5fa7259ff7cb025b4e3566fb6b0902c074a",
+      "name": {
+        "en": "Thunder XT",
+        "ru": "Гром XT"
+      },
+      "description": {
+        "en": "The exclusive Thunder XT will give you the feeling of slipping into the skin of a seasoned northern predator.",
+        "ru": "Эксклюзивный Гром XT заставит вас почувствовать себя в шкуре грозного хищного зверя."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Thunder XT\"; [SKINS-RU] \"Гром XT\"; in Tanki Online since: skin 23 Jun 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:2827-2828 (thunder / xt)",
+        "price": "TV\\server-main\\gtanks.sql:506",
+        "uv": "96/96 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "hammer_xt",
+      "kind": "turret",
+      "itemId": "hammer",
+      "folder": "hammer",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_hammer_xt/turret.png",
+      "detailsSha256": "1bfb3512d95caeb430f673163bdf1de88f98a9a9de4a3bee6d4c0297681c5b38",
+      "lightmapSource": "TL/models/turret_hammer_xt/turret.jpg",
+      "lightmapSha256": "4e154a30b7be7ef8e01d4a5c7cb75764af551f84040823120b948c39dfec683d",
+      "name": {
+        "en": "Hammer XT",
+        "ru": "Молот XT"
+      },
+      "description": {
+        "en": "Fearsome Hammer XT's look is inspired by the rhino's head. With this skin, nobody can withstand your impact in a fight. Target the enemy and crush it with your powerful strike.\n\nP.S. No rhinoceros was harmed in the making of this skin.",
+        "ru": "Грозный Молот XT своим видом напоминает голову носорога. С этим скином в поединке вам не будет равных — нацельте рог на вашего врага и сокрушите его мощным ударом.\n\nP.S. При создании этого скина ни один носорог не пострадал."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Hammer XT\"; [SKINS-RU] \"Молот XT\"; in Tanki Online since: 14 Feb 2019 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:1031-1032 (hammer / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "168/168 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "freeze_xt",
+      "kind": "turret",
+      "itemId": "freeze",
+      "folder": "freeze",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/turret/frezee/XT/details.png",
+      "detailsSha256": "e01e39a792d3aea2eda5a7fe8ad596ca744488bed2a268c52eceaf54f9f52e0c",
+      "lightmapSource": "TV/resourceserver-main/turret/frezee/XT/lightmap.jpg",
+      "lightmapSha256": "43d437d77e3d1e5ad430194a0339aafb96d0192ebb1f95fa597fb4d13d540b56",
+      "name": {
+        "en": "Freeze XT",
+        "ru": "Фриз XT"
+      },
+      "description": {
+        "en": "Unique Freeze XT is designed to look like the head of a mammoth. Sturdy silver tusks will help you as a weapon against the enemies but also create a great protection.",
+        "ru": "Уникальный Фриз XT стилизован под голову мамонта. Крепкие серебряные бивни послужат отличным оружием для нападения или защиты от врагов."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Freeze XT\"; [SKINS-RU] \"Фриз XT\"; in Tanki Online since: 8 Sep 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:323-324 (freeze / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "102/102 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "ricochet_xt",
+      "kind": "turret",
+      "itemId": "ricochet",
+      "folder": "ricochet",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/turret/ricochet/XT/details.png",
+      "detailsSha256": "9d9481d49aad7094ad34b2521a7e1f9832a9ba6cee378f15e95d6c2e3c2e30a4",
+      "lightmapSource": "TV/resourceserver-main/turret/ricochet/XT/lightmap.jpg",
+      "lightmapSha256": "938658683ad4261601a7118d21e42141f619b8444989a0609692d0b97f9e4f9d",
+      "name": {
+        "en": "Ricochet XT",
+        "ru": "Рикошет XT"
+      },
+      "description": {
+        "en": "Ricochet XT is made to look like a crocodile maw, with sharp and long teeth that will make your enemies double guess their decision to approach you in future battles.",
+        "ru": "Рикошет XT стилизован под крокодилью пасть. Крепкие острые зубы заставят ваших врагов сто раз подумать, прежде чем нападать."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Ricochet XT\"; [SKINS-RU] \"Рикошет XT\"; in Tanki Online since: 25 Sep 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:1728-1729 (ricochet / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "108/108 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "shaft_xt",
+      "kind": "turret",
+      "itemId": "shaft",
+      "folder": "shaft",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/turret/shaft/XT/details.png",
+      "detailsSha256": "d410d6310aa3db1f708c11a127e566f63dd90d2a78abd0a12c3522d3b85cba74",
+      "lightmapSource": "TV/resourceserver-main/turret/shaft/XT/lightmap.jpg",
+      "lightmapSha256": "c9b366b68254c1f3a6f3223dc71b2fd10cd49db6ab5eb0c589077081a309f0a8",
+      "name": {
+        "en": "Shaft XT",
+        "ru": "Шафт XT"
+      },
+      "description": {
+        "en": "Golden lion with a silver mane, shaped into the form of Shaft XT, will become your trusted battle friend and will help protect the pride of fellow lions from the enemies.",
+        "ru": "Золотой лев с серебристой гривой, воплощённый в облике Шафта XT, станет вашим преданным боевым товарищем и поможет защитить ваш прайд."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Shaft XT\"; [SKINS-RU] \"Шафт XT\"; in Tanki Online since: on the Aug 2019 page, no history entry (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:4081-4082 (shaft / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "178/178 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "vulcan_xt",
+      "kind": "turret",
+      "itemId": "vulcan",
+      "folder": "vulcan",
+      "type": "xt",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_vulcan_xt/turret.png",
+      "detailsSha256": "6f62facea0841288d1f528e8e2747171fae59cab467de33d0e3567f3637d1ba8",
+      "lightmapSource": "TL/models/turret_vulcan_xt/turret.jpg",
+      "lightmapSha256": "5531033e72ae383debb74ef84cf36301af6ddb6f0349a86c57d618be1d56ee13",
+      "name": {
+        "en": "Vulcan XT",
+        "ru": "Вулкан XT"
+      },
+      "description": {
+        "en": "A unique version of Vulcan, different from its standard counterpart thanks to its truly special looks. The turret is covered with golden armor plating resembling snakeskin. These aggressive looks are finished with two extremely rare rubies that look like the eyes of an ancient beast.",
+        "ru": "Уникальная модель Вулкана, отличающаяся от стандартной версии пушки необычным внешним видом. Башня покрыта золотой змеиной кожей и инкрустирована рубинами, напоминающими глаза змеи."
+      },
+      "price": 5000,
+      "cite": {
+        "list": "[SKINS-EN] \"Vulcan XT\"; [SKINS-RU] \"Вулкан XT\"; in Tanki Online since: 25 Dec 2015 as an item (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:2574-2575 (vulcan / xt)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (XT 5 000)",
+        "uv": "314/328 — verify the barrel with a render (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "hornet_lc",
+      "kind": "hull",
+      "itemId": "hornet",
+      "folder": "hornet",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TV/resourceserver-main/hull/hornetlc/m0/details.png",
+      "detailsSha256": "dd6b49c5c3d1412316132f7803ed5ec2b365c92360607c8eb506d9be1db490c7",
+      "lightmapSource": "TV/resourceserver-main/hull/hornetlc/m0/lightmap.jpg",
+      "lightmapSha256": "e0f3cf5d84ba2c750e105f7b20d8113ad41b9b0398d1d929577c5909102502c1",
+      "name": {
+        "en": "Hornet Legacy",
+        "ru": "Хорнет LC"
+      },
+      "description": {
+        "en": "The legendary Hornet hull gets a blast from the past with a brand new legacy skin for a touch of nostalgia.",
+        "ru": "Легендарный «Хорёк» для любителей олдскула. Это корпус «Хорнет» в старой графике!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "[SKINS-EN] \"Hornet Legacy\"; [SKINS-RU] \"Хорнет LC\"; in Tanki Online since: Mar 2019 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:418-419 (hornet / lc)",
+        "price": "TV\\server-main\\gtanks.sql:483",
+        "uv": "116/116 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "viking_lc",
+      "kind": "hull",
+      "itemId": "viking",
+      "folder": "viking",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/hull_viking_lc/hull.png",
+      "detailsSha256": "b23a67dbb9409a4fb6110e970568d81048661080bda673d47720f672324cd7bf",
+      "lightmapSource": "TL/models/hull_viking_lc/hull.jpg",
+      "lightmapSha256": "5025017a94be80dbb1623f9c3c5e8688f755225bb7c3183896a8af0498f405d6",
+      "name": {
+        "en": "Viking Legacy",
+        "ru": "Викинг LC"
+      },
+      "description": {
+        "en": "Get ready to gather surprised stares on the battlefield! All players will think they saw a ghost from the past, as you roll by with a Viking hull from the old game graphics.",
+        "ru": "Готовьтесь ловить на себе удивлённые взгляды! Ведь все игроки в битве подумают, что к ним явился призрак из прошлого. Так и есть — это корпус Викинг в старой графике."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "[SKINS-EN] \"Viking Legacy\"; [SKINS-RU] \"Викинг LC\"; in Tanki Online since: 10 Aug 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\hulls.json:927-928 (viking / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "by analogy — verify (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "railgun_lc",
+      "kind": "turret",
+      "itemId": "railgun",
+      "folder": "railgun",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TV/resourceserver-main/turret/railgun_lc/m0/details.png",
+      "detailsSha256": "d0b30e4d238d80c1ab805ef7a234c8e2cd4271bffa23cb949bfb55c6f178a2e0",
+      "lightmapSource": "TV/resourceserver-main/turret/railgun_lc/m0/lightmap.jpg",
+      "lightmapSha256": "df7be608cc8fc2fcce1499dc23efc980019635b4bb680f5846bc2e7f43fc0112",
+      "name": {
+        "en": "Railgun Legacy",
+        "ru": "Рельса LC"
+      },
+      "description": {
+        "en": "One of the most beloved turrets in the game gets a cool retro look with its very own Legacy skin. A throwback to what this deadly turret looked like before the rebalance.",
+        "ru": "Любимая пушка многих танкистов в новой оболочке, точнее в старой. Legacy-скин для Рельсы напомнит вам, как выглядела эта легендарная пушка в далёком прошлом."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "[SKINS-EN] \"Railgun Legacy\"; [SKINS-RU] \"Рельса LC\"; in Tanki Online since: Feb 2019 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:3322-3323 (railgun / lc)",
+        "price": "TV\\server-main\\gtanks.sql:500",
+        "uv": "104/104 (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "thunder_lc",
+      "kind": "turret",
+      "itemId": "thunder",
+      "folder": "thunder",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_thunder_lc/turret.png",
+      "detailsSha256": "5c7e764f58221fd58b0b11f3edd4dbaaee08380ae7746516e86979ae3068910f",
+      "lightmapSource": "TL/models/turret_thunder_lc/turret.jpg",
+      "lightmapSha256": "b0e39507e661d4cc674659b7f0e8e58e0f39e0ba8a291954370c7ea6aa4df8eb",
+      "name": {
+        "en": "Thunder Legacy",
+        "ru": "Гром LC"
+      },
+      "description": {
+        "en": "Legacy-skin for Thunder will help you return to the old atmosphere of Tanki, and if you're a veteran player -- remember your best times going into the first battle.",
+        "ru": "Legacy-скин для Грома поможет вам окунуться в атмосферу «старых Танков». А если вы старожил игры — сможете вспомнить ваши ощущения от первых боёв."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "[SKINS-EN] \"Thunder Legacy\"; [SKINS-RU] \"Гром LC\"; in Tanki Online since: 10 Aug 2018 (GR\\web_archive.md §3.3, §3.4)",
+        "texts": "TL\\configs\\turrets.json:2836-2837 (thunder / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "all 96 triangles present (GR\\skins_data.md §2.6)"
+      }
+    },
+    {
+      "id": "dictator_lc",
+      "kind": "hull",
+      "itemId": "dictator",
+      "folder": "dictator",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TL/models/hull_dictator_lc/hull.png",
+      "detailsSha256": "4af7a00108fd4739943f1c128d3c113da84b888dc1af2c7789f356e9c11e0801",
+      "lightmapSource": "TL/models/hull_dictator_lc/hull.jpg",
+      "lightmapSha256": "eef03eb21aa73f988d4c34d5f475a67d9f55f7e752f377b37c37de04d206110e",
+      "name": {
+        "en": "Dictator Legacy",
+        "ru": "Диктатор LC"
+      },
+      "description": {
+        "en": "Who among the old players doesn't like this hull? The legendary Dictator Railgun combo is still fondly remembered by thousands of players. When newcomers see this perfect combination of proportions, they are happy to try this skin on themselves because it is 100% loaded with skill!",
+        "ru": "Кто из олдов не любит этот корпус? Легендарные ДикоРельсы до сих пор остаются в памяти тысяч игроков. А новички, увидев идеальное сочетание пропорций, с удовольствием примерят этот скин на себя. Ведь он заряжен скиллом на 100%!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\hulls.json skins[lc] (Dictator Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\hulls.json:1853-1854 (dictator / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "136/136 base triangles found with the same UVs in TL models/hull_dictator_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "titan_lc",
+      "kind": "hull",
+      "itemId": "titan",
+      "folder": "titan",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/hull_titan_lc/hull.png",
+      "detailsSha256": "3ef19e7c3ac9d9b733fb6cb9739ca1fc81a6324bc7b935c133cc44ab6e521e68",
+      "lightmapSource": "TL/models/hull_titan_lc/hull.jpg",
+      "lightmapSha256": "eda98ad1a925bfa7342801399995484d5a0e16f642683d52300e808f41429fdd",
+      "name": {
+        "en": "Titan Legacy",
+        "ru": "Титан LC"
+      },
+      "description": {
+        "en": "A powerful skin for those who see no obstacles on their path to victory. Titan Legacy will pave the way to the top teams for its owner. In addition, the old graphics give it a special charm.",
+        "ru": "Мощный, не замечающий преград на своём пути Титан Legacy проторит своему владельцу путь в ТОП команды. А старая графика придаёт ему особый шарм!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\hulls.json skins[lc] (Titan Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\hulls.json:2324-2325 (titan / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "112/112 base triangles found with the same UVs in TL models/hull_titan_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "mammoth_lc",
+      "kind": "hull",
+      "itemId": "mammoth",
+      "folder": "mammoth",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/hull_mammoth_lc/hull.png",
+      "detailsSha256": "d02d116862b3ee1917f847974d197e452e926f9177bb2543d628f6f40cc335b9",
+      "lightmapSource": "TL/models/hull_mammoth_lc/hull.jpg",
+      "lightmapSha256": "76b68fc0bd1a5821caae3085a6c2b6759637c7c8e605a254a1abbc881c59e821",
+      "name": {
+        "en": "Mammoth Legacy",
+        "ru": "Мамонт LC"
+      },
+      "description": {
+        "en": "Archeologists have done excavation work in Barda and found well-preserved remains of an ancient Mammoth skin. Our engineers cleaned it, restored it and released to the game as the Mammoth Legacy skin.",
+        "ru": "Учёные провели раскопки в Барде и нашли хорошо сохранившиеся останки древнего скина для Мамонта. Наши инженеры почистили его, отреставрировали, и теперь этот скин есть в игре под названием Мамонт Legacy."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\hulls.json skins[lc] (Mammoth Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\hulls.json:2596-2597 (mammoth / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "132/132 base triangles found with the same UVs in TL models/hull_mammoth_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "smoky_lc",
+      "kind": "turret",
+      "itemId": "smoky",
+      "folder": "smoky",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TL/models/turret_smoky_lc/turret.png",
+      "detailsSha256": "8ef458df10a5044bea8d43b1d5e8bd9b714401319801b7647e581f45c5f466f6",
+      "lightmapSource": "TL/models/turret_smoky_lc/turret.jpg",
+      "lightmapSha256": "68372957a59641e6ce81bfc4850a43ebac667f48a430b8c9ad4b346eb07d58dd",
+      "name": {
+        "en": "Smoky Legacy",
+        "ru": "Смоки LC"
+      },
+      "description": {
+        "en": "Hello, comrade! Old school is back in fashion. Simple and with no excessive pretentiousness, this Legacy skin for Smoky brings back the warmth and cosiness of the old times.",
+        "ru": "Здравствуй, товарищ! Олдскул снова становится горячим трендом! Простой, без лишней вычурности, этот Legacy скин для Смоки вернёт теплоту и атмосферность прежних лет."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\turrets.json skins[lc] (Smoky Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\turrets.json:2022-2023 (smoky / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "80/80 base triangles found with the same UVs in TL models/turret_smoky_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "twins_lc",
+      "kind": "turret",
+      "itemId": "twins",
+      "folder": "twins",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "m3",
+      "detailsSource": "TL/models/turret_twins_lc/turret.png",
+      "detailsSha256": "402c3ab164781d1030926593742bf27b4571a59ee4ae48fb462e177fb9e4ffc3",
+      "lightmapSource": "TL/models/turret_twins_lc/turret.jpg",
+      "lightmapSha256": "72bae19c7c1c0a2bb82345a1c6a02e6480b2edd54222f3d76b8bab356c9e36c0",
+      "name": {
+        "en": "Twins Legacy",
+        "ru": "Твинс LC"
+      },
+      "description": {
+        "en": "The harsh appearance of this skin seems to pierce the hearts of enemies with a cold look that comes from the two barrels so that even the fuel freezes in the pipes. That's old school cool!",
+        "ru": "Суровая внешность этого скина словно пронзает ледяным взглядом из двух тел, так что аж топливо стынет в трубах. Старая закалка, она такая!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\turrets.json skins[lc] (Twins Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\turrets.json:1402-1403 (twins / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "144/144 base triangles found with the same UVs in TL models/turret_twins_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "hammer_lc",
+      "kind": "turret",
+      "itemId": "hammer",
+      "folder": "hammer",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_hammer_lc/turret.png",
+      "detailsSha256": "03e60f790d955aea34a96630fa6ef2a080b9879cb4581d3badb51bc90276c427",
+      "lightmapSource": "TL/models/turret_hammer_lc/turret.jpg",
+      "lightmapSha256": "9386ccb2464dab76e24aac9cfa6e38a567b5a5209507b524161686ba5587dda7",
+      "name": {
+        "en": "Hammer Legacy",
+        "ru": "Молот LC"
+      },
+      "description": {
+        "en": "Hammer forged from a super high strength alloy — what could be more dangerous? Only the skillful player who owns it!",
+        "ru": "Молот, выкованный из сверхпрочного сплава — что может быть опаснее? Только скилловый игрок, в руках которого этот молот окажется!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\turrets.json skins[lc] (Hammer Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\turrets.json:1040-1041 (hammer / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "168/168 base triangles found with the same UVs in TL models/turret_hammer_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "ricochet_lc",
+      "kind": "turret",
+      "itemId": "ricochet",
+      "folder": "ricochet",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_ricochet_lc/turret.png",
+      "detailsSha256": "6c62f81397b141747ac884660ea5575062540292fb0fbe801f8e943f4459009a",
+      "lightmapSource": "TL/models/turret_ricochet_lc/turret.jpg",
+      "lightmapSha256": "3d6d4a9a789ffe2c494d0b02a9e22aea7a2a04f7625c1c975562e5fd724c2a9d",
+      "name": {
+        "en": "Ricochet Legacy",
+        "ru": "Рикошет LC"
+      },
+      "description": {
+        "en": "Ricochet gets a throwback to its very first skin from 2010. Take a trip down memory lane with Ricochet legacy.",
+        "ru": "Мы вернулись в осень 2010 года, отыскали Рикошет и позаимствовали его внешний вид. Теперь Рик в старой графике бродит среди нас."
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\turrets.json skins[lc] (Ricochet Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\turrets.json:1737-1738 (ricochet / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "108/108 base triangles found with the same UVs in TL models/turret_ricochet_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    },
+    {
+      "id": "shaft_lc",
+      "kind": "turret",
+      "itemId": "shaft",
+      "folder": "shaft",
+      "type": "lc",
+      "geometryModification": 3,
+      "mesh": "any",
+      "detailsSource": "TL/models/turret_shaft_lc/turret.png",
+      "detailsSha256": "7ad3ee78f86799ccd764913ef99dd98eccb1874747b55ca9d65b2126150d79c1",
+      "lightmapSource": "TL/models/turret_shaft_lc/turret.jpg",
+      "lightmapSha256": "fe45dac5b6979db32eec4d1f893fff36a5b2f432ec6e16ebc2e3c2f30dc2dfa5",
+      "name": {
+        "en": "Shaft Legacy",
+        "ru": "Шафт LC"
+      },
+      "description": {
+        "en": "Oh, what an eagle-eyed sniper! In a new brutal style of a fighter made of steel, the user of this skin will see increased kills and definitely increased jealousy!",
+        "ru": "Ох уж этот снайпер с орлиным зрением! В новом брутальном образе бойца из стали он поразит ещё больше целей. Осторожно: вызывает зависть у противников!"
+      },
+      "price": 2000,
+      "cite": {
+        "list": "TL\\configs\\turrets.json skins[lc] (Shaft Legacy); owner request of 2026-10-06 (the 'official' skins of the TL folder); the skin is not on the Aug 2019 wiki page",
+        "texts": "TL\\configs\\turrets.json:4090-4091 (shaft / lc)",
+        "price": "ASSUMPTION A-SK-2: TankiVerse does not sell this skin; the price of its type (Legacy 2 000)",
+        "uv": "178/178 base triangles found with the same UVs in TL models/turret_shaft_lc/object.3ds (server/tools/garage/skin_uv_fit.js, 2026-10-06)"
+      }
+    }
+  ]
+}

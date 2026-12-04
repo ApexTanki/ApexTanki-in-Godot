@@ -20,12 +20,18 @@ docs/superpowers/
 *.db
 *.sqlite
 *.sqlite3
+*.db-shm
+*.db-wal
+appsettings.Production.json
 *.log
 *.tmp
 *.bak
 
 # Build output and export settings (they hold local paths)
 build/
+bin/
+bin-ci/
+obj/
 export_presets.cfg
 export_credentials.cfg
 *.pck

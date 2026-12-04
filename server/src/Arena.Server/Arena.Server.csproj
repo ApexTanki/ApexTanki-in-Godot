@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Arena.Server</RootNamespace>
+    <UserSecretsId>arena-server</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.0" />
+    <!-- 10.0.12 pulls SQLitePCLRaw 2.1.12+; 10.0.0 pulled 2.1.11, whose native SQLite 3.49.1 is flagged NU1903 (GHSA-2m69-gcr7-jv3q). -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Arena.Contracts\Arena.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Shop\catalog.json" />
+    <!-- The bots' weapon and hull roles (BotKnowledge); compiled in. -->
+    <Content Remove="Bots\Knowledge\bot_knowledge.json" />
+    <EmbeddedResource Include="Bots\Knowledge\bot_knowledge.json" />
+    <!-- The maps: one XML file each, straight from server/maps (no copy: the client reads the very same files from disk, so the two
+         cannot drift), parsed once by Maps/MapRegistry (docs/MAP_XML.md). The sidecar pictures beside them (map_x.jpg / map_x.png)
+         are embedded too: their presence is a map's preview. A tree with no server/maps builds with no maps and
+         MapRegistry.Embedded is empty. -->
+    <EmbeddedResource Include="..\..\maps\**\*.xml" LogicalName="maps/%(RecursiveDir)%(Filename)%(Extension)" Condition="Exists('..\..\maps')" />
+    <EmbeddedResource Include="..\..\maps\**\*.jpg;..\..\maps\**\*.png" LogicalName="maps/%(RecursiveDir)%(Filename)%(Extension)" Condition="Exists('..\..\maps')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Arena.Server.Tests" />
+  </ItemGroup>
+
+</Project>

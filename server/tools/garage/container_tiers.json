@@ -1,0 +1,118 @@
+{
+ "format": "container-tiers-v1",
+ "source": "owner_container_lists.json (the owner's message of 2026-10-06), resolved by import_paints_folder.js",
+ "tiers": [
+  {
+   "name": "legendary",
+   "title": "Animated / Legendary",
+   "wireRarity": 4,
+   "weight": 4,
+   "price": 25000,
+   "paints": [
+    "flow",
+    "eternity",
+    "matrix",
+    "glow",
+    "lava",
+    "electra",
+    "red_suit",
+    "spinner",
+    "spark",
+    "zigzag",
+    "watercolor",
+    "northern_lights",
+    "target"
+   ]
+  },
+  {
+   "name": "epic_rare",
+   "title": "Epic & Rare",
+   "wireRarity": 3,
+   "weight": 16,
+   "price": 5000,
+   "paints": [
+    "dragon",
+    "zeus",
+    "inferno",
+    "taiga",
+    "lumberjack",
+    "atom",
+    "prodigi",
+    "picasso",
+    "clay",
+    "corrosion",
+    "rust",
+    "needle",
+    "nano",
+    "vertigo",
+    "galaxy",
+    "cherry",
+    "cedar",
+    "raccoon"
+   ]
+  },
+  {
+   "name": "uncommon",
+   "title": "Uncommon & Camo",
+   "wireRarity": 1,
+   "weight": 30,
+   "price": 1500,
+   "paints": [
+    "tiger",
+    "jaguar",
+    "python",
+    "safari",
+    "rhino",
+    "pixel",
+    "urban",
+    "digital",
+    "desert",
+    "guerrilla",
+    "flora",
+    "tundra",
+    "savanna",
+    "marine"
+   ]
+  },
+  {
+   "name": "common",
+   "title": "Common / Garage",
+   "wireRarity": 0,
+   "weight": 50,
+   "price": 400,
+   "paints": [
+    "metallic",
+    "lead",
+    "magma",
+    "alien",
+    "silver",
+    "mono_gold",
+    "bronze",
+    "white",
+    "black",
+    "red",
+    "green",
+    "blue",
+    "orange"
+   ]
+  }
+ ],
+ "notFound": [
+  "Spectre",
+  "Nebula",
+  "Proton",
+  "Galactic Code",
+  "Hypnosis",
+  "Pastel",
+  "Tsunami",
+  "Canyon",
+  "Deep Space",
+  "Firewall",
+  "Hokusai",
+  "Lozenge",
+  "Leopard",
+  "Mamba",
+  "Woodsman",
+  "Invalid"
+ ]
+}

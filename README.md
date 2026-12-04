@@ -1,6 +1,6 @@
 # ApexTanki in Godot
 
-A Tanki Online style tank game: Godot client (GDScript), version 1.1.3b.
+A Tanki Online style tank game: Godot client (GDScript) and game server (C#, ASP.NET Core), version 1.1.3b.
 
 ## Layout
 
@@ -8,18 +8,27 @@ A Tanki Online style tank game: Godot client (GDScript), version 1.1.3b.
 |---|---|
 | `client/game` | The Godot project (`project.godot`) |
 | `client/gamedata` | Tank models, weapons, prop libraries, sounds and textures the project reads |
-| `server/maps` | Map XML files and previews |
+| `server/src` | The game server (`server/Arena.sln`) |
+| `server/maps` | Map XML files and previews, built into the server |
+| `server/tests` | Server tests |
+| `server/tools` | Scripts and data the garage catalogue is generated from |
+| `server/deploy` | Linux deployment scripts |
 
-Keep the three folders where they are: the project reads the data through relative paths.
+Keep the folders where they are: the client and the server find each other's files through relative paths.
 
-## Opening the project
+## Running the game
 
-1. Install Godot 4.7.2 (standard build).
-2. Open `client/game/project.godot` and let the editor import the assets.
-3. Playing online needs a compatible game server, which is not part of this repository. The client looks for it at
-   `http://127.0.0.1:5000` (`[game]` section of `project.godot`).
+1. Install the .NET 10 SDK and Godot 4.7.2 (standard build).
+2. Start the server: run `server/run_server.cmd` (or `dotnet run --project src/Arena.Server` inside `server`). It
+   listens on `http://127.0.0.1:5000` and creates its database and signing key on the first start.
+3. Open `client/game/project.godot`, let the editor import the assets, and run the project.
 
-The launcher, the server source code, developer tools and export presets are not included.
+Bots need the server to find Godot: put `Godot_v4.7.2-stable_win64_console.exe` on the `PATH`, or set
+`Bots:GodotExecutable` (see `server/README.md`). Before opening the server to other people, read its settings for a
+public server: a `Jwt:Secret` of your own, and `Chat:OpenDevCommands` set to `false`.
+
+The launcher, design documents, client developer tools and export presets are not included. `server/README.md` refers
+to some of them.
 
 ## Assets and licences
 

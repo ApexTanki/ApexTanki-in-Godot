@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- The gate builds with -p:BaseOutputPath=bin-ci\ and a normal build uses bin\: the SDK excludes only the CURRENT
+         output folder from the default items, so each build took the other tree's *.json as Content and copied it into
+         its own output, nesting deeper with every alternate build. Both trees (and obj) are never project items. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;bin-ci/**;obj/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>
