@@ -1,0 +1,79 @@
+{
+    "lighting": {
+        "supportedThemes": [
+            "newyear",
+            "iran_winter_night",
+            "iran_night",
+            "summer_night_hills",
+            "summer_night_mountains_1",
+            "summer_night_mountains_2",
+            "summer_night_urban",
+            "summer_night_rio"
+        ],
+        "hwColorAdjust": {
+            "redMultiplier": 2,
+            "greenMultiplier": 2,
+            "blueMultiplier": 2,
+            "alphaMultiplier": 1,
+            "redOffset": 60,
+            "greenOffset": 10,
+            "blueOffset": 20,
+            "alphaOffset": 0
+        },
+        "bonusLightIntensity": 1
+    },
+    "medkit": {
+        "light": {
+            "color": "0x44BB44",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 30000
+    },
+    "armor": {
+        "light": {
+            "color": "0xD2B48C",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 30000
+    },
+    "damage": {
+        "light": {
+            "color": "0xDD4444",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 30000
+    },
+    "nitro": {
+        "light": {
+            "color": "0xFFFF00",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 30000
+    },
+    "crystal": {
+        "light": {
+            "color": "0x42AAFF",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 900000
+    },
+    "gold": {
+        "light": {
+            "color": "0xFFFFFF",
+            "intensity": 1,
+            "attenuationBegin": 50,
+            "attenuationEnd": 500
+        },
+        "lifeTimeMs": 30000000
+    }
+}

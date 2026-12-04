@@ -1,0 +1,4131 @@
+{
+	"$schema": "https://protankionline.github.io/protlvk/data/colormaps-schema.json",
+	"defaultColormap": {
+		"id": "green"
+	},
+	"data": [
+		{
+			"id": "green",
+			"file": "Green.jpg",
+			"resistances": []
+		},
+		{
+			"id": "red",
+			"file": "Red.jpg",
+			"resistances": []
+		},
+		{
+			"id": "blue",
+			"file": "Blue.jpg",
+			"resistances": []
+		},
+		{
+			"id": "black",
+			"file": "Black.jpg",
+			"resistances": []
+		},
+		{
+			"id": "white",
+			"file": "White.jpg",
+			"resistances": []
+		},
+		{
+			"id": "orange",
+			"file": "Orange.jpg",
+			"resistances": []
+		},
+		{
+			"id": "flora",
+			"file": "Flora.jpg",
+			"resistances": [
+				{
+					"weapon": "smoky",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "marine",
+			"file": "Marine.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "swamp",
+			"file": "Swamp.jpg",
+			"resistances": [
+				{
+					"weapon": "twins",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "forester",
+			"file": "Forester.jpg",
+			"resistances": [
+				{
+					"weapon": "railgun",
+					"value": 12
+				}
+			]
+		},
+		{
+			"id": "magma",
+			"file": "Magma.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 12
+				}
+			]
+		},
+		{
+			"id": "safari",
+			"file": "Safari.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "invader",
+			"file": "Invader.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "metallic",
+			"file": "Metallic.jpg",
+			"resistances": [
+				{
+					"weapon": "thunder",
+					"value": 18
+				}
+			]
+		},
+		{
+			"id": "lava",
+			"file": "Lava.jpg",
+			"resistances": [
+				{
+					"weapon": "thunder",
+					"value": 18
+				}
+			]
+		},
+		{
+			"id": "dragon",
+			"file": "Dragon.jpg",
+			"resistances": [
+				{
+					"weapon": "ricochet",
+					"value": 22
+				}
+			]
+		},
+		{
+			"id": "lead",
+			"file": "Lead.jpg",
+			"resistances": [
+				{
+					"weapon": "shaft",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "mary",
+			"file": "Mary.jpg",
+			"resistances": [
+				{
+					"weapon": "freeze",
+					"value": 15
+				},
+				{
+					"weapon": "twins",
+					"value": 8
+				},
+				{
+					"weapon": "smoky",
+					"value": 8
+				}
+			]
+		},
+		{
+			"id": "storm",
+			"file": "Storm.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 17
+				},
+				{
+					"weapon": "freeze",
+					"value": 7
+				},
+				{
+					"weapon": "shotgun",
+					"value": 6
+				}
+			]
+		},
+		{
+			"id": "roger",
+			"file": "Roger.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 8
+				},
+				{
+					"weapon": "twins",
+					"value": 16
+				},
+				{
+					"weapon": "shotgun",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "fracture",
+			"file": "Fracture.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 10
+				},
+				{
+					"weapon": "smoky",
+					"value": 8
+				},
+				{
+					"weapon": "railgun",
+					"value": 16
+				}
+			]
+		},
+		{
+			"id": "vortex",
+			"file": "Vortex.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 13
+				},
+				{
+					"weapon": "ricochet",
+					"value": 13
+				},
+				{
+					"weapon": "thunder",
+					"value": 8
+				}
+			]
+		},
+		{
+			"id": "chainmail",
+			"file": "Chainmail.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 22
+				},
+				{
+					"weapon": "isida",
+					"value": 11
+				},
+				{
+					"weapon": "railgun",
+					"value": 5
+				}
+			]
+		},
+		{
+			"id": "corrosion",
+			"file": "Corrosion.jpg",
+			"resistances": [
+				{
+					"weapon": "railgun",
+					"value": 10
+				},
+				{
+					"weapon": "thunder",
+					"value": 15
+				},
+				{
+					"weapon": "shaft",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "tundra",
+			"file": "Tundra.jpg",
+			"resistances": [
+				{
+					"weapon": "smoky",
+					"value": 11
+				},
+				{
+					"weapon": "railgun",
+					"value": 27
+				}
+			]
+		},
+		{
+			"id": "alien",
+			"file": "Alien.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 25
+				},
+				{
+					"weapon": "freeze",
+					"value": 9
+				},
+				{
+					"weapon": "thunder",
+					"value": 9
+				}
+			]
+		},
+		{
+			"id": "swash",
+			"file": "Swash.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 10
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 18
+				},
+				{
+					"weapon": "twins",
+					"value": 11
+				},
+				{
+					"weapon": "smoky",
+					"value": 5
+				}
+			]
+		},
+		{
+			"id": "pixel",
+			"file": "Pixel.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 30
+				},
+				{
+					"weapon": "smoky",
+					"value": 16
+				}
+			]
+		},
+		{
+			"id": "guerrilla",
+			"file": "Guerrilla.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 12
+				},
+				{
+					"weapon": "machinegun",
+					"value": 26
+				},
+				{
+					"weapon": "shaft",
+					"value": 8
+				}
+			]
+		},
+		{
+			"id": "cedar",
+			"file": "Cedar.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 8
+				},
+				{
+					"weapon": "thunder",
+					"value": 30
+				},
+				{
+					"weapon": "smoky",
+					"value": 8
+				}
+			]
+		},
+		{
+			"id": "in_love",
+			"file": "In-Love.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 13
+				},
+				{
+					"weapon": "freeze",
+					"value": 24
+				},
+				{
+					"weapon": "ricochet",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "desert",
+			"file": "Desert.jpg",
+			"resistances": [
+				{
+					"weapon": "twins",
+					"value": 8
+				},
+				{
+					"weapon": "ricochet",
+					"value": 26
+				},
+				{
+					"weapon": "smoky",
+					"value": 8
+				},
+				{
+					"weapon": "shotgun",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "dirty",
+			"file": "Dirty.jpg",
+			"resistances": [
+				{
+					"weapon": "railgun",
+					"value": 24
+				},
+				{
+					"weapon": "shaft",
+					"value": 32
+				}
+			]
+		},
+		{
+			"id": "jaguar",
+			"file": "Jaguar.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 17
+				},
+				{
+					"weapon": "freeze",
+					"value": 30
+				},
+				{
+					"weapon": "thunder",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "savanna",
+			"file": "Savanna.jpg",
+			"resistances": [
+				{
+					"weapon": "ricochet",
+					"value": 15
+				},
+				{
+					"weapon": "smoky",
+					"value": 30
+				},
+				{
+					"weapon": "railgun",
+					"value": 16
+				}
+			]
+		},
+		{
+			"id": "loam",
+			"file": "Loam.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 30
+				},
+				{
+					"weapon": "freeze",
+					"value": 11
+				},
+				{
+					"weapon": "ricochet",
+					"value": 11
+				},
+				{
+					"weapon": "thunder",
+					"value": 11
+				}
+			]
+		},
+		{
+			"id": "sakura",
+			"file": "Sakura.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 25
+				},
+				{
+					"weapon": "machinegun",
+					"value": 12
+				},
+				{
+					"weapon": "isida",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "urban",
+			"file": "Urban.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 15
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 10
+				},
+				{
+					"weapon": "twins",
+					"value": 32
+				},
+				{
+					"weapon": "railgun",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "atom",
+			"file": "Atom.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 33
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 18
+				},
+				{
+					"weapon": "freeze",
+					"value": 11
+				},
+				{
+					"weapon": "twins",
+					"value": 11
+				}
+			]
+		},
+		{
+			"id": "digital",
+			"file": "Digital.jpg",
+			"resistances": [
+				{
+					"weapon": "smoky",
+					"value": 24
+				},
+				{
+					"weapon": "railgun",
+					"value": 35
+				},
+				{
+					"weapon": "shaft",
+					"value": 14
+				}
+			]
+		},
+		{
+			"id": "hohloma",
+			"file": "Hohloma.jpg",
+			"resistances": [
+				{
+					"weapon": "freeze",
+					"value": 22
+				},
+				{
+					"weapon": "ricochet",
+					"value": 30
+				},
+				{
+					"weapon": "smoky",
+					"value": 22
+				}
+			]
+		},
+		{
+			"id": "rhino",
+			"file": "Rhino.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 30
+				},
+				{
+					"weapon": "machinegun",
+					"value": 30
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 18
+				}
+			]
+		},
+		{
+			"id": "electra",
+			"file": "Electra.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 38
+				},
+				{
+					"weapon": "twins",
+					"value": 20
+				},
+				{
+					"weapon": "smoky",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "cherry",
+			"file": "Cherry.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 22
+				},
+				{
+					"weapon": "twins",
+					"value": 34
+				},
+				{
+					"weapon": "thunder",
+					"value": 28
+				}
+			]
+		},
+		{
+			"id": "blacksmith",
+			"file": "Blacksmith.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 40
+				},
+				{
+					"weapon": "railgun",
+					"value": 18
+				},
+				{
+					"weapon": "shaft",
+					"value": 26
+				}
+			]
+		},
+		{
+			"id": "rustle",
+			"file": "Rustle.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 15
+				},
+				{
+					"weapon": "freeze",
+					"value": 30
+				},
+				{
+					"weapon": "thunder",
+					"value": 40
+				}
+			]
+		},
+		{
+			"id": "python",
+			"file": "Python.jpg",
+			"resistances": [
+				{
+					"weapon": "freeze",
+					"value": 44
+				},
+				{
+					"weapon": "shaft",
+					"value": 40
+				}
+			]
+		},
+		{
+			"id": "sandstone",
+			"file": "Sandstone.jpg",
+			"resistances": [
+				{
+					"weapon": "twins",
+					"value": 12
+				},
+				{
+					"weapon": "thunder",
+					"value": 22
+				},
+				{
+					"weapon": "railgun",
+					"value": 34
+				},
+				{
+					"weapon": "shaft",
+					"value": 22
+				}
+			]
+		},
+		{
+			"id": "spark",
+			"file": "Spark.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 30
+				},
+				{
+					"weapon": "freeze",
+					"value": 18
+				},
+				{
+					"weapon": "ricochet",
+					"value": 42
+				}
+			]
+		},
+		{
+			"id": "winter",
+			"file": "Winter.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 12
+				},
+				{
+					"weapon": "thunder",
+					"value": 26
+				},
+				{
+					"weapon": "railgun",
+					"value": 12
+				},
+				{
+					"weapon": "shaft",
+					"value": 45
+				}
+			]
+		},
+		{
+			"id": "needle",
+			"file": "Needle.jpg",
+			"resistances": [
+				{
+					"weapon": "ricochet",
+					"value": 22
+				},
+				{
+					"weapon": "smoky",
+					"value": 50
+				},
+				{
+					"weapon": "shaft",
+					"value": 28
+				}
+			]
+		},
+		{
+			"id": "zeus",
+			"file": "Zeus.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 50
+				},
+				{
+					"weapon": "freeze",
+					"value": 25
+				},
+				{
+					"weapon": "smoky",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "hive",
+			"file": "Hive.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 42
+				},
+				{
+					"weapon": "freeze",
+					"value": 26
+				},
+				{
+					"weapon": "ricochet",
+					"value": 32
+				}
+			]
+		},
+		{
+			"id": "rock",
+			"file": "Rock.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 28
+				},
+				{
+					"weapon": "freeze",
+					"value": 12
+				},
+				{
+					"weapon": "twins",
+					"value": 50
+				},
+				{
+					"weapon": "shotgun",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "mars",
+			"file": "Mars.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 50
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 30
+				},
+				{
+					"weapon": "isida",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "prodigi",
+			"file": "Prodigi.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 7
+				},
+				{
+					"weapon": "thunder",
+					"value": 23
+				},
+				{
+					"weapon": "railgun",
+					"value": 50
+				},
+				{
+					"weapon": "shaft",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "graffiti",
+			"file": "Graffiti.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 50
+				},
+				{
+					"weapon": "twins",
+					"value": 25
+				},
+				{
+					"weapon": "shaft",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "irbis",
+			"file": "Irbis.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 50
+				},
+				{
+					"weapon": "freeze",
+					"value": 27
+				},
+				{
+					"weapon": "ricochet",
+					"value": 23
+				}
+			]
+		},
+		{
+			"id": "mirage",
+			"file": "Mirage.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 35
+				},
+				{
+					"weapon": "smoky",
+					"value": 22
+				},
+				{
+					"weapon": "thunder",
+					"value": 20
+				},
+				{
+					"weapon": "machinegun",
+					"value": 23
+				}
+			]
+		},
+		{
+			"id": "emerald",
+			"file": "Emerald.jpg",
+			"resistances": [
+				{
+					"weapon": "twins",
+					"value": 35
+				},
+				{
+					"weapon": "thunder",
+					"value": 50
+				},
+				{
+					"weapon": "railgun",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "inferno",
+			"file": "Inferno.jpg",
+			"resistances": [
+				{
+					"weapon": "flamethrower",
+					"value": 36
+				},
+				{
+					"weapon": "freeze",
+					"value": 50
+				},
+				{
+					"weapon": "twins",
+					"value": 14
+				}
+			]
+		},
+		{
+			"id": "nano",
+			"file": "Nano.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 35
+				},
+				{
+					"weapon": "ricochet",
+					"value": 32
+				},
+				{
+					"weapon": "smoky",
+					"value": 22
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 11
+				}
+			]
+		},
+		{
+			"id": "raccoon",
+			"file": "Raccoon.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 33
+				},
+				{
+					"weapon": "machinegun",
+					"value": 27
+				},
+				{
+					"weapon": "isida",
+					"value": 19
+				},
+				{
+					"weapon": "railgun",
+					"value": 21
+				}
+			]
+		},
+		{
+			"id": "clay",
+			"file": "Clay.jpg",
+			"resistances": [
+				{
+					"weapon": "ricochet",
+					"value": 50
+				},
+				{
+					"weapon": "thunder",
+					"value": 20
+				},
+				{
+					"weapon": "railgun",
+					"value": 30
+				}
+			]
+		},
+		{
+			"id": "taiga",
+			"file": "Taiga.jpg",
+			"resistances": [
+				{
+					"weapon": "isida",
+					"value": 35
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 24
+				},
+				{
+					"weapon": "twins",
+					"value": 17
+				},
+				{
+					"weapon": "ricochet",
+					"value": 24
+				}
+			]
+		},
+		{
+			"id": "tiger",
+			"file": "Tiger.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 47
+				},
+				{
+					"weapon": "smoky",
+					"value": 35
+				},
+				{
+					"weapon": "railgun",
+					"value": 18
+				}
+			]
+		},
+		{
+			"id": "jade",
+			"file": "Jade.jpg",
+			"resistances": [
+				{
+					"weapon": "thunder",
+					"value": 11
+				},
+				{
+					"weapon": "smoky",
+					"value": 24
+				},
+				{
+					"weapon": "shaft",
+					"value": 50
+				},
+				{
+					"weapon": "shotgun",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "picasso",
+			"file": "Picasso.jpg",
+			"resistances": [
+				{
+					"weapon": "freeze",
+					"value": 20
+				},
+				{
+					"weapon": "thunder",
+					"value": 20
+				},
+				{
+					"weapon": "railgun",
+					"value": 27
+				},
+				{
+					"weapon": "shaft",
+					"value": 33
+				}
+			]
+		},
+		{
+			"id": "lumberjack",
+			"file": "Lumberjack.jpg",
+			"resistances": [
+				{
+					"weapon": "machinegun",
+					"value": 10
+				},
+				{
+					"weapon": "isida",
+					"value": 30
+				},
+				{
+					"weapon": "flamethrower",
+					"value": 30
+				},
+				{
+					"weapon": "freeze",
+					"value": 30
+				}
+			]
+		},
+		{
+			"id": "africa",
+			"file": "Africa.jpg",
+			"resistances": [
+				{
+					"weapon": "shotgun",
+					"value": 20
+				},
+				{
+					"weapon": "machinegun",
+					"value": 30
+				},
+				{
+					"weapon": "twins",
+					"value": 25
+				},
+				{
+					"weapon": "thunder",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "dead",
+			"file": "special/Dead.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_wales",
+			"file": "football/Football_wales.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_korea",
+			"file": "football/Football_korea.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_america",
+			"file": "football/Football_america.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_iran",
+			"file": "football/Football_iran.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_australia",
+			"file": "football/Football_australia.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_netherlands",
+			"file": "football/Football_netherlands.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_saudi",
+			"file": "football/Football_saudi.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_germany",
+			"file": "football/Football_germany.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_senegal",
+			"file": "football/Football_senegal.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_belgium",
+			"file": "football/Football_belgium.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_uruguay",
+			"file": "football/Football_uruguay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_mexico",
+			"file": "football/Football_mexico.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_brazil",
+			"file": "football/Football_brazil.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_argentina",
+			"file": "football/Football_argentina.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_england",
+			"file": "football/Football_england.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_spain",
+			"file": "football/Football_spain.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_croatia",
+			"file": "football/Football_croatia.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_qatar",
+			"file": "football/Football_qatar.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_canada",
+			"file": "football/Football_canada.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_cameroon",
+			"file": "football/Football_cameroon.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_poland",
+			"file": "football/Football_poland.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_denmark",
+			"file": "football/Football_denmark.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_ecuador",
+			"file": "football/Football_ecuador.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_tunisia",
+			"file": "football/Football_tunisia.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_morocco",
+			"file": "football/Football_morocco.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_ghana",
+			"file": "football/Football_ghana.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_serbia",
+			"file": "football/Football_serbia.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_costarica",
+			"file": "football/Football_costarica.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_portugal",
+			"file": "football/Football_portugal.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_france",
+			"file": "football/Football_france.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_switzerland",
+			"file": "football/Football_switzerland.jpg",
+			"resistances": []
+		},
+		{
+			"id": "football_japan",
+			"file": "football/Football_japan.jpg",
+			"resistances": []
+		},
+		{
+			"id": "frost",
+			"file": "special/Frost.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "moonwalker",
+			"file": "special/Moonwalker.jpg",
+			"resistances": [
+				{
+					"weapon": "ricochet",
+					"value": 22
+				}
+			]
+		},
+		{
+			"id": "eternity",
+			"file": "special/Eternity.jpg",
+			"resistances": []
+		},
+		{
+			"id": "soulstrife",
+			"file": "special/Soulstrife.jpg",
+			"resistances": []
+		},
+		{
+			"id": "chinadragon",
+			"file": "special/Chinadragon.jpg",
+			"resistances": []
+		},
+		{
+			"id": "arachnid",
+			"file": "special/Arachnid.jpg",
+			"resistances": []
+		},
+		{
+			"id": "smiley",
+			"file": "special/Smiley.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 1
+				}
+			]
+		},
+		{
+			"id": "acid",
+			"file": "special/Acid.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "gladiator",
+			"file": "special/Gladiator.jpg",
+			"resistances": []
+		},
+		{
+			"id": "impulse",
+			"file": "special/Impulse.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "veteran",
+			"file": "special/Veteran.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "star",
+			"file": "special/Star.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "glide",
+			"file": "special/Glide.jpg",
+			"resistances": []
+		},
+		{
+			"id": "parkour_master_2022",
+			"file": "special/Master_of_Parkour_22.jpg",
+			"resistances": [
+				{
+					"weapon": "mine",
+					"value": 30
+				},
+				{
+					"weapon": "railgun",
+					"value": 30
+				}
+			]
+		},
+		{
+			"id": "parkour_master_2023",
+			"file": "special/Master_of_Parkour_23.jpg",
+			"resistances": [
+				{
+					"weapon": "mine",
+					"value": 30
+				},
+				{
+					"weapon": "thunder",
+					"value": 25
+				},
+				{
+					"weapon": "shotgun",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "parkour_master_2024",
+			"file": "special/Master_of_Parkour_24.jpg",
+			"resistances": [
+				{
+					"weapon": "mine",
+					"value": 40
+				},
+				{
+					"weapon": "shotgun",
+					"value": 30
+				},
+				{
+					"weapon": "railgun",
+					"value": 20
+				},
+				{
+					"weapon": "thunder",
+					"value": 10
+				}
+			]
+		},
+		{
+			"id": "tracer",
+			"file": "special/Tracer.jpg",
+			"resistances": []
+		},
+		{
+			"id": "flame",
+			"file": "special/Flame.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "alligator",
+			"file": "special/Alligator.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "microchip",
+			"file": "special/Microchip.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "engineer",
+			"file": "special/Engineer.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "helios",
+			"file": "special/Helios.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "spectator",
+			"file": "special/Spectator.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "neon",
+			"file": "special/Neon.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "wiki",
+			"file": "special/Wiki.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "aramid",
+			"file": "special/Aramid.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "helper",
+			"file": "special/Helper.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 20
+				}
+			]
+		},
+		{
+			"id": "best_helper_2022",
+			"file": "special/Best_helper_2022.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "best_helper_2024",
+			"file": "special/Best_helper_2024.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 25
+				}
+			]
+		},
+		{
+			"id": "youtuber",
+			"file": "special/Youtuber.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "storm_game",
+			"file": "special/Storm_game.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "game_2024",
+			"file": "special/Game_2024.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "game_2025",
+			"file": "special/Game_2025.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "devil",
+			"file": "special/Devil.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 85
+				}
+			]
+		},
+		{
+			"id": "premium",
+			"file": "special/Premium.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "premium_newyear",
+			"file": "special/Premium_NewYear.jpg",
+			"resistances": [
+				{
+					"weapon": "all",
+					"value": 15
+				}
+			]
+		},
+		{
+			"id": "holiday",
+			"file": "holiday/Absent.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_halloween",
+			"file": "holiday/Halloween_RedBlack.png",
+			"resistances": []
+		},
+		{
+			"id": "holiday_1",
+			"file": "holiday/21_12_NewYear.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_2",
+			"file": "holiday/22_02_ValentinesDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_3",
+			"file": "holiday/22_02_DefenderOftheFatherlandDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_4",
+			"file": "holiday/22_04_AprilFoolsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_5",
+			"file": "holiday/22_04_CosmonauticsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_6",
+			"file": "holiday/22_04_EasterDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_7",
+			"file": "holiday/22_05_VictoryDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_8",
+			"file": "holiday/22_07_Birthday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_9",
+			"file": "holiday/22_08_RailwayWorkersDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_10",
+			"file": "holiday/22_09_TankersDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_11",
+			"file": "holiday/22_10_Halloween.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_12",
+			"file": "holiday/22_11_BlackFriday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_13",
+			"file": "holiday/22_12_NewYear.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_14",
+			"file": "holiday/23_02_ValentinesDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_15",
+			"file": "holiday/23_03_WomensDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_16",
+			"file": "holiday/23_04_AprilFoolsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_17",
+			"file": "holiday/23_04_CosmonauticsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_18",
+			"file": "holiday/23_04_EasterDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_19",
+			"file": "holiday/23_05_MayDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_20",
+			"file": "holiday/23_07_Birthday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_21",
+			"file": "holiday/23_09_TankersDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_22",
+			"file": "holiday/23_10_Halloween.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_23",
+			"file": "holiday/23_11_BlackFriday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_24",
+			"file": "holiday/23_12_NewYear.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_25",
+			"file": "holiday/24_02_ValentinesDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_26",
+			"file": "holiday/24_03_WomensDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_27",
+			"file": "holiday/24_04_AprilFoolsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_28",
+			"file": "holiday/24_04_CosmonauticsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_29",
+			"file": "holiday/24_05_EasterDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_30",
+			"file": "holiday/24_06_BeginningOfSummer.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_31",
+			"file": "holiday/24_07_Birthday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_32",
+			"file": "holiday/24_08_BeerDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_33",
+			"file": "holiday/24_09_TankersDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_34",
+			"file": "holiday/24_10_Halloween.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_35",
+			"file": "holiday/24_11_BlackFriday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_36",
+			"file": "holiday/24_12_NewYear.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_37",
+			"file": "holiday/25_02_ValentinesDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_38",
+			"file": "holiday/25_04_AprilFoolsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_39",
+			"file": "holiday/25_04_CosmonauticsDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_40",
+			"file": "holiday/25_05_MayDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_41",
+			"file": "holiday/25_06_BeginningOfSummer.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_42",
+			"file": "holiday/25_07_Birthday.jpg",
+			"resistances": []
+		},
+		{
+			"id": "holiday_43",
+			"file": "holiday/25_08_BeerDay.jpg",
+			"resistances": []
+		},
+		{
+			"id": "flow",
+			"file": "special/Flow.jpg",
+			"resistances": [
+				{
+					"weapon": "rocketlauncher",
+					"value": 17
+				}
+			],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 16
+			}
+		},
+		{
+			"id": "claude",
+			"file": "special/Claude.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 15,
+				"numFrames": 120
+			}
+		},
+		{
+			"id": "bloodshard",
+			"file": "special/Bloodshard.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "infernal_silk",
+			"file": "special/Infernal_Silk.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "ember_synapse",
+			"file": "special/Ember_Synapse.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "neon_mosaic",
+			"file": "special/Neon_Mosaic.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "phantom_static",
+			"file": "special/Phantom_Static.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "silver_dune",
+			"file": "special/Silver_Dune.jpg",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "premium_account",
+			"file": "special/Premium.jpg",
+			"resistances": []
+		},
+		{
+			"id": "user_1",
+			"file": "user/1.jpg",
+			"resistances": []
+		},
+		{
+			"id": "user_2",
+			"file": "user/2.jpg",
+			"resistances": []
+		},
+		{
+			"id": "user_3",
+			"file": "user/3.jpg",
+			"resistances": []
+		},
+		{
+			"id": "mono_apple",
+			"file": "tlvk/mono_apple.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_aquamarine",
+			"file": "tlvk/mono_aquamarine.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_azure",
+			"file": "tlvk/mono_azure.png",
+			"resistances": []
+		},
+		{
+			"id": "calm",
+			"file": "tlvk/calm.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_coral",
+			"file": "tlvk/mono_coral.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_fuchsia",
+			"file": "tlvk/mono_fuchsia.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_gold",
+			"file": "tlvk/mono_gold.png",
+			"resistances": []
+		},
+		{
+			"id": "maroon",
+			"file": "tlvk/maroon.jpg",
+			"resistances": []
+		},
+		{
+			"id": "mustard",
+			"file": "tlvk/mustard.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_violet",
+			"file": "tlvk/mono_violet.png",
+			"resistances": []
+		},
+		{
+			"id": "mono_yellow",
+			"file": "tlvk/mono_yellow.png",
+			"resistances": []
+		},
+		{
+			"id": "confetti",
+			"file": "tlvk/confetti.jpg",
+			"resistances": []
+		},
+		{
+			"id": "grasslands",
+			"file": "tlvk/grasslands.jpg",
+			"resistances": []
+		},
+		{
+			"id": "moss",
+			"file": "tlvk/moss.jpg",
+			"resistances": []
+		},
+		{
+			"id": "red_urban",
+			"file": "tlvk/red_urban.jpg",
+			"resistances": []
+		},
+		{
+			"id": "carbon_classic",
+			"file": "tlvk/carbon_classic.jpg",
+			"resistances": []
+		},
+		{
+			"id": "disco",
+			"file": "tlvk/disco.jpg",
+			"resistances": []
+		},
+		{
+			"id": "first_love",
+			"file": "tlvk/first_love.jpg",
+			"resistances": []
+		},
+		{
+			"id": "harlequin",
+			"file": "tlvk/harlequin.jpg",
+			"resistances": []
+		},
+		{
+			"id": "jeans",
+			"file": "tlvk/jeans.jpg",
+			"resistances": []
+		},
+		{
+			"id": "kaleidoscope",
+			"file": "tlvk/kaleidoscope.jpg",
+			"resistances": []
+		},
+		{
+			"id": "night",
+			"file": "tlvk/night.jpg",
+			"resistances": []
+		},
+		{
+			"id": "pixel_heart",
+			"file": "tlvk/pixel_heart.jpg",
+			"resistances": []
+		},
+		{
+			"id": "sahara",
+			"file": "tlvk/sahara.jpg",
+			"resistances": []
+		},
+		{
+			"id": "soft_flowers",
+			"file": "tlvk/soft_flowers.jpg",
+			"resistances": []
+		},
+		{
+			"id": "space",
+			"file": "tlvk/space.jpg",
+			"resistances": []
+		},
+		{
+			"id": "sweater",
+			"file": "tlvk/sweater.jpg",
+			"resistances": []
+		},
+		{
+			"id": "abstract_lines",
+			"file": "tlvk/abstract_lines.jpg",
+			"resistances": []
+		},
+		{
+			"id": "all_you_need_is",
+			"file": "tlvk/all_you_need_is.jpg",
+			"resistances": []
+		},
+		{
+			"id": "amber",
+			"file": "tlvk/amber.jpg",
+			"resistances": []
+		},
+		{
+			"id": "azure",
+			"file": "tlvk/azure.jpg",
+			"resistances": []
+		},
+		{
+			"id": "barber_shop",
+			"file": "tlvk/barber_shop.jpg",
+			"resistances": []
+		},
+		{
+			"id": "blue_square",
+			"file": "tlvk/blue_square.jpg",
+			"resistances": []
+		},
+		{
+			"id": "breeze",
+			"file": "tlvk/breeze.jpg",
+			"resistances": []
+		},
+		{
+			"id": "chill_bro",
+			"file": "tlvk/chill_bro.jpg",
+			"resistances": []
+		},
+		{
+			"id": "condensed_milk",
+			"file": "tlvk/condensed_milk.jpg",
+			"resistances": []
+		},
+		{
+			"id": "domino",
+			"file": "tlvk/domino.jpg",
+			"resistances": []
+		},
+		{
+			"id": "drought",
+			"file": "tlvk/drought.jpg",
+			"resistances": []
+		},
+		{
+			"id": "e236",
+			"file": "tlvk/e236.jpg",
+			"resistances": []
+		},
+		{
+			"id": "feathers",
+			"file": "tlvk/feathers.jpg",
+			"resistances": []
+		},
+		{
+			"id": "fire_dragon",
+			"file": "tlvk/fire_dragon.jpg",
+			"resistances": []
+		},
+		{
+			"id": "glitch",
+			"file": "tlvk/glitch.jpg",
+			"resistances": []
+		},
+		{
+			"id": "golden_star",
+			"file": "tlvk/golden_star.jpg",
+			"resistances": []
+		},
+		{
+			"id": "gucciflage",
+			"file": "tlvk/gucciflage.jpg",
+			"resistances": []
+		},
+		{
+			"id": "hallucination",
+			"file": "tlvk/hallucination.jpg",
+			"resistances": []
+		},
+		{
+			"id": "hypercube",
+			"file": "tlvk/hypercube.jpg",
+			"resistances": []
+		},
+		{
+			"id": "kungur_ice_cave",
+			"file": "tlvk/kungur_ice_cave.jpg",
+			"resistances": []
+		},
+		{
+			"id": "lilac_petals",
+			"file": "tlvk/lilac_petals.jpg",
+			"resistances": []
+		},
+		{
+			"id": "lime",
+			"file": "tlvk/lime.jpg",
+			"resistances": []
+		},
+		{
+			"id": "liquid_metal",
+			"file": "tlvk/liquid_metal.jpg",
+			"resistances": []
+		},
+		{
+			"id": "lollipop",
+			"file": "tlvk/lollipop.jpg",
+			"resistances": []
+		},
+		{
+			"id": "lotus",
+			"file": "tlvk/lotus.jpg",
+			"resistances": []
+		},
+		{
+			"id": "lunar_soil",
+			"file": "tlvk/lunar_soil.jpg",
+			"resistances": []
+		},
+		{
+			"id": "megapolis",
+			"file": "tlvk/megapolis.jpg",
+			"resistances": []
+		},
+		{
+			"id": "mint",
+			"file": "tlvk/mint.jpg",
+			"resistances": []
+		},
+		{
+			"id": "monet",
+			"file": "tlvk/monet.jpg",
+			"resistances": []
+		},
+		{
+			"id": "neuron",
+			"file": "tlvk/neuron.jpg",
+			"resistances": []
+		},
+		{
+			"id": "new_year_gift",
+			"file": "tlvk/new_year_gift.jpg",
+			"resistances": []
+		},
+		{
+			"id": "paisley_flame",
+			"file": "tlvk/paisley_flame.jpg",
+			"resistances": []
+		},
+		{
+			"id": "paisley_ice",
+			"file": "tlvk/paisley_ice.jpg",
+			"resistances": []
+		},
+		{
+			"id": "pajamas",
+			"file": "tlvk/pajamas.jpg",
+			"resistances": []
+		},
+		{
+			"id": "peaks",
+			"file": "tlvk/peaks.jpg",
+			"resistances": []
+		},
+		{
+			"id": "phantom",
+			"file": "tlvk/phantom.jpg",
+			"resistances": []
+		},
+		{
+			"id": "play_doh",
+			"file": "tlvk/play_doh.jpg",
+			"resistances": []
+		},
+		{
+			"id": "pop_art",
+			"file": "tlvk/pop_art.jpg",
+			"resistances": []
+		},
+		{
+			"id": "potter",
+			"file": "tlvk/potter.jpg",
+			"resistances": []
+		},
+		{
+			"id": "pulsar",
+			"file": "tlvk/pulsar.jpg",
+			"resistances": []
+		},
+		{
+			"id": "red_suit",
+			"file": "tlvk/red_suit.jpg",
+			"resistances": []
+		},
+		{
+			"id": "retina",
+			"file": "tlvk/retina.jpg",
+			"resistances": []
+		},
+		{
+			"id": "ripple",
+			"file": "tlvk/ripple.jpg",
+			"resistances": []
+		},
+		{
+			"id": "rust",
+			"file": "tlvk/rust.jpg",
+			"resistances": []
+		},
+		{
+			"id": "scandinavia",
+			"file": "tlvk/scandinavia.jpg",
+			"resistances": []
+		},
+		{
+			"id": "secret_of_the_aliens",
+			"file": "tlvk/secret_of_the_aliens.jpg",
+			"resistances": []
+		},
+		{
+			"id": "sillicate",
+			"file": "tlvk/sillicate.jpg",
+			"resistances": []
+		},
+		{
+			"id": "snowflake",
+			"file": "tlvk/snowflake.jpg",
+			"resistances": []
+		},
+		{
+			"id": "spangles",
+			"file": "tlvk/spangles.jpg",
+			"resistances": []
+		},
+		{
+			"id": "stained_glass",
+			"file": "tlvk/stained_glass.jpg",
+			"resistances": []
+		},
+		{
+			"id": "steak",
+			"file": "tlvk/steak.jpg",
+			"resistances": []
+		},
+		{
+			"id": "strawberry",
+			"file": "tlvk/strawberry.jpg",
+			"resistances": []
+		},
+		{
+			"id": "sudoku",
+			"file": "tlvk/sudoku.jpg",
+			"resistances": []
+		},
+		{
+			"id": "sunset_camouflage",
+			"file": "tlvk/sunset_camouflage.jpg",
+			"resistances": []
+		},
+		{
+			"id": "thunderball",
+			"file": "tlvk/thunderball.jpg",
+			"resistances": []
+		},
+		{
+			"id": "vanadium",
+			"file": "tlvk/vanadium.jpg",
+			"resistances": []
+		},
+		{
+			"id": "watercolor",
+			"file": "tlvk/watercolor.jpg",
+			"resistances": []
+		},
+		{
+			"id": "zigzag",
+			"file": "tlvk/zigzag.jpg",
+			"resistances": []
+		},
+		{
+			"id": "zombie",
+			"file": "tlvk/zombie.jpg",
+			"resistances": []
+		},
+		{
+			"id": "adversity",
+			"file": "tlvk/adversity.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "alien_abduction",
+			"file": "tlvk/alien_abduction.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "alien_nebula",
+			"file": "tlvk/alien_nebula.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "alien_regeneration",
+			"file": "tlvk/alien_regeneration.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "alien_skin",
+			"file": "tlvk/alien_skin.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "alloy",
+			"file": "tlvk/alloy.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "atmospheric_conditions",
+			"file": "tlvk/atmospheric_conditions.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "badger_badger",
+			"file": "tlvk/badger_badger.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "beating_hearts",
+			"file": "tlvk/beating_hearts.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 8,
+				"numFrames": 6
+			}
+		},
+		{
+			"id": "beholder",
+			"file": "tlvk/beholder.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 12,
+				"numFrames": 48
+			}
+		},
+		{
+			"id": "black_sea",
+			"file": "tlvk/black_sea.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "blue_lilac",
+			"file": "tlvk/blue_lilac.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "bubble_gum",
+			"file": "tlvk/bubble_gum.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "bunny",
+			"file": "tlvk/bunny.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "burst_of_light",
+			"file": "tlvk/burst_of_light.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "busted",
+			"file": "tlvk/busted.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "campfire",
+			"file": "tlvk/campfire.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "carbon_stars",
+			"file": "tlvk/carbon_stars.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cathode_ray_tube",
+			"file": "tlvk/cathode_ray_tube.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "chemical_reaction",
+			"file": "tlvk/chemical_reaction.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "constellation",
+			"file": "tlvk/constellation.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cosmic_blast",
+			"file": "tlvk/cosmic_blast.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "craft_scissors",
+			"file": "tlvk/craft_scissors.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cucurbita_pepo",
+			"file": "tlvk/cucurbita_pepo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cyber_shuriken",
+			"file": "tlvk/cyber_shuriken.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cyberpunk",
+			"file": "tlvk/cyberpunk.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "cyborg",
+			"file": "tlvk/cyborg.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "diamond",
+			"file": "tlvk/diamond.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "digital_borealis",
+			"file": "tlvk/digital_borealis.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "disco_2_0",
+			"file": "tlvk/disco_2_0.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "drive",
+			"file": "tlvk/drive.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "ducks",
+			"file": "tlvk/ducks.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "earthling",
+			"file": "tlvk/earthling.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "electric_sheep",
+			"file": "tlvk/electric_sheep.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "electrohive",
+			"file": "tlvk/electrohive.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "eruption",
+			"file": "tlvk/eruption.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 15,
+				"numFrames": 60
+			}
+		},
+		{
+			"id": "fall_leaves",
+			"file": "tlvk/fall_leaves.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 22,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "fan",
+			"file": "tlvk/fan.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "far_north",
+			"file": "tlvk/far_north.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "fidget_toy",
+			"file": "tlvk/fidget_toy.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "fire_golem",
+			"file": "tlvk/fire_golem.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "first_kiss",
+			"file": "tlvk/first_kiss.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "flowing_metal",
+			"file": "tlvk/flowing_metal.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "flywheel",
+			"file": "tlvk/flywheel.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "fried_egg",
+			"file": "tlvk/fried_egg.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "frigid_coat",
+			"file": "tlvk/frigid_coat.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "funky_medicine",
+			"file": "tlvk/funky_medicine.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "galaxian_explosion",
+			"file": "tlvk/galaxian_explosion.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "gears",
+			"file": "tlvk/gears.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 24,
+				"numFrames": 20
+			}
+		},
+		{
+			"id": "ginga",
+			"file": "tlvk/ginga.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 32,
+				"frameHeight": 32,
+				"fps": 15,
+				"numFrames": 30
+			}
+		},
+		{
+			"id": "glam_croc",
+			"file": "tlvk/glam_croc.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "glow",
+			"file": "tlvk/glow.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "gold_alloy",
+			"file": "tlvk/gold_alloy.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "golden_gears",
+			"file": "tlvk/golden_gears.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "green_quads",
+			"file": "tlvk/green_quads.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "green_zircon",
+			"file": "tlvk/green_zircon.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "groovy_neon",
+			"file": "tlvk/groovy_neon.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "head_ripper",
+			"file": "tlvk/head_ripper.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "heart_of_steel",
+			"file": "tlvk/heart_of_steel.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "holiday_lights",
+			"file": "tlvk/holiday_lights.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 3,
+				"numFrames": 6
+			}
+		},
+		{
+			"id": "holo",
+			"file": "tlvk/holo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "honor",
+			"file": "tlvk/honor.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "ice_flurry",
+			"file": "tlvk/ice_flurry.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "integrated_circuit",
+			"file": "tlvk/integrated_circuit.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "jolly_season",
+			"file": "tlvk/jolly_season.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "kapuljat",
+			"file": "tlvk/kapuljat.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "katakana",
+			"file": "tlvk/katakana.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "lava_lamp",
+			"file": "tlvk/lava_lamp.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "leds",
+			"file": "tlvk/leds.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 16,
+				"numFrames": 32
+			}
+		},
+		{
+			"id": "liana",
+			"file": "tlvk/liana.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "light_organ",
+			"file": "tlvk/light_organ.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "lightning_storm",
+			"file": "tlvk/lightning_storm.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "living_armor",
+			"file": "tlvk/living_armor.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "lol",
+			"file": "tlvk/lol.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 30,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "loving_camo",
+			"file": "tlvk/loving_camo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "magic_circles",
+			"file": "tlvk/magic_circles.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "magnolia",
+			"file": "tlvk/magnolia.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 10,
+				"numFrames": 60
+			}
+		},
+		{
+			"id": "meteor_shower",
+			"file": "tlvk/meteor_shower.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "microbiology",
+			"file": "tlvk/microbiology.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "monochrome",
+			"file": "tlvk/monochrome.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 1,
+				"frameHeight": 1,
+				"fps": 30,
+				"numFrames": 1000
+			}
+		},
+		{
+			"id": "mosaic",
+			"file": "tlvk/mosaic.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 15,
+				"numFrames": 20
+			}
+		},
+		{
+			"id": "mount_fuji",
+			"file": "tlvk/mount_fuji.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "nanohud",
+			"file": "tlvk/nanohud.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "nanosuit_armor",
+			"file": "tlvk/nanosuit_armor.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "neon_geometry",
+			"file": "tlvk/neon_geometry.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "nickel",
+			"file": "tlvk/nickel.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "night_city",
+			"file": "tlvk/night_city.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "northern_lights",
+			"file": "tlvk/northern_lights.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "not_a_lantern",
+			"file": "tlvk/not_a_lantern.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "pastila",
+			"file": "tlvk/pastila.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 24,
+				"numFrames": 48
+			}
+		},
+		{
+			"id": "pcb",
+			"file": "tlvk/pcb.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "pixel_plasma",
+			"file": "tlvk/pixel_plasma.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 20,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "prestigio",
+			"file": "tlvk/prestigio.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 16,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "prodigy_2_0",
+			"file": "tlvk/prodigy_2_0.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 10,
+				"numFrames": 20
+			}
+		},
+		{
+			"id": "quantum_camo",
+			"file": "tlvk/quantum_camo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "radar",
+			"file": "tlvk/radar.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "radioactive_jelly",
+			"file": "tlvk/radioactive_jelly.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "red_smoke",
+			"file": "tlvk/red_smoke.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "runes",
+			"file": "tlvk/runes.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "secret_sauce",
+			"file": "tlvk/secret_sauce.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 15,
+				"numFrames": 60
+			}
+		},
+		{
+			"id": "seventies_fun",
+			"file": "tlvk/seventies_fun.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "siberian_tiger",
+			"file": "tlvk/siberian_tiger.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 12,
+				"numFrames": 60
+			}
+		},
+		{
+			"id": "silver_bricks",
+			"file": "tlvk/silver_bricks.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "smoke_screen",
+			"file": "tlvk/smoke_screen.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "souls",
+			"file": "tlvk/souls.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "sparks",
+			"file": "tlvk/sparks.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "spectrum",
+			"file": "tlvk/spectrum.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 1,
+				"frameHeight": 1,
+				"fps": 15,
+				"numFrames": 1000
+			}
+		},
+		{
+			"id": "spinner",
+			"file": "tlvk/spinner.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 24,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "spreading_fast",
+			"file": "tlvk/spreading_fast.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "spring",
+			"file": "tlvk/spring.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "surf",
+			"file": "tlvk/surf.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 48,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "symbiote",
+			"file": "tlvk/symbiote.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "synth_pop",
+			"file": "tlvk/synth_pop.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "tankoin_tank",
+			"file": "tlvk/tankoin_tank.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "tectonic_plates",
+			"file": "tlvk/tectonic_plates.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "tentacles",
+			"file": "tlvk/tentacles.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 20,
+				"numFrames": 48
+			}
+		},
+		{
+			"id": "tessaract_camo",
+			"file": "tlvk/tessaract_camo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "tic_tac_toe",
+			"file": "tlvk/tic_tac_toe.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 20,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "touch_of_chill",
+			"file": "tlvk/touch_of_chill.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "trapped_inside",
+			"file": "tlvk/trapped_inside.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "under_the_tree",
+			"file": "tlvk/under_the_tree.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "valour",
+			"file": "tlvk/valour.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 10,
+				"numFrames": 60
+			}
+		},
+		{
+			"id": "vertigo",
+			"file": "tlvk/vertigo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 15,
+				"numFrames": 24
+			}
+		},
+		{
+			"id": "visual_disruptor",
+			"file": "tlvk/visual_disruptor.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "x_noir",
+			"file": "tlvk/x_noir.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "afterburner",
+			"file": "tlvk/afterburner.jpg",
+			"resistances": []
+		},
+		{
+			"id": "black_ruby",
+			"file": "tlvk/black_ruby.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 18,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "bronze_colors",
+			"file": "tlvk/bronze_colors.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "canyon_hero",
+			"file": "tlvk/canyon_hero.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 16,
+				"numFrames": 16
+			}
+		},
+		{
+			"id": "arcade_citrus",
+			"file": "tlvk/arcade_citrus.png",
+			"resistances": []
+		},
+		{
+			"id": "arcade_crimson",
+			"file": "tlvk/arcade_crimson.png",
+			"resistances": []
+		},
+		{
+			"id": "cryo",
+			"file": "tlvk/cryo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 256
+			}
+		},
+		{
+			"id": "demolisher_2_0",
+			"file": "tlvk/demolisher_2_0.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "fire_of_valor",
+			"file": "tlvk/fire_of_valor.jpg",
+			"resistances": []
+		},
+		{
+			"id": "green_retinue",
+			"file": "tlvk/green_retinue.png",
+			"resistances": []
+		},
+		{
+			"id": "hazels_panzerwerke",
+			"file": "tlvk/hazels_panzerwerke.png",
+			"resistances": []
+		},
+		{
+			"id": "holi",
+			"file": "tlvk/holi.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "houston_tankin",
+			"file": "tlvk/houston_tankin.png",
+			"resistances": []
+		},
+		{
+			"id": "immunes",
+			"file": "tlvk/immunes.png",
+			"resistances": []
+		},
+		{
+			"id": "arcade_lazurite",
+			"file": "tlvk/arcade_lazurite.png",
+			"resistances": []
+		},
+		{
+			"id": "leprechaun_brotherhood",
+			"file": "tlvk/leprechaun_brotherhood.png",
+			"resistances": []
+		},
+		{
+			"id": "llama_tankini",
+			"file": "tlvk/llama_tankini.png",
+			"resistances": []
+		},
+		{
+			"id": "lord",
+			"file": "tlvk/lord.jpg",
+			"resistances": []
+		},
+		{
+			"id": "oriental_glam",
+			"file": "tlvk/oriental_glam.jpg",
+			"resistances": []
+		},
+		{
+			"id": "photon",
+			"file": "tlvk/photon.jpg",
+			"resistances": []
+		},
+		{
+			"id": "picnic",
+			"file": "tlvk/picnic.jpg",
+			"resistances": []
+		},
+		{
+			"id": "arcade_plasma",
+			"file": "tlvk/arcade_plasma.png",
+			"resistances": []
+		},
+		{
+			"id": "playground",
+			"file": "tlvk/playground.jpg",
+			"resistances": []
+		},
+		{
+			"id": "puzzles",
+			"file": "tlvk/puzzles.png",
+			"resistances": []
+		},
+		{
+			"id": "recruit",
+			"file": "tlvk/recruit.png",
+			"resistances": []
+		},
+		{
+			"id": "shamrock_squad",
+			"file": "tlvk/shamrock_squad.png",
+			"resistances": []
+		},
+		{
+			"id": "snowman_paint",
+			"file": "tlvk/snowman_paint.jpg",
+			"resistances": []
+		},
+		{
+			"id": "steam",
+			"file": "tlvk/steam.jpg",
+			"resistances": []
+		},
+		{
+			"id": "story",
+			"file": "tlvk/story.jpg",
+			"resistances": []
+		},
+		{
+			"id": "tank_noir",
+			"file": "tlvk/tank_noir.png",
+			"resistances": []
+		},
+		{
+			"id": "tanki_in_moscow",
+			"file": "tlvk/tanki_in_moscow.jpg",
+			"resistances": []
+		},
+		{
+			"id": "tanki_online_turns_13",
+			"file": "tlvk/tanki_online_turns_13.png",
+			"resistances": []
+		},
+		{
+			"id": "tanki_trip_2019",
+			"file": "tlvk/tanki_trip_2019.jpg",
+			"resistances": []
+		},
+		{
+			"id": "tankis_sun",
+			"file": "tlvk/tankis_sun.png",
+			"resistances": []
+		},
+		{
+			"id": "tankitty",
+			"file": "tlvk/tankitty.png",
+			"resistances": []
+		},
+		{
+			"id": "thankos",
+			"file": "tlvk/thankos.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "thankos_armor",
+			"file": "tlvk/thankos_armor.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "tote_bag",
+			"file": "tlvk/tote_bag.jpg",
+			"resistances": []
+		},
+		{
+			"id": "turbo",
+			"file": "tlvk/turbo.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 32,
+				"numFrames": 128
+			}
+		},
+		{
+			"id": "yellow_bug",
+			"file": "tlvk/yellow_bug.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 20,
+				"numFrames": 64
+			}
+		},
+		{
+			"id": "zombies",
+			"file": "tlvk/zombies.png",
+			"resistances": []
+		},
+		{
+			"id": "synesthesia",
+			"file": "tlvk/synesthesia.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 256,
+				"frameHeight": 256,
+				"fps": 20,
+				"numFrames": 16
+			}
+		},
+		{
+			"id": "barbed_wire",
+			"file": "tlvk/barbed_wire.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 24,
+				"numFrames": 16
+			}
+		},
+		{
+			"id": "nightmare",
+			"file": "tlvk/nightmare.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 20,
+				"numFrames": 25
+			}
+		},
+		{
+			"id": "galaxy",
+			"file": "tlvk/galaxy.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 128,
+				"frameHeight": 128,
+				"fps": 10,
+				"numFrames": 18
+			}
+		},
+		{
+			"id": "matrix",
+			"file": "tlvk/matrix.png",
+			"resistances": [],
+			"frame": {
+				"frameWidth": 64,
+				"frameHeight": 64,
+				"fps": 18,
+				"numFrames": 10
+			}
+		}
+	]
+}
