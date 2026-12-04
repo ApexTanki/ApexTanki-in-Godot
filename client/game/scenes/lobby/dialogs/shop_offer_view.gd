@@ -207,7 +207,7 @@ func _draw_banner() -> void:
 		ShopOfferArt.draw(self, "crystals", BANNER_BONUS_ART_AREA, 1.0, 1)
 
 
-## True for a bundle offer (the "Claude" special offer of 2026-10-25): one that also gives containers, a paint or a shot effect.
+## True for a bundle offer: one that also gives containers, a paint or a shot effect.
 static func is_bundle(source: Dictionary) -> bool:
 	return int(source.get("containers", 0)) > 0 or not str(source.get("paintId", "")).is_empty() \
 		or not str(source.get("shotEffectId", "")).is_empty()

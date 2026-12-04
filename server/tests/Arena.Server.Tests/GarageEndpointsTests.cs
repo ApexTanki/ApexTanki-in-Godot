@@ -103,13 +103,13 @@ public sealed class GarageEndpointsTests : IDisposable
         Assert.Equal(GarageCatalog.DefaultItems.Select(i => i.Id).ToArray(), catalog.Items.Select(i => i.Id).ToArray());
         Assert.Equal(12, catalog.Items.Count(i => i.Category == GarageCategories.Turret));
         Assert.Equal(7, catalog.Items.Count(i => i.Category == GarageCategories.Hull));
-        // 5 of the project's own paints (holiday among them) + the 42 the container pool needs (GARAGE_SPEC.md §10) + Claude + the six
+        // 5 of the project's own paints (holiday among them) + the 42 the container pool needs (GARAGE_SPEC.md §10) + the six
         // LineageTanks legendaries + the
         // 285 container-only paints of the paints folder the owner's list of 2026-10-25 brought back + the premium paint (2026-10-25).
-        Assert.Equal(55 + 285, catalog.Items.Count(i => i.Category == GarageCategories.Paint));
-        // The animated Claude paint, the six LineageTanks legendaries and the folder paints are container prizes, never sold; the
+        Assert.Equal(54 + 285, catalog.Items.Count(i => i.Category == GarageCategories.Paint));
+        // The six LineageTanks legendaries and the folder paints are container prizes, never sold; the
         // premium paint is never sold either (given while the Premium Account runs).
-        Assert.Equal(["claude", .. ContainerPrizes.LineageLegendaryPaints, PremiumService.PaintId, .. GarageCatalog.FolderPaintRows.Select(row => row.Id)], catalog.Items.Where(i => i.Purchasable == false).Select(i => i.Id).ToArray());
+        Assert.Equal([.. ContainerPrizes.LineageLegendaryPaints, PremiumService.PaintId, .. GarageCatalog.FolderPaintRows.Select(row => row.Id)], catalog.Items.Where(i => i.Purchasable == false).Select(i => i.Id).ToArray());
         Assert.Equal(6, catalog.Items.Count(i => i.Category == GarageCategories.Supply)); // goldbox port: + gold
         Assert.InRange(catalog.ServerTimeUtc, DateTime.UtcNow.AddMinutes(-5), DateTime.UtcNow.AddMinutes(1));
         Assert.Equal(DateTimeKind.Utc, catalog.ServerTimeUtc.Kind);

@@ -44,7 +44,7 @@ public sealed class ContainerCatalogTests
             [
                 "crystals_3500", "crystals_10000", "repair_kit_125", "double_armor_125", "double_damage_125", "nitro_125", "mine_125",
                 "all_supplies_100", "premium_2", "premium_4", "gold_boxes_5", "paint_common", "paint_uncommon", "paint_rare",
-                "paint_epic", "paint_legendary", "paint_exotic", "paint_claude", "paint_lineage_legendary", "skin_xt",
+                "paint_epic", "paint_legendary", "paint_exotic", "paint_lineage_legendary", "skin_xt",
             ],
             _catalog.Prizes.Select(prize => prize.Id).ToArray());
         Assert.Equal(100.0, _catalog.Prizes.Sum(prize => prize.Weight), 6);
@@ -66,14 +66,13 @@ public sealed class ContainerCatalogTests
         // The owner's decision of 2026-10-15 (only the official garage paints stay), not a measured number: the shop paint
         // ("3 % for one of the paints available in the Shop"), the legendary paint ("1 %") and the animated paints (2.3) left with the
         // paints folder, and their share went to the garage-paint pool, 9 + 3 + 1 + 2.3 = 15.3, so a container gives a paint as often.
-        // Since 2026-10-25 the Claude paint takes 0.5 of it, the six LineageTanks legendaries 0.6 (out of the legendary pool, 1.5 to
-        // 0.9, so a legendary paint drops as often as before) and the six rarity pools of the owner's list share the other 14.2.
+        // Since 2026-10-25 the six LineageTanks legendaries take 0.6 of it (out of the legendary pool,
+        // which now holds 1.4) and the six rarity pools of the owner's list share the other 14.7.
         Assert.Equal(4.0, Weight("paint_common"), 9);
         Assert.Equal(3.5, Weight("paint_uncommon"), 9);
         Assert.Equal(3.0, Weight("paint_rare"), 9);
         Assert.Equal(2.3, Weight("paint_epic"), 9);
-        Assert.Equal(0.9, Weight("paint_legendary"), 9);
-        Assert.Equal(0.5, Weight("paint_claude"), 9);
+        Assert.Equal(1.4, Weight("paint_legendary"), 9);
         Assert.Equal(0.6, Weight("paint_lineage_legendary"), 9);
         Assert.Equal(0.5, Weight("paint_exotic"), 9);
         Assert.Equal(15.3, _catalog.Prizes.Where(p => p.Kind == ContainerPrizeKind.PaintPool).Sum(p => p.Weight), 9);
@@ -126,13 +125,13 @@ public sealed class ContainerCatalogTests
     }
 
     [Fact]
-    public void ThePools_AreTheXtSkinsOf2018_TheOwnersSixRarityPaintPools_AndTheClaudePaint()
+    public void ThePools_AreTheXtSkinsOf2018_TheOwnersSixRarityPaintPools()
     {
         Assert.Equal(12, _catalog.Prizes.Single(p => p.Id == "skin_xt").PoolIds.Length);
 
         // The owner's list of 2026-10-25 (the Tanki wiki's paints, six rarities): 18 + 36 + 42 + 62 + 165 + 8 = 331 paints, each in
         // one pool, revealed in its rarity (common 0 .. exotic 5). Cyborg and Lightning Storm were listed twice: they drop as exotic.
-        Assert.Equal(["paint_common", "paint_uncommon", "paint_rare", "paint_epic", "paint_legendary", "paint_exotic", "paint_claude",
+        Assert.Equal(["paint_common", "paint_uncommon", "paint_rare", "paint_epic", "paint_legendary", "paint_exotic",
                 "paint_lineage_legendary"],
             _catalog.Prizes.Where(p => p.Kind == ContainerPrizeKind.PaintPool).Select(p => p.Id).ToArray());
         var pools = GarageCatalog.ContainerPaintPools.Select(pool => _catalog.Prizes.Single(p => p.Id == "paint_" + pool.Name)).ToArray();
@@ -151,16 +150,6 @@ public sealed class ContainerCatalogTests
         Assert.Equal(["barbed_wire", "cyborg", "flow", "galaxy", "lightning_storm", "matrix", "nightmare", "synesthesia"],
             pools[5].PoolIds.Order(StringComparer.Ordinal).ToArray());
         Assert.DoesNotContain("holiday", all);
-        Assert.DoesNotContain("claude", all);
-
-        // The Claude paint: never sold, its own prize, revealed legendary (wire rarity 4; owner, 2026-10-25).
-        var claude = _catalog.Prizes.Single(p => p.Id == "paint_claude");
-        Assert.Equal(["claude"], claude.PoolIds.ToArray());
-        Assert.Equal(4, claude.WireRarity);
-        Assert.True(_garage.TryGet("claude", out var paint));
-        Assert.Equal(GarageCategories.Paint, paint.Category);
-        Assert.False(paint.Purchasable);
-        Assert.DoesNotContain("claude", GarageCatalog.RemovedFolderPaintIds);
 
         // The six LineageTanks legendary animated paints (owner, 2026-10-25): never sold, one prize of their own revealed legendary.
         var lineage = _catalog.Prizes.Single(p => p.Id == "paint_lineage_legendary");

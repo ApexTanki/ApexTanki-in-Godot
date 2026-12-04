@@ -27,15 +27,9 @@ public static class ContainerPrizes
     ];
 
     /// <summary>
-    /// The animated Claude paint (owner request of 2026-10-25): its own prize at the legendary reveal (wire rarity 4, orange), like the 2017
-    /// animated Spectrum. Its share comes out of the garage-paint pool, so a container still gives a paint 15.3 % of the time.
-    /// </summary>
-    public const double ClaudePaintWeight = 0.5;
-
-    /// <summary>
     /// The six LineageTanks legendary animated paints (owner request of 2026-10-25; client/deploy/paints/make_legendary_paints.cs).
     /// Never sold: one prize of their own at the legendary reveal (wire rarity 4, orange), one of the six at random. Its 0.6 came out of
-    /// the legendary paint pool (1.5 to 0.9 in container_paints.json), so a container gives a legendary paint exactly as often as before.
+    /// the legendary paint pool (container_paints.json), so a container gives a legendary paint exactly as often as before.
     /// </summary>
     public const double LineageLegendaryWeight = 0.6;
 
@@ -45,10 +39,10 @@ public static class ContainerPrizes
 
     /// <summary>
     /// The six rarity paint pools together (<see cref="GarageCatalog.ContainerPaintPools"/>): 15.3 (the owner's decision of 2026-10-15)
-    /// less the Claude paint's share and the LineageTanks legendaries'. container_paints.json splits it common 4, uncommon 3.5, rare 3,
-    /// epic 2.3, legendary 0.9, exotic 0.5.
+    /// less the LineageTanks legendaries' share. container_paints.json splits it common 4, uncommon 3.5, rare 3,
+    /// epic 2.3, legendary 1.4, exotic 0.5.
     /// </summary>
-    public const double PaintPoolsWeight = 15.3 - ClaudePaintWeight - LineageLegendaryWeight;
+    public const double PaintPoolsWeight = 15.3 - LineageLegendaryWeight;
 
     /// <summary>The five supplies a "100x of all supplies" prize gives (everything but the gold box).</summary>
     public static ImmutableArray<string> BattleSupplies { get; } = ["repair_kit", "double_armor", "double_damage", "nitro", "mine"];
@@ -57,8 +51,7 @@ public static class ContainerPrizes
     /// The prize list. The garage-paint pool is every paint the garage sells (by catalog, so a paint added to the garage later joins it).
     /// Since 2026-10-15 it was the only paint prize: the owner kept only the official Tanki Online garage paints, so the container
     /// paints, the legendary five and the animated paints (all of the paints folder) left the game, and their 6.3 % went to this pool
-    /// (9 + 3 + 1 + 2.3 = 15.3): a container still gives a paint as often as before. Since 2026-10-25 the animated Claude paint has
-    /// 0.5 of that 15.3 as a prize of its own, revealed legendary (<see cref="ClaudePaintWeight"/>), and the garage-paint pool gave way to
+    /// (9 + 3 + 1 + 2.3 = 15.3): a container still gives a paint as often as before. Since 2026-10-25 the garage-paint pool has given way to
     /// the owner's list of that day: six pools, common to exotic, of the Tanki wiki's paints (garage paints and paints of the paints
     /// folder; <see cref="GarageCatalog.ContainerPaintPools"/>), each revealed in its own rarity. A pool id the catalog does not have
     /// is left out of it.
@@ -89,7 +82,6 @@ public static class ContainerPrizes
             Fixed("premium_4", ContainerPrizeKind.Premium, 2.8, 2, 4, null, "4 days of Premium", "4 дня Премиум-аккаунта"),
             Supply(garage, "gold_boxes_5", 5.0, 1, 5, "gold"),
             .. paintPools,
-            Pool("paint_claude", ContainerPrizeKind.PaintPool, ClaudePaintWeight, 4, ["claude"], "The Claude paint", "Краска «Клод»"),
             Pool("paint_lineage_legendary", ContainerPrizeKind.PaintPool, LineageLegendaryWeight, 4, LineageLegendaryPaints,
                 "A LineageTanks legendary paint", "Легендарная краска LineageTanks"),
             Pool("skin_xt", ContainerPrizeKind.SkinPool, 1.0, 5, XtSkins, "An XT skin", "XT-скин"),

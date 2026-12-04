@@ -55,19 +55,6 @@
       "currency": "USD"
     },
     {
-      "id": "claude",
-      "category": "crystals",
-      "name": "Claude",
-      "amount": 50000,
-      "bonusCrystals": 0,
-      "premiumDays": 30,
-      "containers": 25,
-      "paintId": "claude",
-      "shotEffectId": "shot_hammer_magma",
-      "price": 29.00,
-      "currency": "USD"
-    },
-    {
       "id": "premium1",
       "category": "premium",
       "amount": 1,

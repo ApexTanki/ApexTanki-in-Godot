@@ -53,17 +53,14 @@ public sealed class GarageServiceTests : IAsyncLifetime
     /// garage's other free starting paint) came over from the paints folder on 2026-10-15.
     /// </summary>
     private static readonly string[] OriginalPaintIds =
-        ["green", "holiday", "sandstone", "emerald", "inferno", ClaudePaintId, .. ContainerPrizes.LineageLegendaryPaints, PremiumService.PaintId];
-
-    /// <summary>The animated Claude paint (2026-10-25): never sold, a container prize.</summary>
-    private const string ClaudePaintId = "claude";
+        ["green", "holiday", "sandstone", "emerald", "inferno", .. ContainerPrizes.LineageLegendaryPaints, PremiumService.PaintId];
 
     /// <summary>
-    /// The project's own paints that are never sold: Claude and the six LineageTanks legendaries (container prizes) and the premium
+    /// The project's own paints that are never sold: the six LineageTanks legendaries (container prizes) and the premium
     /// paint (owner request of 2026-10-25: given while the Premium Account runs).
     /// </summary>
     private static bool IsContainerOnlyOwnPaint(string id)
-        => id == ClaudePaintId || ContainerPrizes.LineageLegendaryPaints.Contains(id) || id == PremiumService.PaintId;
+        => ContainerPrizes.LineageLegendaryPaints.Contains(id) || id == PremiumService.PaintId;
 
     /// <summary>The paints that cost nothing: green, every tank's factory coat, and holiday, as in the classic garage.</summary>
     private static readonly string[] FreePaintIds = [GarageCatalog.DefaultPaintId, "holiday", PremiumService.PaintId]; // the premium paint (2026-10-25) is never sold
@@ -187,14 +184,14 @@ public sealed class GarageServiceTests : IAsyncLifetime
     public void Catalog_HasItsItemsInTheSpecCategoriesAndOrder()
     {
         // 12 turrets (the striker is the twelfth) + 7 hulls + 5 + 42 paints (the project's own and the GARAGE_SPEC.md §10
-        // container-pool paints) + Claude and the six LineageTanks legendaries (2026-10-25) + the 285 paints-folder paints of the
+        // container-pool paints) + the six LineageTanks legendaries (2026-10-25) + the 285 paints-folder paints of the
         // owner's container list (2026-10-25)
-        // + the premium paint (2026-10-25) + 6 supplies (goldbox port: + gold) = 365, + the 13 protection modules (2026-10-25)
+        // + the premium paint (2026-10-25) + 6 supplies (goldbox port: + gold) = 364, + the 13 protection modules (2026-10-25)
         // while they are switched on (GarageCatalog.ProtectionModulesEnabled; off for 1.1.4b).
         var modules = ShippedResistanceIds;
-        Assert.Equal(365 + modules.Length, _catalog.All.Length);
-        Assert.Equal(365 + modules.Length, GarageCatalog.DefaultItems.Length);
-        Assert.Equal(378, GarageCatalog.AllItems.Length);
+        Assert.Equal(364 + modules.Length, _catalog.All.Length);
+        Assert.Equal(364 + modules.Length, GarageCatalog.DefaultItems.Length);
+        Assert.Equal(377, GarageCatalog.AllItems.Length);
 
         Assert.Equal(TurretIds, _catalog.ByCategory(GarageCategories.Turret).Select(i => i.Id).ToArray());
         Assert.Equal(HullIds, _catalog.ByCategory(GarageCategories.Hull).Select(i => i.Id).ToArray());
@@ -1252,7 +1249,7 @@ public sealed class GarageServiceTests : IAsyncLifetime
     public void Catalog_Paints_HaveASingleLevelNoStatsAndColours_GreenAndHolidayAreFree_AllAreForSale()
     {
         var paints = _catalog.ByCategory(GarageCategories.Paint);
-        Assert.Equal(PaintIds.Length + GarageCatalog.FolderPaintRows.Length, paints.Length); // 5 of the project's own + Claude + 42 reference (48) + the listed folder paints (2026-10-25)
+        Assert.Equal(PaintIds.Length + GarageCatalog.FolderPaintRows.Length, paints.Length); // 5 of the project's own + 42 reference (48) + the listed folder paints (2026-10-25)
 
         foreach (var paint in paints)
         {
@@ -1707,7 +1704,7 @@ public sealed class GarageServiceTests : IAsyncLifetime
     [Fact]
     public async Task BuyAsync_OfAnItemMarkedNotPurchasable_ReturnsNotForSale_AndWritesNothing()
     {
-        // Every default item but the Claude paint, the six LineageTanks legendaries and the container-only paints of the paints folder is sold; the mechanism is checked
+        // Every default item but the six LineageTanks legendaries and the container-only paints of the paints folder is sold; the mechanism is checked
         // on a catalog that marks sandstone.
         Assert.All(_catalog.All, item => Assert.Equal(!IsContainerOnlyOwnPaint(item.Id) && !GarageCatalog.IsFolderPaint(item.Id), item.Purchasable));
         var catalog = new GarageCatalog(_catalog.All.Select(i => i.Id == "sandstone" ? i with { Purchasable = false } : i));

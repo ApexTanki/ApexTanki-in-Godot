@@ -268,7 +268,7 @@ public sealed class ContainerServiceTests : IAsyncLifetime
 
         Assert.Equal(
             ["crystals", "crystals", "supply", "supply", "supply", "supply", "supply", "supply_set", "premium", "premium", "supply",
-             "paint", "paint", "paint", "paint", "paint", "paint", "paint", "paint", "skin"],
+             "paint", "paint", "paint", "paint", "paint", "paint", "paint", "skin"],
             rewards.Select(r => r.Kind).ToArray());
 
         var state = await _repository.GetStateAsync(playerId, Ct);

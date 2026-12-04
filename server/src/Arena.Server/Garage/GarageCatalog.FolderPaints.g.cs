@@ -952,7 +952,7 @@ public sealed partial class GarageCatalog
              "pop_art", "potter", "pulsar", "red_suit", "retina", "ripple", "rust", "scandinavia", "secret_of_the_aliens", "sillicate",
              "snowflake", "spangles", "stained_glass", "steak", "strawberry", "sudoku", "sunset_camouflage", "thunderball", "vanadium", "watercolor",
              "zigzag", "zombie"]),
-        new("legendary", 4, 0.9, 15000,
+        new("legendary", 4, 1.4, 15000,
             ["adversity", "alien_abduction", "alien_nebula", "alien_regeneration", "alien_skin", "alloy", "atmospheric_conditions", "badger_badger", "beating_hearts", "beholder",
              "black_sea", "blue_lilac", "bubble_gum", "bunny", "burst_of_light", "busted", "campfire", "carbon_stars", "cathode_ray_tube", "chemical_reaction",
              "constellation", "cosmic_blast", "craft_scissors", "cucurbita_pepo", "cyber_shuriken", "cyberpunk", "diamond", "digital_borealis", "disco_2_0", "drive",

@@ -269,8 +269,8 @@ public sealed class ChatCommandWebSocketTests(ArenaWebApplicationFactory factory
             Assert.Contains(paint.Id, owned);
         }
 
-        // The garage paints and the container-only ones (Claude, the folder paints of the owner's list of 2026-10-25).
-        Assert.All(paints, paint => Assert.Equal(paint.Id != "claude" && paint.Id != PremiumService.PaintId && !ContainerPrizes.LineageLegendaryPaints.Contains(paint.Id) && !GarageCatalog.IsFolderPaint(paint.Id), paint.Purchasable));
+        // The garage paints and the container-only ones (the folder paints of the owner's list of 2026-10-25).
+        Assert.All(paints, paint => Assert.Equal(paint.Id != PremiumService.PaintId && !ContainerPrizes.LineageLegendaryPaints.Contains(paint.Id) && !GarageCatalog.IsFolderPaint(paint.Id), paint.Purchasable));
         Assert.DoesNotContain(owned, id => GarageCatalog.RemovedFolderPaintIds.Contains(id));
         Assert.DoesNotContain("jade", await OwnedItemsAsync(other.Auth)); // and only the sender's garage
 

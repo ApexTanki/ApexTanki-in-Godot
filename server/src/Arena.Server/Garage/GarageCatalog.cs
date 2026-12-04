@@ -735,14 +735,6 @@ public sealed partial class GarageCatalog
                 "Blazing red with tongues of orange flame. Warn your enemies before you arrive.",
                 "Пылающий красный с языками оранжевого пламени. Предупредите врагов до своего появления.",
                 6_500, "#b3261e", "#ff8c3a"),
-            // Claude (owner request of 2026-10-25): this project's own animated paint, coral rings round the Claude logo that open
-            // into a code editor typing in coral, white, blue and green (client/deploy/paints/make_claude_paint.cs draws the sheet).
-            // Never sold: it drops from the container only, at the legendary rarity (ContainerPrizes "paint_claude").
-            Paint("claude",
-                "Claude", "Клод",
-                "Coral, dark coral and white rings turn round the Claude logo, then open into code raining down in coral, white, blue and green. An animated paint from the container.",
-                "Коралловые, тёмно-коралловые и белые кольца вращаются вокруг логотипа Claude, а затем раскрываются в дождь из кода — коралловый, белый, синий и зелёный. Анимированная краска из контейнера.",
-                25_000, "#d97757", "#f5f0e8") with { Purchasable = false },
             // The six LineageTanks legendary paints (owner request of 2026-10-25): this project's own animated paints, drawn from
             // formulas by client/deploy/paints/make_legendary_paints.cs after the owner's GIFs. Never sold: they drop from the
             // container only, at the legendary rarity (ContainerPrizes "paint_lineage_legendary").

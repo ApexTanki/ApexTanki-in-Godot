@@ -376,7 +376,7 @@ func _select(category_id: String) -> void:
 		banners.add_theme_constant_override(&"separation", OFFER_GAP)
 		for index: int in specials.size():
 			var skin: String = "battlepass" if category_id == "battlepass" else BANNER_SKIN_ORDER[index % BANNER_SKIN_ORDER.size()]
-			# The Claude bundle (owner request of 2026-10-25) wears the red banner: the original texture nearest its coral.
+			# A bundle wears the red banner.
 			if ShopOfferView.is_bundle(specials[index]):
 				skin = "red"
 			banners.add_child(_offer_view(specials[index], ShopOfferView.Style.BANNER, skin, category_id, 0.0, ""))

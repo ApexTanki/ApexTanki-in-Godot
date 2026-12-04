@@ -1906,17 +1906,6 @@
 			}
 		},
 		{
-			"id": "claude",
-			"file": "special/Claude.jpg",
-			"resistances": [],
-			"frame": {
-				"frameWidth": 256,
-				"frameHeight": 256,
-				"fps": 15,
-				"numFrames": 120
-			}
-		},
-		{
 			"id": "bloodshard",
 			"file": "special/Bloodshard.jpg",
 			"resistances": [],

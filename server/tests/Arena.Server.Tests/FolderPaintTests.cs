@@ -27,7 +27,7 @@ public sealed class FolderPaintTests
         Assert.Equal(328, removed.Length);
         Assert.Equal(removed.Length, removed.Distinct(StringComparer.Ordinal).Count());
         var garagePaintIds = _catalog.ByCategory(GarageCategories.Paint).Select(item => item.Id).ToHashSet(StringComparer.Ordinal);
-        Assert.Equal(55 + 285, garagePaintIds.Count); // green, holiday, sandstone, emerald, inferno, claude, the six LineageTanks legendaries, the premium paint (2026-10-25), the 42 reference paints + the folder's
+        Assert.Equal(54 + 285, garagePaintIds.Count); // green, holiday, sandstone, emerald, inferno, the six LineageTanks legendaries, the premium paint (2026-10-25), the 42 reference paints + the folder's
         Assert.All(removed, id => Assert.False(_catalog.TryGet(id, out _), id));
         Assert.DoesNotContain(removed, id => garagePaintIds.Contains(id));
         Assert.All(removed, id => Assert.False(GarageCatalog.IsFolderPaint(id), id));
@@ -54,14 +54,14 @@ public sealed class FolderPaintTests
     }
 
     [Fact]
-    public void TheCatalog_HoldsTheGaragePaints_Claude_TheLineageLegendaries_AndTheListedFolderPaints_365Items_TheContainerOnesNotForSale()
+    public void TheCatalog_HoldsTheGaragePaints_TheLineageLegendaries_AndTheListedFolderPaints_364Items_TheContainerOnesNotForSale()
     {
-        // 12 turrets + 7 hulls + 55 + 285 paints + 6 supplies; Claude, the six LineageTanks legendaries and the folder paints are
+        // 12 turrets + 7 hulls + 54 + 285 paints + 6 supplies; the six LineageTanks legendaries and the folder paints are
         // container-only (2026-10-25); the premium paint is never sold either (given while the Premium Account runs, 2026-10-25).
         // + the 13 protection modules (2026-10-25) while they are switched on (off for 1.1.4b).
-        Assert.Equal(12 + 7 + (GarageCatalog.ProtectionModulesEnabled ? 13 : 0) + 55 + 285 + 6, _catalog.All.Length);
-        Assert.Equal(55 + 285, _catalog.All.Count(item => item.Category == GarageCategories.Paint));
-        Assert.All(_catalog.All, item => Assert.Equal(item.Id != "claude" && item.Id != Arena.Server.Players.PremiumService.PaintId && !ContainerPrizes.LineageLegendaryPaints.Contains(item.Id) && !GarageCatalog.IsFolderPaint(item.Id), item.Purchasable));
+        Assert.Equal(12 + 7 + (GarageCatalog.ProtectionModulesEnabled ? 13 : 0) + 54 + 285 + 6, _catalog.All.Length);
+        Assert.Equal(54 + 285, _catalog.All.Count(item => item.Category == GarageCategories.Paint));
+        Assert.All(_catalog.All, item => Assert.Equal(item.Id != Arena.Server.Players.PremiumService.PaintId && !ContainerPrizes.LineageLegendaryPaints.Contains(item.Id) && !GarageCatalog.IsFolderPaint(item.Id), item.Purchasable));
     }
 
     [Fact]

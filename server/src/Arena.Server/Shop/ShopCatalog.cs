@@ -13,9 +13,8 @@ public sealed record ShopCategory(string Id, string Name, string Description);
 
 /// <summary>
 /// One shop offer: <paramref name="Amount"/> of its category's unit, plus what it adds. A crystals offer with Premium days is a
-/// special offer (the client's banners). The one special offer since 2026-10-25 (owner request: it replaced the three crystal packs
-/// with Premium days) is the "Claude" bundle: <paramref name="Containers"/> containers, the paint <paramref name="PaintId"/> and
-/// the shot effect <paramref name="ShotEffectId"/> on top of its crystals and Premium days; <paramref name="Name"/> is its title.
+/// special offer (the client's banners). A bundle adds <paramref name="Containers"/> containers, the paint <paramref name="PaintId"/> and
+/// the shot effect <paramref name="ShotEffectId"/>; <paramref name="Name"/> is its title.
 /// </summary>
 public sealed record ShopOffer(
     string Id, string Category, int Amount, int BonusCrystals, int PremiumDays, decimal Price, string Currency,

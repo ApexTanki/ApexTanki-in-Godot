@@ -195,7 +195,7 @@
   {
    "name": "legendary",
    "wireRarity": 4,
-   "weight": 0.9,
+   "weight": 1.4,
    "price": 15000,
    "paints": [
     "adversity",
